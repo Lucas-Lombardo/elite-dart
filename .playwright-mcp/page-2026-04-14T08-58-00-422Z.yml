@@ -1,0 +1,371 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - generic [ref=e77]:
+    - heading "Boutique" [level=2] [ref=e81]
+    - generic [ref=e82]:
+      - generic [ref=e85]:
+        - generic [ref=e87]:
+          - heading "Prix" [level=3] [ref=e89]
+          - generic [ref=e91]:
+            - generic [ref=e93]:
+              - generic [ref=e95]: €0.00
+              - generic [ref=e96]: €180.00
+            - textbox [ref=e102]: 0;180
+        - generic [ref=e104]:
+          - heading "Catégories" [level=3] [ref=e106]
+          - list [ref=e108]:
+            - listitem [ref=e109]:
+              - generic [ref=e110] [cursor=pointer]: Accessoire
+            - listitem [ref=e111]:
+              - generic [ref=e112] [cursor=pointer]: Ailette
+            - listitem [ref=e113]:
+              - generic [ref=e114] [cursor=pointer]: Fléchettes
+            - listitem [ref=e115]:
+              - generic [ref=e116] [cursor=pointer]: Housse
+            - listitem [ref=e117]:
+              - generic [ref=e118] [cursor=pointer]: Lumière
+            - listitem [ref=e119]:
+              - generic [ref=e120] [cursor=pointer]: Pointe
+            - listitem [ref=e121]:
+              - generic [ref=e122] [cursor=pointer]: Set
+            - listitem [ref=e123]:
+              - generic [ref=e124] [cursor=pointer]: Surround
+            - listitem [ref=e125]:
+              - generic [ref=e126] [cursor=pointer]: Tapis
+            - listitem [ref=e127]:
+              - generic [ref=e128] [cursor=pointer]: Tiges
+            - listitem [ref=e129]:
+              - generic [ref=e130] [cursor=pointer]: Trépied
+            - listitem [ref=e131]:
+              - generic [ref=e132] [cursor=pointer]: Cible
+        - generic [ref=e134]:
+          - heading "Marque" [level=3] [ref=e136]
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - generic [ref=e140] [cursor=pointer]: Bullet
+            - listitem [ref=e141]:
+              - generic [ref=e142] [cursor=pointer]: Goat
+            - listitem [ref=e143]:
+              - generic [ref=e144] [cursor=pointer]: Unicorn
+            - listitem [ref=e145]:
+              - generic [ref=e146] [cursor=pointer]: XQ
+        - generic [ref=e148]:
+          - heading "Poids" [level=3] [ref=e150]
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - checkbox "20G" [ref=e154] [cursor=pointer]
+              - text: 20G
+            - listitem [ref=e155]:
+              - checkbox "21.5G" [ref=e156] [cursor=pointer]
+              - text: 21.5G
+            - listitem [ref=e157]:
+              - checkbox "21G" [ref=e158] [cursor=pointer]
+              - text: 21G
+            - listitem [ref=e159]:
+              - checkbox "22G" [ref=e160] [cursor=pointer]
+              - text: 22G
+            - listitem [ref=e161]:
+              - checkbox "23.5G" [ref=e162] [cursor=pointer]
+              - text: 23.5G
+            - listitem [ref=e163]:
+              - checkbox "23G" [ref=e164] [cursor=pointer]
+              - text: 23G
+            - listitem [ref=e165]:
+              - checkbox "24G" [ref=e166] [cursor=pointer]
+              - text: 24G
+            - listitem [ref=e167]:
+              - checkbox "25G" [ref=e168] [cursor=pointer]
+              - text: 25G
+            - listitem [ref=e169]:
+              - checkbox "26G" [ref=e170] [cursor=pointer]
+              - text: 26G
+      - generic [ref=e173]:
+        - alert [ref=e174]: Affichage de 1–16 sur 205 résultats
+        - combobox "Commande" [ref=e176]:
+          - option "Tri par défaut" [selected]
+          - option "Tri par popularité"
+          - option "Tri par notes moyennes"
+          - option "Tri du plus récent au plus ancien"
+          - option "Tri par tarif croissant"
+          - option "Tri par tarif décroissant"
+        - list [ref=e177]:
+          - listitem [ref=e178]:
+            - link "84 PCS XQMAX ACCESSORY KIT 84 PCS XQMAX ACCESSORY KIT 15,90 €" [ref=e179] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/84-pcs-xqmax-accessory-kit/
+              - img "84 PCS XQMAX ACCESSORY KIT" [ref=e180]
+              - heading "84 PCS XQMAX ACCESSORY KIT" [level=2] [ref=e181]
+              - generic [ref=e184]: 15,90 €
+              - button [ref=e185]:
+                - img [ref=e186]
+          - listitem [ref=e189]:
+            - link "BK GN STRIPES ST DARTSET XQMAX BK GN STRIPES ST DARTSET XQMAX 16,90 €" [ref=e190] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bk-gn-stripes-st-dartset-xqmax/
+              - img "BK GN STRIPES ST DARTSET XQMAX" [ref=e191]
+              - heading "BK GN STRIPES ST DARTSET XQMAX" [level=2] [ref=e192]
+              - generic [ref=e195]: 16,90 €
+              - button [ref=e196]:
+                - img [ref=e197]
+          - listitem [ref=e200]:
+            - link "BULLET 24X SPRING O-RINGS SR BULLET 24X SPRING O-RINGS SR 1,25 €" [ref=e201] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-24x-spring-o-rings-sr/
+              - img "BULLET 24X SPRING O-RINGS SR" [ref=e202]
+              - heading "BULLET 24X SPRING O-RINGS SR" [level=2] [ref=e203]
+              - generic [ref=e206]: 1,25 €
+              - button [ref=e207]:
+                - img [ref=e208]
+          - listitem [ref=e211]:
+            - link "BULLET APEX BRAZILIAN SISAL BULLET APEX BRAZILIAN SISAL 59,95 €" [ref=e212] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-apex-brazilian-sisal/
+              - img "BULLET APEX BRAZILIAN SISAL" [ref=e213]
+              - heading "BULLET APEX BRAZILIAN SISAL" [level=2] [ref=e214]
+              - generic [ref=e217]: 59,95 €
+              - button [ref=e218]:
+                - img [ref=e219]
+          - listitem [ref=e222]:
+            - link "BULLET BROKEN PC SHAFTS REMOVE BULLET BROKEN PC SHAFTS REMOVE 2,49 €" [ref=e223] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-broken-pc-shafts-remove/
+              - img "BULLET BROKEN PC SHAFTS REMOVE" [ref=e224]
+              - heading "BULLET BROKEN PC SHAFTS REMOVE" [level=2] [ref=e225]
+              - generic [ref=e228]: 2,49 €
+              - button [ref=e229]:
+                - img [ref=e230]
+          - listitem [ref=e233]:
+            - link "BULLET BROKEN PC SHAFTS SR BULLET BROKEN PC SHAFTS SR 2,49 €" [ref=e234] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-broken-pc-shafts-sr/
+              - img "BULLET BROKEN PC SHAFTS SR" [ref=e235]
+              - heading "BULLET BROKEN PC SHAFTS SR" [level=2] [ref=e236]
+              - generic [ref=e239]: 2,49 €
+              - button [ref=e240]:
+                - img [ref=e241]
+          - listitem [ref=e244]:
+            - link "BULLET CUSTOM NUMBERRING GOLD BULLET CUSTOM NUMBERRING GOLD 14,95 €" [ref=e245] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-custom-numberring-gold/
+              - img "BULLET CUSTOM NUMBERRING GOLD" [ref=e246]
+              - heading "BULLET CUSTOM NUMBERRING GOLD" [level=2] [ref=e247]
+              - generic [ref=e250]: 14,95 €
+              - button [ref=e251]:
+                - img [ref=e252]
+          - listitem [ref=e255]:
+            - link "BULLET CUSTOM NUMBERRING GREEN BULLET CUSTOM NUMBERRING GREEN 14,95 €" [ref=e256] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-custom-numberring-green/
+              - img "BULLET CUSTOM NUMBERRING GREEN" [ref=e257]
+              - heading "BULLET CUSTOM NUMBERRING GREEN" [level=2] [ref=e258]
+              - generic [ref=e261]: 14,95 €
+              - button [ref=e262]:
+                - img [ref=e263]
+          - listitem [ref=e266]:
+            - link "BULLET CUSTOM NUMBERRING GREY BULLET CUSTOM NUMBERRING GREY 14,95 €" [ref=e267] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-custom-numberring-grey/
+              - img "BULLET CUSTOM NUMBERRING GREY" [ref=e268]
+              - heading "BULLET CUSTOM NUMBERRING GREY" [level=2] [ref=e269]
+              - generic [ref=e272]: 14,95 €
+              - button [ref=e273]:
+                - img [ref=e274]
+          - listitem [ref=e277]:
+            - link "BULLET CUSTOM NUMBERRING RED BULLET CUSTOM NUMBERRING RED 14,95 €" [ref=e278] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-custom-numberring-red/
+              - img "BULLET CUSTOM NUMBERRING RED" [ref=e279]
+              - heading "BULLET CUSTOM NUMBERRING RED" [level=2] [ref=e280]
+              - generic [ref=e283]: 14,95 €
+              - button [ref=e284]:
+                - img [ref=e285]
+          - listitem [ref=e288]:
+            - link "BULLET CUSTOM NUMBERRING WHITE BULLET CUSTOM NUMBERRING WHITE 14,95 €" [ref=e289] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-custom-numberring-white/
+              - img "BULLET CUSTOM NUMBERRING WHITE" [ref=e290]
+              - heading "BULLET CUSTOM NUMBERRING WHITE" [level=2] [ref=e291]
+              - generic [ref=e294]: 14,95 €
+              - button [ref=e295]:
+                - img [ref=e296]
+          - listitem [ref=e299]:
+            - link "BULLET DARTS OCHE FOR 60 CM DARTMAT BULLET DARTS OCHE FOR 80 CM DARTMAT BULLET DARTS OCHE FOR 60 CM DARTMAT 17,95 €" [ref=e300] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-darts-oche-for-60-cm-dartmat/
+              - img "BULLET DARTS OCHE FOR 60 CM DARTMAT BULLET DARTS OCHE FOR 80 CM DARTMAT" [ref=e301]
+              - heading "BULLET DARTS OCHE FOR 60 CM DARTMAT" [level=2] [ref=e302]
+              - generic [ref=e305]: 17,95 €
+              - button [ref=e306]:
+                - img [ref=e307]
+          - listitem [ref=e310]:
+            - link "BULLET DARTS OCHE FOR 60 CM DARTMAT BULLET DARTS OCHE FOR 80 CM DARTMAT BULLET DARTS OCHE FOR 80 CM DARTMAT 19,95 €" [ref=e311] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-darts-oche-for-80-cm-dartmat/
+              - img "BULLET DARTS OCHE FOR 60 CM DARTMAT BULLET DARTS OCHE FOR 80 CM DARTMAT" [ref=e312]
+              - heading "BULLET DARTS OCHE FOR 80 CM DARTMAT" [level=2] [ref=e313]
+              - generic [ref=e316]: 19,95 €
+              - button [ref=e317]:
+                - img [ref=e318]
+          - listitem [ref=e321]:
+            - link "Bullet Fang 23G BULLET FANG 23G 64,95 €" [ref=e322] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-fang-23g/
+              - img "Bullet Fang 23G" [ref=e323]
+              - heading "BULLET FANG 23G" [level=2] [ref=e324]
+              - generic [ref=e327]: 64,95 €
+              - button [ref=e328]:
+                - img [ref=e329]
+          - listitem [ref=e332]:
+            - link "Bullet Flex Scoreboard 30x45 cm Bullet Flex Scoreboard 30×45 cm 8,95 €" [ref=e333] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-flex-scoreboard-30x45-cm/
+              - img "Bullet Flex Scoreboard 30x45 cm" [ref=e334]
+              - heading "Bullet Flex Scoreboard 30×45 cm" [level=2] [ref=e335]
+              - generic [ref=e338]: 8,95 €
+              - button [ref=e339]:
+                - img [ref=e340]
+          - listitem [ref=e343]:
+            - link "BULLET FLIGHT PUNCHER BLACK BULLET FLIGHT PUNCHER BLACK 8,95 €" [ref=e344] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-flight-puncher-black/
+              - img "BULLET FLIGHT PUNCHER BLACK" [ref=e345]
+              - heading "BULLET FLIGHT PUNCHER BLACK" [level=2] [ref=e346]
+              - generic [ref=e349]: 8,95 €
+              - button [ref=e350]:
+                - img [ref=e351]
+        - navigation "Pagination des produits" [ref=e354]:
+          - list [ref=e355]:
+            - listitem [ref=e356]:
+              - generic "Page 1" [ref=e357]: "1"
+            - listitem [ref=e358]:
+              - link "Page 2" [ref=e359] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/2/
+                - text: "2"
+            - listitem [ref=e360]:
+              - link "Page 3" [ref=e361] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/3/
+                - text: "3"
+            - listitem [ref=e362]:
+              - link "Page 4" [ref=e363] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/4/
+                - text: "4"
+            - listitem [ref=e364]:
+              - generic [ref=e365]: …
+            - listitem [ref=e366]:
+              - link "Page 11" [ref=e367] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/11/
+                - text: "11"
+            - listitem [ref=e368]:
+              - link "Page 12" [ref=e369] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/12/
+                - text: "12"
+            - listitem [ref=e370]:
+              - link "Page 13" [ref=e371] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/13/
+                - text: "13"
+            - listitem [ref=e372]:
+              - link "→" [ref=e373] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/page/2/
+  - contentinfo [ref=e374]:
+    - generic [ref=e376]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e382]
+      - generic [ref=e388]:
+        - textbox "Entrez votre mail :" [ref=e392]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e394] [cursor=pointer]:
+          - img [ref=e395]
+          - text: newsletter
+    - generic [ref=e401]:
+      - generic [ref=e403]:
+        - generic [ref=e405]:
+          - generic [ref=e406]:
+            - link:
+              - /url: https://elitedarts.fr
+          - paragraph [ref=e408]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e412] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e413]: Jki-facebook-light
+            - generic [ref=e414]: ףּ
+        - generic [ref=e416]:
+          - heading "Liens rapides" [level=4] [ref=e418]
+          - list [ref=e420]:
+            - listitem [ref=e421]:
+              - link "Boutique" [ref=e422] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e423]: Boutique
+            - listitem [ref=e424]:
+              - link "Promotions" [ref=e425] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e426]: Promotions
+            - listitem [ref=e427]:
+              - link "Nouveautés" [ref=e428] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e429]: Nouveautés
+            - listitem [ref=e430]
+            - listitem [ref=e431]:
+              - link "Panier" [ref=e432] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e433]: Panier
+        - generic [ref=e435]:
+          - heading "Réseaux sociaux" [level=4] [ref=e437]
+          - list [ref=e439]:
+            - listitem [ref=e440]:
+              - link "Facebook" [ref=e441] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e442]: Facebook
+        - generic [ref=e444]:
+          - heading "Contact" [level=4] [ref=e446]
+          - list [ref=e448]:
+            - listitem [ref=e449]:
+              - img [ref=e451]
+              - generic [ref=e453]: Maillane, 13910
+            - listitem [ref=e454]:
+              - link "+33 6 15 63 48 41" [ref=e455] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e457]
+                - generic [ref=e459]: +33 6 15 63 48 41
+            - listitem [ref=e460]:
+              - link "commande@elitedarts.com" [ref=e461] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e463]
+                - generic [ref=e465]: commande@elitedarts.com
+            - listitem [ref=e466]:
+              - link "CGVs et CGUs" [ref=e467] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e468]: CGVs et CGUs
+            - listitem [ref=e469]:
+              - link "Mentions légales" [ref=e470] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e471]: Mentions légales
+            - listitem [ref=e472]:
+              - link "Politique de confidentialité" [ref=e473] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e474]: Politique de confidentialité
+      - paragraph [ref=e482]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e483]: desktop
+  - status [ref=e484]

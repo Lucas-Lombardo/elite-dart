@@ -1,0 +1,168 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - main [ref=e77]:
+    - generic [ref=e79]:
+      - generic [ref=e85]:
+        - heading "LE MONDE" [level=5] [ref=e89]
+        - heading "des fléchettes à porter de main" [level=5] [ref=e93]
+      - list [ref=e110]:
+        - listitem [ref=e111]:
+          - link "XQ Max Handwarmer Red XQMAX HANDWARMER RED. DIA 8CM 1,29 €" [ref=e112] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/xqmax-handwarmer-red-dia-8cm/
+            - img "XQ Max Handwarmer Red" [ref=e113]
+            - heading "XQMAX HANDWARMER RED. DIA 8CM" [level=2] [ref=e114]
+            - generic [ref=e117]: 1,29 €
+            - button [ref=e118]:
+              - img [ref=e119]
+        - listitem [ref=e122]:
+          - link "GOAT PU DARTS SURROUND BLUE GOAT PU DARTS SURROUND BLUE 39,95 €" [ref=e123] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/goat-pu-darts-surround-blue/
+            - img "GOAT PU DARTS SURROUND BLUE" [ref=e124]
+            - heading "GOAT PU DARTS SURROUND BLUE" [level=2] [ref=e125]
+            - generic [ref=e128]: 39,95 €
+            - button [ref=e129]:
+              - img [ref=e130]
+        - listitem [ref=e133]:
+          - link "CORE TUNGSTEN STYLE 2 20G CORE TUNGSTEN STYLE 2 22G CORE TUNGSTEN STYLE 2 24G CORE TUNGSTEN STYLE 2 22G 29,95 €" [ref=e134] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/core-tungsten-style-2-22g/
+            - img "CORE TUNGSTEN STYLE 2 20G CORE TUNGSTEN STYLE 2 22G CORE TUNGSTEN STYLE 2 24G" [ref=e135]
+            - heading "CORE TUNGSTEN STYLE 2 22G" [level=2] [ref=e136]
+            - generic [ref=e139]: 29,95 €
+            - button [ref=e140]:
+              - img [ref=e141]
+        - listitem [ref=e144]:
+          - link "VOLUTE STEEL POINT BLACK 36MM 7 GROOVES VOLUTE STEEL POINT BLACK 36MM 7 GROOVES 8,95 €" [ref=e145] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/volute-steel-point-black-36mm-7-grooves/
+            - img "VOLUTE STEEL POINT BLACK 36MM 7 GROOVES" [ref=e146]
+            - heading "VOLUTE STEEL POINT BLACK 36MM 7 GROOVES" [level=2] [ref=e147]
+            - generic [ref=e150]: 8,95 €
+            - button [ref=e151]:
+              - img [ref=e152]
+        - listitem [ref=e155]:
+          - link "GOAT CEREMONY TUNGSTEN 24 GRAM GOAT CEREMONY TUNGSTEN 22 GRAM GOAT CEREMONY TUNGSTEN 22/24 GRAM 69,95 €" [ref=e156] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/goat-ceremony-tungsten-22-gram/
+            - img "GOAT CEREMONY TUNGSTEN 24 GRAM GOAT CEREMONY TUNGSTEN 22 GRAM" [ref=e157]
+            - heading "GOAT CEREMONY TUNGSTEN 22/24 GRAM" [level=2] [ref=e158]
+            - generic [ref=e161]: 69,95 €
+            - button [ref=e162]:
+              - img [ref=e163]
+          - generic [ref=e165]: Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit
+      - heading "PROMOTIONS" [level=2] [ref=e180]
+  - contentinfo [ref=e209]:
+    - generic [ref=e211]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e217]
+      - generic [ref=e223]:
+        - textbox "Entrez votre mail :" [ref=e227]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e229] [cursor=pointer]:
+          - img [ref=e230]
+          - text: newsletter
+    - generic [ref=e236]:
+      - generic [ref=e238]:
+        - generic [ref=e240]:
+          - link [ref=e242] [cursor=pointer]:
+            - /url: https://elitedarts.fr
+          - paragraph [ref=e244]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e248] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e249]: Jki-facebook-light
+            - generic [ref=e250]: ףּ
+        - generic [ref=e252]:
+          - heading "Liens rapides" [level=4] [ref=e254]
+          - list [ref=e256]:
+            - listitem [ref=e257]:
+              - link "Boutique" [ref=e258] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e259]: Boutique
+            - listitem [ref=e260]:
+              - link "Promotions" [ref=e261] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e262]: Promotions
+            - listitem [ref=e263]:
+              - link "Nouveautés" [ref=e264] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e265]: Nouveautés
+            - listitem [ref=e266]
+            - listitem [ref=e267]:
+              - link "Panier" [ref=e268] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e269]: Panier
+        - generic [ref=e271]:
+          - heading "Réseaux sociaux" [level=4] [ref=e273]
+          - list [ref=e275]:
+            - listitem [ref=e276]:
+              - link "Facebook" [ref=e277] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e278]: Facebook
+        - generic [ref=e280]:
+          - heading "Contact" [level=4] [ref=e282]
+          - list [ref=e284]:
+            - listitem [ref=e285]:
+              - img [ref=e287]
+              - generic [ref=e289]: Maillane, 13910
+            - listitem [ref=e290]:
+              - link "+33 6 15 63 48 41" [ref=e291] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e293]
+                - generic [ref=e295]: +33 6 15 63 48 41
+            - listitem [ref=e296]:
+              - link "commande@elitedarts.com" [ref=e297] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e299]
+                - generic [ref=e301]: commande@elitedarts.com
+            - listitem [ref=e302]:
+              - link "CGVs et CGUs" [ref=e303] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e304]: CGVs et CGUs
+            - listitem [ref=e305]:
+              - link "Mentions légales" [ref=e306] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e307]: Mentions légales
+            - listitem [ref=e308]:
+              - link "Politique de confidentialité" [ref=e309] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e310]: Politique de confidentialité
+      - paragraph [ref=e318]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e319]: desktop
+  - status [ref=e320]

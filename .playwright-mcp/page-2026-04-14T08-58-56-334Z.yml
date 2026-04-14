@@ -1,0 +1,196 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - main [ref=e77]:
+    - generic [ref=e79]:
+      - generic [ref=e84]:
+        - heading "CONTACTEZ NOUS" [level=2] [ref=e88]:
+          - generic [ref=e89]: CONTACTEZ
+          - text: NOUS
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - generic [ref=e93]: Accueil
+      - generic [ref=e95]:
+        - generic [ref=e97]:
+          - generic [ref=e99]:
+            - heading "Une question ?" [level=5] [ref=e100]
+            - heading "Restons en contact" [level=2] [ref=e102]:
+              - text: Restons
+              - generic [ref=e103]: en contact
+            - paragraph [ref=e105]: "Laissez nous dans le formulaire vos informations nous reviendrons vers vous :"
+          - generic [ref=e107]:
+            - generic [ref=e109]:
+              - generic [ref=e112]:
+                - generic [ref=e115]: 
+                - generic [ref=e116]:
+                  - heading "POSITION" [level=4] [ref=e117]
+                  - paragraph [ref=e118]: France
+                - generic [ref=e120]: 
+              - generic [ref=e123]:
+                - generic [ref=e126]: 﨔
+                - generic [ref=e127]:
+                  - heading "EMAIL" [level=4] [ref=e128]
+                  - paragraph [ref=e129]: commande@elitedarts.fr
+                - generic [ref=e131]: 﨔
+            - generic [ref=e133]:
+              - generic [ref=e136]:
+                - generic [ref=e139]: 
+                - generic [ref=e140]:
+                  - heading "TÉLÉPHONE" [level=4] [ref=e141]
+                  - paragraph [ref=e142]: +33 6 15 63 48 41
+                - generic [ref=e144]: 
+              - generic [ref=e147]:
+                - generic [ref=e150]: 
+                - generic [ref=e151]:
+                  - heading "OUVERTURE" [level=4] [ref=e152]
+                  - paragraph [ref=e153]: Lun - Ven 09:00 - 18:00
+                - generic [ref=e155]: 
+          - generic [ref=e157]:
+            - heading "NOS RÉSEAUX SOCIAUX :" [level=4] [ref=e161]
+            - link "Jki-facebook-light" [ref=e167] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61586928003277
+              - generic [ref=e168]: Jki-facebook-light
+              - generic [ref=e169]: ףּ
+        - generic [ref=e183]:
+          - generic [ref=e185]:
+            - generic [ref=e189]:
+              - generic [ref=e190]: Nom
+              - textbox "Nom" [ref=e191]:
+                - /placeholder: "John Doe "
+            - generic [ref=e195]:
+              - generic [ref=e196]: Téléphone
+              - textbox "Téléphone" [ref=e197]:
+                - /placeholder: "(+33) 4 90 94 56 55 "
+          - generic [ref=e199]:
+            - generic [ref=e203]:
+              - generic [ref=e204]: Email *
+              - textbox "Email *" [ref=e205]:
+                - /placeholder: "youremail@domain.com "
+            - generic [ref=e209]:
+              - generic [ref=e210]: Select
+              - generic [ref=e213] [cursor=pointer]:
+                - generic [ref=e214]: Select
+                - textbox
+          - generic [ref=e218]:
+            - generic [ref=e219]: Message
+            - textbox "Message" [ref=e220]:
+              - /placeholder: "Message "
+          - button "Envoyer" [ref=e223] [cursor=pointer]:
+            - generic [ref=e224]: Envoyer
+  - contentinfo [ref=e225]:
+    - generic [ref=e227]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e233]
+      - generic [ref=e239]:
+        - textbox "Entrez votre mail :" [ref=e243]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e245] [cursor=pointer]:
+          - img [ref=e246]
+          - text: newsletter
+    - generic [ref=e252]:
+      - generic [ref=e254]:
+        - generic [ref=e256]:
+          - link [ref=e258] [cursor=pointer]:
+            - /url: https://elitedarts.fr
+          - paragraph [ref=e260]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e264] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e265]: Jki-facebook-light
+            - generic [ref=e266]: ףּ
+        - generic [ref=e268]:
+          - heading "Liens rapides" [level=4] [ref=e270]
+          - list [ref=e272]:
+            - listitem [ref=e273]:
+              - link "Boutique" [ref=e274] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e275]: Boutique
+            - listitem [ref=e276]:
+              - link "Promotions" [ref=e277] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e278]: Promotions
+            - listitem [ref=e279]:
+              - link "Nouveautés" [ref=e280] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e281]: Nouveautés
+            - listitem [ref=e282]
+            - listitem [ref=e283]:
+              - link "Panier" [ref=e284] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e285]: Panier
+        - generic [ref=e287]:
+          - heading "Réseaux sociaux" [level=4] [ref=e289]
+          - list [ref=e291]:
+            - listitem [ref=e292]:
+              - link "Facebook" [ref=e293] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e294]: Facebook
+        - generic [ref=e296]:
+          - heading "Contact" [level=4] [ref=e298]
+          - list [ref=e300]:
+            - listitem [ref=e301]:
+              - img [ref=e303]
+              - generic [ref=e305]: Maillane, 13910
+            - listitem [ref=e306]:
+              - link "+33 6 15 63 48 41" [ref=e307] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e309]
+                - generic [ref=e311]: +33 6 15 63 48 41
+            - listitem [ref=e312]:
+              - link "commande@elitedarts.com" [ref=e313] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e315]
+                - generic [ref=e317]: commande@elitedarts.com
+            - listitem [ref=e318]:
+              - link "CGVs et CGUs" [ref=e319] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e320]: CGVs et CGUs
+            - listitem [ref=e321]:
+              - link "Mentions légales" [ref=e322] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e323]: Mentions légales
+            - listitem [ref=e324]:
+              - link "Politique de confidentialité" [ref=e325] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e326]: Politique de confidentialité
+      - paragraph [ref=e334]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e335]: desktop
+  - status [ref=e336]

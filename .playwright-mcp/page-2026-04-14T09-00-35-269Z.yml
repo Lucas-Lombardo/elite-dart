@@ -1,0 +1,847 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - button "fermer" [ref=e4] [cursor=pointer]:
+        - generic [ref=e5]: fermer
+        - img [ref=e6]
+      - generic [ref=e12]:
+        - generic [ref=e15]:
+          - group [ref=e16]:
+            - link "Expédition dans les 24 heures" [ref=e17] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+              - img [ref=e18]
+              - paragraph [ref=e21]: Expédition dans les 24 heures
+          - group [ref=e22]:
+            - link "Livraison gratuite à partir de 75 €." [ref=e23] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+              - img [ref=e24]
+              - paragraph [ref=e27]: Livraison gratuite à partir de 75 €.
+          - group [ref=e28]:
+            - link "Programme de fidélité" [ref=e29] [cursor=pointer]:
+              - /url: /loyalty/
+              - img [ref=e30]
+              - paragraph [ref=e33]: Programme de fidélité
+          - group [ref=e34]:
+            - link "Retours dans un délai de 30 jours" [ref=e35] [cursor=pointer]:
+              - /url: /service/retours/
+              - img [ref=e36]
+              - paragraph [ref=e39]: Retours dans un délai de 30 jours
+        - link "avis" [ref=e42] [cursor=pointer]:
+          - /url: https://www.trstd.com/fr-fr/company/dartshopper_b_v_/
+          - text: 140.000+ Avis
+    - banner [ref=e43]:
+      - generic [ref=e45]:
+        - img [ref=e47]
+        - generic [ref=e52]:
+          - link "retour à la page d’accueil" [ref=e53] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e54]: retour à la page d’accueil
+            - img [ref=e55]
+            - img [ref=e60]
+          - generic [ref=e63]:
+            - button "rechercher" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]:
+                - generic [ref=e67]: rechercher
+                - img [ref=e68]
+            - combobox "Qu'est-ce que tu cherches?" [ref=e72]
+        - generic [ref=e73]:
+          - link "Service client disponible Service client" [ref=e74] [cursor=pointer]:
+            - /url: https://help.dartshopper.com/hc/fr
+            - generic [ref=e77]: Service client disponible
+            - generic [ref=e78]: Service client
+          - button "Compte" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]:
+              - generic [ref=e81]: Compte
+              - img [ref=e82]
+          - link "Ma liste de souhaits" [ref=e86] [cursor=pointer]:
+            - /url: /liste-de-souhaits/
+            - generic [ref=e87]: Ma liste de souhaits
+            - img [ref=e88]
+          - button "Panier 0" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]:
+              - generic [ref=e92]: Panier
+              - img [ref=e93]
+              - generic [ref=e100]: "0"
+      - navigation "Main" [ref=e102]:
+        - generic [ref=e103]:
+          - list [ref=e105]:
+            - listitem [ref=e106]:
+              - link "Catégories" [ref=e107] [cursor=pointer]:
+                - /url: /catalog/
+                - text: Catégories
+                - img [ref=e108]
+            - listitem [ref=e111]:
+              - link "Launches" [ref=e112] [cursor=pointer]:
+                - /url: /launches/
+                - text: Launches
+                - img [ref=e113]
+            - listitem [ref=e116]:
+              - link "Joueurs de fléchettes" [ref=e117] [cursor=pointer]:
+                - /url: /joueurs/
+                - text: Joueurs de fléchettes
+                - img [ref=e118]
+            - listitem [ref=e121]:
+              - link "Inspiration" [ref=e122] [cursor=pointer]:
+                - /url: /inspirations/
+                - generic [ref=e125]: Inspiration
+          - generic [ref=e126]:
+            - link "Personnalisation" [ref=e127] [cursor=pointer]:
+              - /url: /personnalisation/
+              - generic [ref=e129]: Personnalisation
+            - link "Nouveauté" [ref=e130] [cursor=pointer]:
+              - /url: /nouveaute/
+              - generic [ref=e132]: Nouveauté
+            - link "Soldes" [ref=e133] [cursor=pointer]:
+              - /url: /vente/
+              - generic [ref=e135]: Soldes
+    - main [ref=e136]:
+      - generic [ref=e137]:
+        - navigation "Breadcrumb" [ref=e138]:
+          - button "Retour" [ref=e139] [cursor=pointer]:
+            - img [ref=e140]
+            - generic [ref=e143]: Retour
+          - list [ref=e145]:
+            - listitem [ref=e146]:
+              - link "home" [ref=e148] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e150]:
+              - generic [ref=e151]: Catalogue
+        - heading "Catalogue" [level=1] [ref=e152]
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - link "Pointe Acier image" [ref=e157] [cursor=pointer]:
+              - /url: /pointe-acier/
+              - img "Pointe Acier image" [ref=e158]
+            - generic [ref=e159]:
+              - heading "Pointe Acier" [level=2] [ref=e160]:
+                - link "Pointe Acier" [ref=e161] [cursor=pointer]:
+                  - /url: /pointe-acier/
+              - list [ref=e162]:
+                - listitem [ref=e163]:
+                  - link "Top 10 Fléchettes Pointe Acier" [ref=e164] [cursor=pointer]:
+                    - /url: /pointe-acier/top-10-flechettes-pointe-acier/
+                - listitem [ref=e165]:
+                  - link "Guide pour choisir vos fléchettes idéales" [ref=e166] [cursor=pointer]:
+                    - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+                - listitem [ref=e167]:
+                  - link "DS Exclusives - Fléchettes Pointe Acier" [ref=e168] [cursor=pointer]:
+                    - /url: /pointe-acier/dartshopper-exclusives-flechettes-pointe-acier/
+                - listitem [ref=e169]:
+                  - link "Fléchettes Pointe Acier Target" [ref=e170] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-target/
+                - listitem [ref=e171]:
+                  - link "Fléchettes Pointe Acier Harrows" [ref=e172] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-harrows/
+              - link "Plus..." [ref=e173] [cursor=pointer]:
+                - /url: /pointe-acier/
+          - generic [ref=e174]:
+            - link "Pointe Plastique image" [ref=e177] [cursor=pointer]:
+              - /url: /pointe-plastique/
+              - img "Pointe Plastique image" [ref=e178]
+            - generic [ref=e179]:
+              - heading "Pointe Plastique" [level=2] [ref=e180]:
+                - link "Pointe Plastique" [ref=e181] [cursor=pointer]:
+                  - /url: /pointe-plastique/
+              - list [ref=e182]:
+                - listitem [ref=e183]:
+                  - link "Top 10 Fléchettes Pointe Plastique" [ref=e184] [cursor=pointer]:
+                    - /url: /pointe-plastique/top-10-flechettes-pointe-plastique/
+                - listitem [ref=e185]:
+                  - link "Fléchettes Pointe Plastique Target" [ref=e186] [cursor=pointer]:
+                    - /url: /pointe-plastique/flechettes-pointe-plastique-target/
+                - listitem [ref=e187]:
+                  - link "Fléchettes Pointe Plastique Harrows" [ref=e188] [cursor=pointer]:
+                    - /url: /pointe-plastique/flechettes-pointe-plastique-harrows/
+                - listitem [ref=e189]:
+                  - link "Fléchettes Pointe Plastique KOTO" [ref=e190] [cursor=pointer]:
+                    - /url: /pointe-plastique/flechettes-pointe-plastique-koto/
+                - listitem [ref=e191]:
+                  - link "Fléchettes Pointe Plastique Winmau" [ref=e192] [cursor=pointer]:
+                    - /url: /pointe-plastique/flechettes-pointe-plastique-winmau/
+              - link "Plus..." [ref=e193] [cursor=pointer]:
+                - /url: /pointe-plastique/
+          - generic [ref=e194]:
+            - link "Cibles image" [ref=e197] [cursor=pointer]:
+              - /url: /cibles/
+              - img "Cibles image" [ref=e198]
+            - generic [ref=e199]:
+              - heading "Cibles" [level=2] [ref=e200]:
+                - link "Cibles" [ref=e201] [cursor=pointer]:
+                  - /url: /cibles/
+              - list [ref=e202]:
+                - listitem [ref=e203]:
+                  - link "Top 10 Cibles" [ref=e204] [cursor=pointer]:
+                    - /url: /cibles/top-10-cibles/
+                - listitem [ref=e205]:
+                  - link "Guide pour choisir votre cible idéale" [ref=e206] [cursor=pointer]:
+                    - /url: /cibles/guide-pour-choisir-votre-cible-ideale/
+                - listitem [ref=e207]:
+                  - link "Cibles Winmau" [ref=e208] [cursor=pointer]:
+                    - /url: /cibles/cibles-winmau/
+                - listitem [ref=e209]:
+                  - link "Cibles KOTO" [ref=e210] [cursor=pointer]:
+                    - /url: /cibles/cibles-koto/
+                - listitem [ref=e211]:
+                  - link "Cibles GOAT" [ref=e212] [cursor=pointer]:
+                    - /url: /cibles/cibles-goat/
+              - link "Plus..." [ref=e213] [cursor=pointer]:
+                - /url: /cibles/
+          - generic [ref=e214]:
+            - link "Cibles Électroniques image" [ref=e217] [cursor=pointer]:
+              - /url: /cibles-electroniques/
+              - img "Cibles Électroniques image" [ref=e218]
+            - generic [ref=e219]:
+              - heading "Cibles Électroniques" [level=2] [ref=e220]:
+                - link "Cibles Électroniques" [ref=e221] [cursor=pointer]:
+                  - /url: /cibles-electroniques/
+              - list [ref=e222]:
+                - listitem [ref=e223]:
+                  - link "Top 10 Cibles Électroniques" [ref=e224] [cursor=pointer]:
+                    - /url: /cibles-electroniques/top-10-cibles-electroniques/
+                - listitem [ref=e225]:
+                  - link "Cibles Électroniques KOTO" [ref=e226] [cursor=pointer]:
+                    - /url: /cibles-electroniques/cibles-electroniques-koto/
+                - listitem [ref=e227]:
+                  - link "Cibles Électroniques GranDarts" [ref=e228] [cursor=pointer]:
+                    - /url: /cibles-electroniques/cibles-electroniques-grandarts/
+                - listitem [ref=e229]:
+                  - link "Cibles Électroniques Karella" [ref=e230] [cursor=pointer]:
+                    - /url: /cibles-electroniques/cibles-electroniques-karella/
+                - listitem [ref=e231]:
+                  - link "Cibles Électroniques Bull's Germany" [ref=e232] [cursor=pointer]:
+                    - /url: /cibles-electroniques/cibles-electroniques-bulls-germany/
+              - link "Plus..." [ref=e233] [cursor=pointer]:
+                - /url: /cibles-electroniques/
+          - generic [ref=e234]:
+            - link "Ailettes image" [ref=e237] [cursor=pointer]:
+              - /url: /ailettes/
+              - img "Ailettes image" [ref=e238]
+            - generic [ref=e239]:
+              - heading "Ailettes" [level=2] [ref=e240]:
+                - link "Ailettes" [ref=e241] [cursor=pointer]:
+                  - /url: /ailettes/
+              - list [ref=e242]:
+                - listitem [ref=e243]:
+                  - link "Top 10 Ailettes" [ref=e244] [cursor=pointer]:
+                    - /url: /ailettes/top-10-ailettes/
+                - listitem [ref=e245]:
+                  - link "Dartshopper Exclusives - Ailettes" [ref=e246] [cursor=pointer]:
+                    - /url: /ailettes/dartshopper-exclusives-ailettes/
+                - listitem [ref=e247]:
+                  - link "Ailettes Target" [ref=e248] [cursor=pointer]:
+                    - /url: /ailettes/ailettes-target/
+                - listitem [ref=e249]:
+                  - link "Ailettes Winmau" [ref=e250] [cursor=pointer]:
+                    - /url: /ailettes/ailettes-winmau/
+                - listitem [ref=e251]:
+                  - link "Ailettes Cuesoul" [ref=e252] [cursor=pointer]:
+                    - /url: /ailettes/ailettes-cuesoul/
+              - link "Plus..." [ref=e253] [cursor=pointer]:
+                - /url: /ailettes/
+          - generic [ref=e254]:
+            - link "Tiges image" [ref=e257] [cursor=pointer]:
+              - /url: /tiges/
+              - img "Tiges image" [ref=e258]
+            - generic [ref=e259]:
+              - heading "Tiges" [level=2] [ref=e260]:
+                - link "Tiges" [ref=e261] [cursor=pointer]:
+                  - /url: /tiges/
+              - list [ref=e262]:
+                - listitem [ref=e263]:
+                  - link "Top 10 Tiges" [ref=e264] [cursor=pointer]:
+                    - /url: /tiges/top-10-tiges/
+                - listitem [ref=e265]:
+                  - link "Tiges Target" [ref=e266] [cursor=pointer]:
+                    - /url: /tiges/tiges-target/
+                - listitem [ref=e267]:
+                  - link "Tiges L-Style" [ref=e268] [cursor=pointer]:
+                    - /url: /tiges/tiges-l-style/
+                - listitem [ref=e269]:
+                  - link "Tiges KOTO" [ref=e270] [cursor=pointer]:
+                    - /url: /tiges/tiges-koto/
+                - listitem [ref=e271]:
+                  - link "Tiges Harrows" [ref=e272] [cursor=pointer]:
+                    - /url: /tiges/tiges-harrows/
+              - link "Plus..." [ref=e273] [cursor=pointer]:
+                - /url: /tiges/
+          - generic [ref=e274]:
+            - link "Tours de Cibles image" [ref=e277] [cursor=pointer]:
+              - /url: /tours-de-cibles/
+              - img "Tours de Cibles image" [ref=e278]
+            - generic [ref=e279]:
+              - heading "Tours de Cibles" [level=2] [ref=e280]:
+                - link "Tours de Cibles" [ref=e281] [cursor=pointer]:
+                  - /url: /tours-de-cibles/
+              - list [ref=e282]:
+                - listitem [ref=e283]:
+                  - link "Top 10 Tours de Cibles" [ref=e284] [cursor=pointer]:
+                    - /url: /tours-de-cibles/top-10-tours-de-cibles/
+                - listitem [ref=e285]:
+                  - link "Koto Tours de Cibles" [ref=e286] [cursor=pointer]:
+                    - /url: /tours-de-cibles/koto-tours-de-cibles/
+                - listitem [ref=e287]:
+                  - link "Winmau Tours de Cibles" [ref=e288] [cursor=pointer]:
+                    - /url: /tours-de-cibles/winmau-tours-de-cibles/
+                - listitem [ref=e289]:
+                  - link "Target Tours de Cibles" [ref=e290] [cursor=pointer]:
+                    - /url: /tours-de-cibles/target-tours-de-cibles/
+                - listitem [ref=e291]:
+                  - link "Red Dragon Tours de Cibles" [ref=e292] [cursor=pointer]:
+                    - /url: /tours-de-cibles/red-dragon-tours-de-cibles/
+              - link "Plus..." [ref=e293] [cursor=pointer]:
+                - /url: /tours-de-cibles/
+          - generic [ref=e294]:
+            - link "Système D'éclairage image" [ref=e297] [cursor=pointer]:
+              - /url: /systeme-declairage/
+              - img "Système D'éclairage image" [ref=e298]
+            - generic [ref=e299]:
+              - heading "Système D'éclairage" [level=2] [ref=e300]:
+                - link "Système D'éclairage" [ref=e301] [cursor=pointer]:
+                  - /url: /systeme-declairage/
+              - list [ref=e302]:
+                - listitem [ref=e303]:
+                  - link "Top 10 Système D'éclairage" [ref=e304] [cursor=pointer]:
+                    - /url: /systeme-declairage/top-10-systeme-declairage/
+                - listitem [ref=e305]:
+                  - link "Winmau Système D'éclairage" [ref=e306] [cursor=pointer]:
+                    - /url: /systeme-declairage/winmau-systeme-declairage/
+                - listitem [ref=e307]:
+                  - link "Target Système D'éclairage" [ref=e308] [cursor=pointer]:
+                    - /url: /systeme-declairage/target-systeme-declairage/
+                - listitem [ref=e309]:
+                  - link "Mission Système D'éclairage" [ref=e310] [cursor=pointer]:
+                    - /url: /systeme-declairage/mission-systeme-declairage/
+                - listitem [ref=e311]:
+                  - link "Bull's Système D'éclairage" [ref=e312] [cursor=pointer]:
+                    - /url: /systeme-declairage/bulls-systeme-declairage/
+              - link "Plus..." [ref=e313] [cursor=pointer]:
+                - /url: /systeme-declairage/
+          - generic [ref=e314]:
+            - link "Tapis image" [ref=e317] [cursor=pointer]:
+              - /url: /tapis/
+              - img "Tapis image" [ref=e318]
+            - generic [ref=e319]:
+              - heading "Tapis" [level=2] [ref=e320]:
+                - link "Tapis" [ref=e321] [cursor=pointer]:
+                  - /url: /tapis/
+              - list [ref=e322]:
+                - listitem [ref=e323]:
+                  - link "Top 10 Tapis" [ref=e324] [cursor=pointer]:
+                    - /url: /tapis/top-10-tapis/
+                - listitem [ref=e325]:
+                  - link "Tapis en Tissu" [ref=e326] [cursor=pointer]:
+                    - /url: /tapis/tapis-en-tissu/
+                - listitem [ref=e327]:
+                  - link "Tapis en Caoutchouc" [ref=e328] [cursor=pointer]:
+                    - /url: /tapis/tapis-en-caoutchouc/
+                - listitem [ref=e329]:
+                  - link "Tapis en mousse" [ref=e330] [cursor=pointer]:
+                    - /url: /tapis/tapis-en-mousse/
+                - listitem [ref=e331]:
+                  - link "Oches Pour Le Tapis" [ref=e332] [cursor=pointer]:
+                    - /url: /tapis/oches-pour-le-tapis/
+          - generic [ref=e333]:
+            - link "Support Cible image" [ref=e336] [cursor=pointer]:
+              - /url: /support-cible/
+              - img "Support Cible image" [ref=e337]
+            - generic [ref=e338]:
+              - heading "Support Cible" [level=2] [ref=e339]:
+                - link "Support Cible" [ref=e340] [cursor=pointer]:
+                  - /url: /support-cible/
+              - list [ref=e341]
+          - generic [ref=e342]:
+            - link "Tableaux de Score image" [ref=e345] [cursor=pointer]:
+              - /url: /tableaux-de-score/
+              - img "Tableaux de Score image" [ref=e346]
+            - generic [ref=e347]:
+              - heading "Tableaux de Score" [level=2] [ref=e348]:
+                - link "Tableaux de Score" [ref=e349] [cursor=pointer]:
+                  - /url: /tableaux-de-score/
+              - list [ref=e350]:
+                - listitem [ref=e351]:
+                  - link "Top 10 Tableaux de Score" [ref=e352] [cursor=pointer]:
+                    - /url: /tableaux-de-score/top-10-tableaux-de-score/
+                - listitem [ref=e353]:
+                  - link "Autoscoring" [ref=e354] [cursor=pointer]:
+                    - /url: /tableaux-de-score/tableaux-de-score-autoscoring/
+                - listitem [ref=e355]:
+                  - link "Tableaux Blancs" [ref=e356] [cursor=pointer]:
+                    - /url: /tableaux-de-score/tableaux-blancs/
+                - listitem [ref=e357]:
+                  - link "Tableaux d'affichage électroniques" [ref=e358] [cursor=pointer]:
+                    - /url: /tableaux-de-score/tableaux-daffichage-electroniques/
+                - listitem [ref=e359]:
+                  - link "Tableaux de Craie" [ref=e360] [cursor=pointer]:
+                    - /url: /tableaux-de-score/tableaux-de-craie/
+              - link "Plus..." [ref=e361] [cursor=pointer]:
+                - /url: /tableaux-de-score/
+          - generic [ref=e362]:
+            - link "Sets image" [ref=e365] [cursor=pointer]:
+              - /url: /sets/
+              - img "Sets image" [ref=e366]
+            - generic [ref=e367]:
+              - heading "Sets" [level=2] [ref=e368]:
+                - link "Sets" [ref=e369] [cursor=pointer]:
+                  - /url: /sets/
+              - list [ref=e370]:
+                - listitem [ref=e371]:
+                  - link "Top 10 Sets" [ref=e372] [cursor=pointer]:
+                    - /url: /sets/top-10-sets/
+          - generic [ref=e373]:
+            - link "Armoires image" [ref=e376] [cursor=pointer]:
+              - /url: /armoires/
+              - img "Armoires image" [ref=e377]
+            - generic [ref=e378]:
+              - heading "Armoires" [level=2] [ref=e379]:
+                - link "Armoires" [ref=e380] [cursor=pointer]:
+                  - /url: /armoires/
+              - list [ref=e381]:
+                - listitem [ref=e382]:
+                  - link "Top 10 Armoires" [ref=e383] [cursor=pointer]:
+                    - /url: /armoires/top-10-armoires/
+                - listitem [ref=e384]:
+                  - link "Coffret" [ref=e385] [cursor=pointer]:
+                    - /url: /armoires/coffret/
+                - listitem [ref=e386]:
+                  - link "Coffret + Set" [ref=e387] [cursor=pointer]:
+                    - /url: /armoires/coffret-set/
+          - generic [ref=e388]:
+            - link "Accessoires image" [ref=e391] [cursor=pointer]:
+              - /url: /accessoires/
+              - img "Accessoires image" [ref=e392]
+            - generic [ref=e393]:
+              - heading "Accessoires" [level=2] [ref=e394]:
+                - link "Accessoires" [ref=e395] [cursor=pointer]:
+                  - /url: /accessoires/
+              - list [ref=e396]:
+                - listitem [ref=e397]:
+                  - link "Top 10 Accessoires" [ref=e398] [cursor=pointer]:
+                    - /url: /accessoires/top-10-accessoires/
+                - listitem [ref=e399]:
+                  - link "Accessoires Pointe Acier" [ref=e400] [cursor=pointer]:
+                    - /url: /accessoires/accessoires-pointe-acier/
+                - listitem [ref=e401]:
+                  - link "Accessoires Pointe Plastique" [ref=e402] [cursor=pointer]:
+                    - /url: /accessoires/accessoires-pointe-plastique/
+                - listitem [ref=e403]:
+                  - link "Accessoires Cibles" [ref=e404] [cursor=pointer]:
+                    - /url: /accessoires/accessoires-cibles/
+                - listitem [ref=e405]:
+                  - link "Accessoires Ailettes" [ref=e406] [cursor=pointer]:
+                    - /url: /accessoires/accessoires-ailettes/
+              - link "Plus..." [ref=e407] [cursor=pointer]:
+                - /url: /accessoires/
+          - generic [ref=e408]:
+            - link "Étuis image" [ref=e411] [cursor=pointer]:
+              - /url: /etuis/
+              - img "Étuis image" [ref=e412]
+            - generic [ref=e413]:
+              - heading "Étuis" [level=2] [ref=e414]:
+                - link "Étuis" [ref=e415] [cursor=pointer]:
+                  - /url: /etuis/
+              - list [ref=e416]:
+                - listitem [ref=e417]:
+                  - link "Top 10 Étuis" [ref=e418] [cursor=pointer]:
+                    - /url: /etuis/top-10-etuis/
+                - listitem [ref=e419]:
+                  - link "Étuis KOTO" [ref=e420] [cursor=pointer]:
+                    - /url: /etuis/etuis-koto/
+                - listitem [ref=e421]:
+                  - link "Étuis Target" [ref=e422] [cursor=pointer]:
+                    - /url: /etuis/etuis-target/
+                - listitem [ref=e423]:
+                  - link "Étuis Winmau" [ref=e424] [cursor=pointer]:
+                    - /url: /etuis/etuis-winmau/
+                - listitem [ref=e425]:
+                  - link "Étuis Harrows" [ref=e426] [cursor=pointer]:
+                    - /url: /etuis/etuis-harrows/
+              - link "Plus..." [ref=e427] [cursor=pointer]:
+                - /url: /etuis/
+          - generic [ref=e428]:
+            - link "Personnalisation image" [ref=e431] [cursor=pointer]:
+              - /url: /personnalisation/
+              - img "Personnalisation image" [ref=e432]
+            - generic [ref=e433]:
+              - heading "Personnalisation" [level=2] [ref=e434]:
+                - link "Personnalisation" [ref=e435] [cursor=pointer]:
+                  - /url: /personnalisation/
+              - list [ref=e436]:
+                - listitem [ref=e437]:
+                  - link "Fléchettes Personnalisées" [ref=e438] [cursor=pointer]:
+                    - /url: /personnalisation/flechettes-personnalisees/
+                - listitem [ref=e439]:
+                  - link "Ailettes Personnalisées" [ref=e440] [cursor=pointer]:
+                    - /url: /personnalisation/ailettes-personnalisees/
+                - listitem [ref=e441]:
+                  - link "Tiges Personnalisées" [ref=e442] [cursor=pointer]:
+                    - /url: /personnalisation/tiges-personnalisees/
+                - listitem [ref=e443]:
+                  - link "Étuis Personnalisées" [ref=e444] [cursor=pointer]:
+                    - /url: /personnalisation/etuis-personnalisees/
+                - listitem [ref=e445]:
+                  - link "Tours de Cibles Personnalisées" [ref=e446] [cursor=pointer]:
+                    - /url: /personnalisation/tours-de-cibles-personnalisees/
+              - link "Plus..." [ref=e447] [cursor=pointer]:
+                - /url: /personnalisation/
+          - generic [ref=e448]:
+            - link "Chemises image" [ref=e451] [cursor=pointer]:
+              - /url: /chemises/
+              - img "Chemises image" [ref=e452]
+            - generic [ref=e453]:
+              - heading "Chemises" [level=2] [ref=e454]:
+                - link "Chemises" [ref=e455] [cursor=pointer]:
+                  - /url: /chemises/
+              - list [ref=e456]:
+                - listitem [ref=e457]:
+                  - link "Top 10 Chemises" [ref=e458] [cursor=pointer]:
+                    - /url: /chemises/top-10-chemises/
+                - listitem [ref=e459]:
+                  - link "Chemise de fléchettes Target" [ref=e460] [cursor=pointer]:
+                    - /url: /chemises/chemise-de-flechettes-target/
+                - listitem [ref=e461]:
+                  - link "Chemise de fléchettes Winmau" [ref=e462] [cursor=pointer]:
+                    - /url: /chemises/chemise-de-flechettes-winmau/
+                - listitem [ref=e463]:
+                  - link "Chemise de fléchettes Mission" [ref=e464] [cursor=pointer]:
+                    - /url: /chemises/chemise-de-flechettes-mission/
+                - listitem [ref=e465]:
+                  - link "Chemise de fléchettes Unicorn" [ref=e466] [cursor=pointer]:
+                    - /url: /chemises/chemise-de-flechettes-unicorn/
+              - link "Plus..." [ref=e467] [cursor=pointer]:
+                - /url: /chemises/
+          - generic [ref=e468]:
+            - link "Joueurs image" [ref=e471] [cursor=pointer]:
+              - /url: /joueurs/
+              - img "Joueurs image" [ref=e472]
+            - generic [ref=e473]:
+              - heading "Joueurs" [level=2] [ref=e474]:
+                - link "Joueurs" [ref=e475] [cursor=pointer]:
+                  - /url: /joueurs/
+              - list [ref=e476]:
+                - listitem [ref=e477]:
+                  - link "Luke Littler" [ref=e478] [cursor=pointer]:
+                    - /url: /joueurs/luke-littler/
+                - listitem [ref=e479]:
+                  - link "Luke Humphries" [ref=e480] [cursor=pointer]:
+                    - /url: /joueurs/luke-humphries/
+                - listitem [ref=e481]:
+                  - link "Gian van Veen" [ref=e482] [cursor=pointer]:
+                    - /url: /joueurs/gian-van-veen/
+                - listitem [ref=e483]:
+                  - link "Michael van Gerwen" [ref=e484] [cursor=pointer]:
+                    - /url: /joueurs/michael-van-gerwen/
+                - listitem [ref=e485]:
+                  - link "Jonny Clayton" [ref=e486] [cursor=pointer]:
+                    - /url: /joueurs/jonny-clayton/
+              - link "Plus..." [ref=e487] [cursor=pointer]:
+                - /url: /joueurs/
+          - generic [ref=e488]:
+            - link "Vente image" [ref=e491] [cursor=pointer]:
+              - /url: /vente/
+              - img "Vente image" [ref=e492]
+            - generic [ref=e493]:
+              - heading "Vente" [level=2] [ref=e494]:
+                - link "Vente" [ref=e495] [cursor=pointer]:
+                  - /url: /vente/
+              - list [ref=e496]:
+                - listitem [ref=e497]:
+                  - link "Deuxième chance" [ref=e498] [cursor=pointer]:
+                    - /url: /vente/deuxieme-chance/
+          - generic [ref=e499]:
+            - link "Launches image" [ref=e502] [cursor=pointer]:
+              - /url: /launches/
+              - img "Launches image" [ref=e503]
+            - generic [ref=e504]:
+              - heading "Launches" [level=2] [ref=e505]:
+                - link "Launches" [ref=e506] [cursor=pointer]:
+                  - /url: /launches/
+              - list [ref=e507]:
+                - listitem [ref=e508]:
+                  - link "Star Wars launch" [ref=e509] [cursor=pointer]:
+                    - /url: /launches/target-star-wars-launch/
+                - listitem [ref=e510]:
+                  - link "Target launch" [ref=e511] [cursor=pointer]:
+                    - /url: /launches/target-launch/
+                - listitem [ref=e512]:
+                  - link "Winmau launch" [ref=e513] [cursor=pointer]:
+                    - /url: /launches/winmau-launch/
+                - listitem [ref=e514]:
+                  - link "Red Dragon launch" [ref=e515] [cursor=pointer]:
+                    - /url: /launches/red-dragon-launch/
+                - listitem [ref=e516]:
+                  - link "Harrows launch" [ref=e517] [cursor=pointer]:
+                    - /url: /launches/harrows-launch/
+          - generic [ref=e518]:
+            - link "Nouveauté image" [ref=e521] [cursor=pointer]:
+              - /url: /nouveaute/
+              - img "Nouveauté image" [ref=e522]
+            - generic [ref=e523]:
+              - heading "Nouveauté" [level=2] [ref=e524]:
+                - link "Nouveauté" [ref=e525] [cursor=pointer]:
+                  - /url: /nouveaute/
+              - list [ref=e526]
+          - generic [ref=e529]:
+            - heading "Brands" [level=2] [ref=e530]:
+              - link "Brands" [ref=e531] [cursor=pointer]:
+                - /url: /brands/
+            - list [ref=e532]:
+              - listitem [ref=e533]:
+                - link "Target" [ref=e534] [cursor=pointer]:
+                  - /url: /brands/target/
+              - listitem [ref=e535]:
+                - link "Winmau" [ref=e536] [cursor=pointer]:
+                  - /url: /brands/winmau/
+              - listitem [ref=e537]:
+                - link "KOTO" [ref=e538] [cursor=pointer]:
+                  - /url: /brands/koto/
+              - listitem [ref=e539]:
+                - link "Red Dragon" [ref=e540] [cursor=pointer]:
+                  - /url: /brands/red-dragon/
+              - listitem [ref=e541]:
+                - link "Scolia" [ref=e542] [cursor=pointer]:
+                  - /url: /brands/scolia/
+            - link "Plus..." [ref=e543] [cursor=pointer]:
+              - /url: /brands/
+          - generic [ref=e544]:
+            - link "Autoscoring image" [ref=e547] [cursor=pointer]:
+              - /url: /autoscoring/
+              - img "Autoscoring image" [ref=e548]
+            - generic [ref=e549]:
+              - heading "Autoscoring" [level=2] [ref=e550]:
+                - link "Autoscoring" [ref=e551] [cursor=pointer]:
+                  - /url: /autoscoring/
+              - list [ref=e552]:
+                - listitem [ref=e553]:
+                  - link "Scolia" [ref=e554] [cursor=pointer]:
+                    - /url: /autoscoring/scolia-scoring-systems/
+                - listitem [ref=e555]:
+                  - link "Target Omni" [ref=e556] [cursor=pointer]:
+                    - /url: /autoscoring/target-omni/
+                - listitem [ref=e557]:
+                  - link "Autodarts" [ref=e558] [cursor=pointer]:
+                    - /url: /autoscoring/autodarts-scoring-systems/
+          - generic [ref=e559]:
+            - link "Pointes Acier image" [ref=e562] [cursor=pointer]:
+              - /url: /pointes-acier/
+              - img "Pointes Acier image" [ref=e563]
+            - generic [ref=e564]:
+              - heading "Pointes Acier" [level=2] [ref=e565]:
+                - link "Pointes Acier" [ref=e566] [cursor=pointer]:
+                  - /url: /pointes-acier/
+              - list [ref=e567]:
+                - listitem [ref=e568]:
+                  - link "Pointes acier standard" [ref=e569] [cursor=pointer]:
+                    - /url: /pointes-acier/pointes-acier-standard/
+                - listitem [ref=e570]:
+                  - link "Target Swiss Points" [ref=e571] [cursor=pointer]:
+                    - /url: /pointes-acier/target-swiss-points/
+                - listitem [ref=e572]:
+                  - link "Harrows Quick Points" [ref=e573] [cursor=pointer]:
+                    - /url: /pointes-acier/harrows-quick-points/
+                - listitem [ref=e574]:
+                  - link "Winmau Switch Points" [ref=e575] [cursor=pointer]:
+                    - /url: /pointes-acier/winmau-switch-points/
+    - contentinfo [ref=e576]:
+      - article [ref=e578]:
+        - generic [ref=e580]:
+          - generic [ref=e582]:
+            - generic [ref=e583]: •
+            - generic [ref=e584]: 140.000+ Avis
+          - generic [ref=e587]:
+            - group [ref=e588]:
+              - img [ref=e589]
+              - paragraph [ref=e592]:
+                - text: Expédition dans les
+                - strong [ref=e593]: 24 heures
+            - group [ref=e594]:
+              - img [ref=e595]
+              - paragraph [ref=e598]:
+                - text: Retours dans un délai de
+                - strong [ref=e599]: 30 jours
+            - group [ref=e600]:
+              - img [ref=e601]
+              - paragraph [ref=e604]:
+                - strong [ref=e605]: Livraison gratuite
+                - text: à partir de 75 €.
+            - group [ref=e606]:
+              - img [ref=e607]
+              - paragraph [ref=e610]:
+                - text: Expédition dans les
+                - strong [ref=e611]: 24 heures
+            - group [ref=e612]:
+              - img [ref=e613]
+              - paragraph [ref=e616]:
+                - text: Retours dans un délai de
+                - strong [ref=e617]: 30 jours
+            - group [ref=e618]:
+              - img [ref=e619]
+              - paragraph [ref=e622]:
+                - strong [ref=e623]: Livraison gratuite
+                - text: à partir de 75 €.
+            - group [ref=e624]:
+              - img [ref=e625]
+              - paragraph [ref=e628]:
+                - text: Expédition dans les
+                - strong [ref=e629]: 24 heures
+            - group [ref=e630]:
+              - img [ref=e631]
+              - paragraph [ref=e634]:
+                - text: Retours dans un délai de
+                - strong [ref=e635]: 30 jours
+            - group [ref=e636]:
+              - img [ref=e637]
+              - paragraph [ref=e640]:
+                - strong [ref=e641]: Livraison gratuite
+                - text: à partir de 75 €.
+        - generic [ref=e642]:
+          - img [ref=e643]
+          - img [ref=e648]
+      - generic [ref=e653]:
+        - link "Questions fréquemment posées Réponse directe" [ref=e654] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr/sections/29997693722525-FAQ
+          - generic [ref=e656]:
+            - generic [ref=e658]: Questions fréquemment posées
+            - generic [ref=e659]: Réponse directe
+        - link "Envoyer un e-mail Réponse sous 1 jour ouvrable" [ref=e660] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr
+          - generic [ref=e662]:
+            - generic [ref=e664]: Envoyer un e-mail
+            - generic [ref=e665]: Réponse sous 1 jour ouvrable
+        - link "Discuter avec Dartshopper Service client disponible Le chat est disponible 24h/24 et 7j/7" [ref=e666] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr
+          - generic [ref=e668]:
+            - generic [ref=e669]:
+              - generic [ref=e670]: Discuter avec Dartshopper
+              - generic [ref=e673]: Service client disponible
+            - generic [ref=e674]: Le chat est disponible 24h/24 et 7j/7
+        - link "Appelez-nous au +33 366 88 03 41 Service client disponible Disponible en semaine de 10h00 à 17h00" [ref=e675] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr/articles/11468113586333-Accessibilit%C3%A9-t%C3%A9l%C3%A9phonique
+          - generic [ref=e677]:
+            - generic [ref=e678]:
+              - generic [ref=e679]: Appelez-nous au +33 366 88 03 41
+              - generic [ref=e682]: Service client disponible
+            - generic [ref=e683]: Disponible en semaine de 10h00 à 17h00
+      - generic [ref=e688]:
+        - generic [ref=e689]:
+          - heading "Abonez-vous à notre bulletin" [level=2] [ref=e690]
+          - paragraph [ref=e691]: Recevez les dernières offres et promotions
+        - generic [ref=e692]:
+          - textbox "Adresse email" [ref=e697]
+          - button "Abonnez-vous dès maintenant à notre newsletter S'abonner!" [ref=e698] [cursor=pointer]:
+            - generic [ref=e699]:
+              - generic [ref=e700]: Abonnez-vous dès maintenant à notre newsletter
+              - generic [ref=e701]: S'abonner!
+      - generic [ref=e702]:
+        - navigation [ref=e703]:
+          - generic [ref=e704]:
+            - heading "Customer Service" [level=3] [ref=e705]
+            - link "Informations de contact" [ref=e707] [cursor=pointer]:
+              - /url: /service/informations-de-contact/
+            - link "Expédition & Livraison" [ref=e709] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+            - link "Retours" [ref=e711] [cursor=pointer]:
+              - /url: /service/retours/
+            - link "Modes de paiement" [ref=e713] [cursor=pointer]:
+              - /url: /service/payment-methods/
+            - link "Devis" [ref=e715] [cursor=pointer]:
+              - /url: https://help.dartshopper.com/hc/fr/requests/new?ticket_form_id=14815304393245
+          - generic [ref=e716]:
+            - heading "About Us & Services" [level=3] [ref=e717]
+            - link "À propos de nous" [ref=e719] [cursor=pointer]:
+              - /url: /service/a-propos-de-nous/
+            - link "Blogs" [ref=e721] [cursor=pointer]:
+              - /url: /blog/
+            - link "Points de fidélité" [ref=e723] [cursor=pointer]:
+              - /url: /loyalty/
+            - link "Codes de réduction & Bons cadeaux" [ref=e725] [cursor=pointer]:
+              - /url: /service/code-de-reduction-carte-cadeau/
+          - generic [ref=e726]:
+            - heading "Account" [level=3] [ref=e727]
+            - link "Mon Compte" [ref=e729] [cursor=pointer]:
+              - /url: /account/
+            - link "Se connecter" [ref=e731] [cursor=pointer]:
+              - /url: /login/
+            - link "S'inscrire" [ref=e733] [cursor=pointer]:
+              - /url: /signup/
+            - link "Mot de passe oublié" [ref=e735] [cursor=pointer]:
+              - /url: /forgot-password/
+            - link "Statut de commande" [ref=e737] [cursor=pointer]:
+              - /url: /account/orders/
+            - link "Historique des commandes" [ref=e739] [cursor=pointer]:
+              - /url: /account/orders/
+            - link "Liste de souhaits" [ref=e741] [cursor=pointer]:
+              - /url: /account/wishlist/
+            - link "Préférences" [ref=e743] [cursor=pointer]:
+              - /url: /account/address-book/
+          - generic [ref=e744]:
+            - heading "Shopping & Inspiration" [level=3] [ref=e745]
+            - link "Aide à la décision de fléchettes" [ref=e747] [cursor=pointer]:
+              - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+            - link "Promotions" [ref=e749] [cursor=pointer]:
+              - /url: /vente/
+            - link "Nouveautés" [ref=e751] [cursor=pointer]:
+              - /url: /nouveaute/
+            - link "Launches" [ref=e753] [cursor=pointer]:
+              - /url: /launches/
+            - link "Marques" [ref=e755] [cursor=pointer]:
+              - /url: /brands/
+            - link "Personnalisation de produit" [ref=e757] [cursor=pointer]:
+              - /url: /personnalisation/
+            - link "Catégories de produits" [ref=e759] [cursor=pointer]:
+              - /url: /catalog/
+          - article [ref=e760]:
+            - generic [ref=e761]:
+              - heading "Suivez-nous sur les réseaux sociaux" [level=4] [ref=e762]
+              - generic [ref=e763]:
+                - link "facebook" [ref=e764] [cursor=pointer]:
+                  - /url: https://www.facebook.com/dartshoppercom/
+                  - img [ref=e765]
+                - link "instagram" [ref=e767] [cursor=pointer]:
+                  - /url: https://www.instagram.com/dartshopper
+                  - img [ref=e768]
+                - link "youtube" [ref=e770] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UC6lpgmsTNlEbC6b4Cc7PFGg
+                  - img [ref=e771]
+                - link "tiktok" [ref=e773] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@dartshopper
+                  - img [ref=e774]
+            - generic [ref=e776]:
+              - heading "Téléchargez l’application" [level=4] [ref=e777]
+              - generic [ref=e778]:
+                - link "Download the IOS app" [ref=e779] [cursor=pointer]:
+                  - /url: https://apps.apple.com/fr/app/dartshopper/id6739139442
+                  - img "App store button" [ref=e780]
+                - link "Download the android app" [ref=e781] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=com.dartshopper
+                  - img "Playstore button" [ref=e782]
+        - article [ref=e783]:
+          - paragraph [ref=e784]: © 2014 - 2026 · Dartshopper B.V.
+          - generic [ref=e785]:
+            - link "Conditions générales" [ref=e786] [cursor=pointer]:
+              - /url: /service/conditions-generales/
+            - link "Politique de confidentialité" [ref=e787] [cursor=pointer]:
+              - /url: /service/confidentialite/
+            - link "Cookies" [ref=e788] [cursor=pointer]:
+              - /url: /service/cookies/
+      - generic [ref=e790]:
+        - link "Payment method Klarna Payment method Paypal Payment method Maestro Payment method Mastercard Visa payment method Payment method Google Pay Payment method Apple Pay Payment method IBAN Payment method Bancontact Payment method Creditcard Payment method KBC Payment method Cartes Bancaires" [ref=e791] [cursor=pointer]:
+          - /url: /service/payment-methods/
+          - img "Payment method Klarna" [ref=e793]
+          - img "Payment method Paypal" [ref=e795]
+          - img "Payment method Maestro" [ref=e797]
+          - img "Payment method Mastercard" [ref=e799]
+          - img "Visa payment method" [ref=e801]
+          - img "Payment method Google Pay" [ref=e803]
+          - img "Payment method Apple Pay" [ref=e805]
+          - img "Payment method IBAN" [ref=e807]
+          - img "Payment method Bancontact" [ref=e809]
+          - img "Payment method Creditcard" [ref=e811]
+          - img "Payment method KBC" [ref=e813]
+          - img "Payment method Cartes Bancaires" [ref=e815]
+        - link "Delivery method UPS Delivery method GLS Delivery method Colisprive Delivery method Fedex" [ref=e816] [cursor=pointer]:
+          - /url: /service/frais-de-livraison-et-delais-de-livraison/
+          - img "Delivery method UPS" [ref=e818]
+          - img "Delivery method GLS" [ref=e820]
+          - img "Delivery method Colisprive" [ref=e822]
+          - img "Delivery method Fedex" [ref=e824]
+  - alert [ref=e825]

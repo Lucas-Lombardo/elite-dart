@@ -1,0 +1,174 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - main [ref=e77]:
+    - generic [ref=e79]:
+      - generic [ref=e84]:
+        - generic [ref=e86]:
+          - heading "Votre Compte" [level=2] [ref=e88]:
+            - text: Votre
+            - generic [ref=e89]: Compte
+          - paragraph [ref=e91]: Vous retrouverez ici, la liste de vos commandes et vous informations de livraisons, facturations.
+        - list [ref=e93]:
+          - listitem [ref=e94]:
+            - generic [ref=e95]: Accueil
+          - listitem [ref=e96]:
+            - img [ref=e98]
+            - generic [ref=e100]: Mon compte
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "Se connecter" [level=2] [ref=e110]
+          - generic [ref=e111]:
+            - paragraph [ref=e112]:
+              - generic [ref=e113]:
+                - text: Identifiant ou e-mail *
+                - generic [ref=e114]: Obligatoire
+              - textbox "Identifiant ou e-mail Obligatoire" [ref=e115]
+            - paragraph [ref=e116]:
+              - generic [ref=e117]:
+                - text: Mot de passe *
+                - generic [ref=e118]: Obligatoire
+              - generic [ref=e119]:
+                - textbox "Mot de passe Obligatoire" [ref=e120]
+                - button "Afficher le mot de passe" [ref=e121] [cursor=pointer]
+            - paragraph [ref=e122]:
+              - generic [ref=e123]:
+                - checkbox "Se souvenir de moi" [ref=e124]
+                - text: Se souvenir de moi
+              - button "Se connecter" [ref=e125] [cursor=pointer]
+            - paragraph [ref=e126]:
+              - link "Mot de passe perdu ?" [ref=e127] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mon-compte-2/lost-password/
+        - generic [ref=e128]:
+          - heading "S’inscrire" [level=2] [ref=e129]
+          - generic [ref=e130]:
+            - paragraph [ref=e131]:
+              - generic [ref=e132]:
+                - text: Adresse e-mail *
+                - generic [ref=e133]: Obligatoire
+              - textbox "Adresse e-mail Obligatoire" [ref=e134]
+            - paragraph [ref=e135]: Un lien permettant de définir un nouveau mot de passe sera envoyé à votre adresse e-mail.
+            - paragraph [ref=e137]:
+              - text: Vos données personnelles seront utilisées pour vous accompagner au cours de votre visite du site web, gérer l’accès à votre compte, et pour d’autres raisons décrites dans notre
+              - link "politique de confidentialité" [ref=e138] [cursor=pointer]:
+                - /url: ""
+              - text: .
+            - paragraph [ref=e139]:
+              - button "S’inscrire" [ref=e140] [cursor=pointer]
+  - contentinfo [ref=e141]:
+    - generic [ref=e143]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e149]
+      - generic [ref=e155]:
+        - textbox "Entrez votre mail :" [ref=e159]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e161] [cursor=pointer]:
+          - img [ref=e162]
+          - text: newsletter
+    - generic [ref=e168]:
+      - generic [ref=e170]:
+        - generic [ref=e172]:
+          - link [ref=e174] [cursor=pointer]:
+            - /url: https://elitedarts.fr
+          - paragraph [ref=e176]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e180] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e181]: Jki-facebook-light
+            - generic [ref=e182]: ףּ
+        - generic [ref=e184]:
+          - heading "Liens rapides" [level=4] [ref=e186]
+          - list [ref=e188]:
+            - listitem [ref=e189]:
+              - link "Boutique" [ref=e190] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e191]: Boutique
+            - listitem [ref=e192]:
+              - link "Promotions" [ref=e193] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e194]: Promotions
+            - listitem [ref=e195]:
+              - link "Nouveautés" [ref=e196] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e197]: Nouveautés
+            - listitem [ref=e198]
+            - listitem [ref=e199]:
+              - link "Panier" [ref=e200] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e201]: Panier
+        - generic [ref=e203]:
+          - heading "Réseaux sociaux" [level=4] [ref=e205]
+          - list [ref=e207]:
+            - listitem [ref=e208]:
+              - link "Facebook" [ref=e209] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e210]: Facebook
+        - generic [ref=e212]:
+          - heading "Contact" [level=4] [ref=e214]
+          - list [ref=e216]:
+            - listitem [ref=e217]:
+              - img [ref=e219]
+              - generic [ref=e221]: Maillane, 13910
+            - listitem [ref=e222]:
+              - link "+33 6 15 63 48 41" [ref=e223] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e225]
+                - generic [ref=e227]: +33 6 15 63 48 41
+            - listitem [ref=e228]:
+              - link "commande@elitedarts.com" [ref=e229] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e231]
+                - generic [ref=e233]: commande@elitedarts.com
+            - listitem [ref=e234]:
+              - link "CGVs et CGUs" [ref=e235] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e236]: CGVs et CGUs
+            - listitem [ref=e237]:
+              - link "Mentions légales" [ref=e238] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e239]: Mentions légales
+            - listitem [ref=e240]:
+              - link "Politique de confidentialité" [ref=e241] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e242]: Politique de confidentialité
+      - paragraph [ref=e250]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e251]: desktop
+  - status [ref=e252]

@@ -1,0 +1,335 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - main [ref=e77]:
+    - generic [ref=e79]:
+      - heading "Découvrez nos produits en nouveautés :" [level=2] [ref=e87]
+      - generic [ref=e88]:
+        - generic [ref=e91]:
+          - generic [ref=e93]:
+            - heading "Prix" [level=3] [ref=e95]
+            - generic [ref=e97]:
+              - generic [ref=e99]:
+                - generic [ref=e101]: €0.00
+                - generic [ref=e102]: €180.00
+              - textbox [ref=e108]: 0;180
+          - generic [ref=e110]:
+            - heading "Catégories" [level=3] [ref=e112]
+            - list [ref=e114]:
+              - listitem [ref=e115]:
+                - generic [ref=e116] [cursor=pointer]: Accessoire
+              - listitem [ref=e117]:
+                - generic [ref=e118] [cursor=pointer]: Ailette
+              - listitem [ref=e119]:
+                - generic [ref=e120] [cursor=pointer]: Fléchettes
+              - listitem [ref=e121]:
+                - generic [ref=e122] [cursor=pointer]: Housse
+              - listitem [ref=e123]:
+                - generic [ref=e124] [cursor=pointer]: Lumière
+              - listitem [ref=e125]:
+                - generic [ref=e126] [cursor=pointer]: Pointe
+              - listitem [ref=e127]:
+                - generic [ref=e128] [cursor=pointer]: Set
+              - listitem [ref=e129]:
+                - generic [ref=e130] [cursor=pointer]: Surround
+              - listitem [ref=e131]:
+                - generic [ref=e132] [cursor=pointer]: Tapis
+              - listitem [ref=e133]:
+                - generic [ref=e134] [cursor=pointer]: Tiges
+              - listitem [ref=e135]:
+                - generic [ref=e136] [cursor=pointer]: Trépied
+              - listitem [ref=e137]:
+                - generic [ref=e138] [cursor=pointer]: Cible
+          - generic [ref=e140]:
+            - heading "Marque" [level=3] [ref=e142]
+            - list [ref=e144]:
+              - listitem [ref=e145]:
+                - generic [ref=e146] [cursor=pointer]: Bullet
+              - listitem [ref=e147]:
+                - generic [ref=e148] [cursor=pointer]: Goat
+              - listitem [ref=e149]:
+                - generic [ref=e150] [cursor=pointer]: Unicorn
+              - listitem [ref=e151]:
+                - generic [ref=e152] [cursor=pointer]: XQ
+          - generic [ref=e154]:
+            - heading "Poids" [level=3] [ref=e156]
+            - list [ref=e158]:
+              - listitem [ref=e159]:
+                - checkbox "20G" [ref=e160] [cursor=pointer]
+                - text: 20G
+              - listitem [ref=e161]:
+                - checkbox "21.5G" [ref=e162] [cursor=pointer]
+                - text: 21.5G
+              - listitem [ref=e163]:
+                - checkbox "21G" [ref=e164] [cursor=pointer]
+                - text: 21G
+              - listitem [ref=e165]:
+                - checkbox "22G" [ref=e166] [cursor=pointer]
+                - text: 22G
+              - listitem [ref=e167]:
+                - checkbox "23.5G" [ref=e168] [cursor=pointer]
+                - text: 23.5G
+              - listitem [ref=e169]:
+                - checkbox "23G" [ref=e170] [cursor=pointer]
+                - text: 23G
+              - listitem [ref=e171]:
+                - checkbox "24G" [ref=e172] [cursor=pointer]
+                - text: 24G
+              - listitem [ref=e173]:
+                - checkbox "25G" [ref=e174] [cursor=pointer]
+                - text: 25G
+              - listitem [ref=e175]:
+                - checkbox "26G" [ref=e176] [cursor=pointer]
+                - text: 26G
+        - list [ref=e181]:
+          - listitem [ref=e182]:
+            - link "GOAT Curveball 95% Tungstène Fléchettes precision dart courbe GOAT Curveball 95% Tungstène 23g Fléchettes x3 79,95 €" [ref=e183] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/goat-curveball-95-tungstene-23g-flechettes-x3/
+              - img "GOAT Curveball 95% Tungstène Fléchettes precision dart courbe" [ref=e184]
+              - heading "GOAT Curveball 95% Tungstène 23g Fléchettes x3" [level=2] [ref=e185]
+              - generic [ref=e188]: 79,95 €
+              - button [ref=e189]:
+                - img [ref=e190]
+          - listitem [ref=e193]:
+            - link "GOAT Curveball 95% Tungstène Fléchettes precision dart courbe GOAT Curveball 95% Tungstène 21g Fléchettes x3 79,95 €" [ref=e194] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/goat-curveball-95-tungstene-21g-flechettes/
+              - img "GOAT Curveball 95% Tungstène Fléchettes precision dart courbe" [ref=e195]
+              - heading "GOAT Curveball 95% Tungstène 21g Fléchettes x3" [level=2] [ref=e196]
+              - generic [ref=e199]: 79,95 €
+              - button [ref=e200]:
+                - img [ref=e201]
+          - listitem [ref=e204]:
+            - link "Bullet Poison 90% Tungstène Fléchettes 22g precision grip darts noir vert Bullet Poison 90% Tungstène Fléchettes 22g x3 – Dart Haute Précision et Grip Optimal 79,95 €" [ref=e205] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/bullet-poison-90-tungstene-flechettes-22g/
+              - img "Bullet Poison 90% Tungstène Fléchettes 22g precision grip darts noir vert" [ref=e206]
+              - heading "Bullet Poison 90% Tungstène Fléchettes 22g x3 – Dart Haute Précision et Grip Optimal" [level=2] [ref=e207]
+              - generic [ref=e210]: 79,95 €
+              - button [ref=e211]:
+                - img [ref=e212]
+          - listitem [ref=e215]:
+            - link "Target Swiss Point Chrono Silver Dart Points 30mm pointe fléchette swiss point précision Target Swiss Point Chrono Silver Dart Points 30mm x3 – Pointes Swiss Point Haute Performance 8,95 €" [ref=e216] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-point-chrono-silver-dart-points-30mm/
+              - img "Target Swiss Point Chrono Silver Dart Points 30mm pointe fléchette swiss point précision" [ref=e217]
+              - heading "Target Swiss Point Chrono Silver Dart Points 30mm x3 – Pointes Swiss Point Haute Performance" [level=2] [ref=e218]
+              - generic [ref=e221]: 8,95 €
+              - button [ref=e222]:
+                - img [ref=e223]
+          - listitem [ref=e226]:
+            - link "Target Swiss Point RVE Silver Dart Points pointe fléchette swiss point précision Target Swiss Point RVE Silver Dart Points 40mm x3 – Pointes Swiss Point Haute Performance 8,95 €" [ref=e227] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-point-rve-silver-dart-points-40mm-x3-pointes-swiss-point-haute-performance/
+              - img "Target Swiss Point RVE Silver Dart Points pointe fléchette swiss point précision" [ref=e228]
+              - heading "Target Swiss Point RVE Silver Dart Points 40mm x3 – Pointes Swiss Point Haute Performance" [level=2] [ref=e229]
+              - generic [ref=e232]: 8,95 €
+              - button [ref=e233]:
+                - img [ref=e234]
+          - listitem [ref=e237]:
+            - link "Target Swiss Point RVE Silver Dart Points pointe fléchette swiss point précision Target Swiss Point RVE Silver Dart Points 35mm x3 – Pointes Swiss Point Haute Performance 8,95 €" [ref=e238] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-point-rve-silver-dart-points-35mm/
+              - img "Target Swiss Point RVE Silver Dart Points pointe fléchette swiss point précision" [ref=e239]
+              - heading "Target Swiss Point RVE Silver Dart Points 35mm x3 – Pointes Swiss Point Haute Performance" [level=2] [ref=e240]
+              - generic [ref=e243]: 8,95 €
+              - button [ref=e244]:
+                - img [ref=e245]
+          - listitem [ref=e248]:
+            - link "Red Dragon Tyrian Fléchettes 90% Tungstène 22g precision darts design royal Red Dragon Tyrian Fléchettes 90% Tungstène 22g x3 – Nouveau Dart Haute Précision 88,00 €" [ref=e249] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/red-dragon-tyrian-flechettes-90-tungstene-22g-x3-nouveau-dart-haute-precision/
+              - img "Red Dragon Tyrian Fléchettes 90% Tungstène 22g precision darts design royal" [ref=e250]
+              - heading "Red Dragon Tyrian Fléchettes 90% Tungstène 22g x3 – Nouveau Dart Haute Précision" [level=2] [ref=e251]
+              - generic [ref=e254]: 88,00 €
+              - button [ref=e255]:
+                - img [ref=e256]
+          - listitem [ref=e259]:
+            - link "Red Dragon Gerwyn Price Blue Originals 23g flechettes tungstene precision Red Dragon Gerwyn Price Blue Fléchettes 90% Tungstène 24g x3 – Performance Professionnelle 74,95 €" [ref=e260] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/red-dragon-gerwyn-price-blue-flechettes-90-tungstene-24g/
+              - img "Red Dragon Gerwyn Price Blue Originals 23g flechettes tungstene precision" [ref=e261]
+              - heading "Red Dragon Gerwyn Price Blue Fléchettes 90% Tungstène 24g x3 – Performance Professionnelle" [level=2] [ref=e262]
+              - generic [ref=e265]: 74,95 €
+              - button [ref=e266]:
+                - img [ref=e267]
+          - listitem [ref=e270]:
+            - link "Red Dragon Gerwyn Price Blue Originals 23g flechettes tungstene precision Red Dragon Gerwyn Price Blue Fléchettes 90% Tungstène 23g x3 – Performance Professionnelle 74,95 €" [ref=e271] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/red-dragon-gerwyn-price-blue-flechettes-90-tungstene-23g/
+              - img "Red Dragon Gerwyn Price Blue Originals 23g flechettes tungstene precision" [ref=e272]
+              - heading "Red Dragon Gerwyn Price Blue Fléchettes 90% Tungstène 23g x3 – Performance Professionnelle" [level=2] [ref=e273]
+              - generic [ref=e276]: 74,95 €
+              - button [ref=e277]:
+                - img [ref=e278]
+          - listitem [ref=e281]:
+            - link "Target Swiss Points Storm Nano Silver 26mm pointe fléchette swiss point précision Target Swiss Points Storm Nano Silver 30mm x3 – Nouveau Pointes Swiss Point Haute Précision 17,95 €" [ref=e282] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-points-storm-nano-silver-30mm/
+              - img "Target Swiss Points Storm Nano Silver 26mm pointe fléchette swiss point précision" [ref=e283]
+              - heading "Target Swiss Points Storm Nano Silver 30mm x3 – Nouveau Pointes Swiss Point Haute Précision" [level=2] [ref=e284]
+              - generic [ref=e287]: 17,95 €
+              - button [ref=e288]:
+                - img [ref=e289]
+          - listitem [ref=e292]:
+            - link "Target Swiss Points Storm Nano Silver 26mm pointe fléchette swiss point précision Target Swiss Points Storm Nano Silver 26mm x3 – Nouveau Pointes Swiss Point Haute Précision 17,95 €" [ref=e293] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-points-storm-nano-silver-26mm/
+              - img "Target Swiss Points Storm Nano Silver 26mm pointe fléchette swiss point précision" [ref=e294]
+              - heading "Target Swiss Points Storm Nano Silver 26mm x3 – Nouveau Pointes Swiss Point Haute Précision" [level=2] [ref=e295]
+              - generic [ref=e298]: 17,95 €
+              - button [ref=e299]:
+                - img [ref=e300]
+          - listitem [ref=e303]:
+            - link "Target Swiss Converter 2BA convertisseur fléchette soft tip steel tip Target Swiss Converter 2BA x3 – Nouveau Convertisseur Soft Tip vers Steel Tip 29,95 €" [ref=e304] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-converter-2ba-x3-nouveau-convertisseur-soft-tip-vers-steel-tip/
+              - img "Target Swiss Converter 2BA convertisseur fléchette soft tip steel tip" [ref=e305]
+              - heading "Target Swiss Converter 2BA x3 – Nouveau Convertisseur Soft Tip vers Steel Tip" [level=2] [ref=e306]
+              - generic [ref=e309]: 29,95 €
+              - button [ref=e310]:
+                - img [ref=e311]
+          - listitem [ref=e314]:
+            - link "Target Swiss Firepoint Silver Dart Points pointe fléchette swiss point précision Target Swiss Firepoint Silver Dart Points x3 – Nouveau Système Swiss Point Haute Performance 8,95 €" [ref=e315] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-swiss-firepoint-silver-dart-points/
+              - img "Target Swiss Firepoint Silver Dart Points pointe fléchette swiss point précision" [ref=e316]
+              - heading "Target Swiss Firepoint Silver Dart Points x3 – Nouveau Système Swiss Point Haute Performance" [level=2] [ref=e317]
+              - generic [ref=e320]: 8,95 €
+              - button [ref=e321]:
+                - img [ref=e322]
+          - listitem [ref=e325]:
+            - link "Winmau Pro SFB Dartboard cible fléchette sisal durable débutant Winmau Pro SFB Dartboard 1 Set – Nouveau Dartboard Sisal Haute Durabilité 41,00 €" [ref=e326] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/winmau-pro-sfb-dartboard/
+              - img "Winmau Pro SFB Dartboard cible fléchette sisal durable débutant" [ref=e327]
+              - heading "Winmau Pro SFB Dartboard 1 Set – Nouveau Dartboard Sisal Haute Durabilité" [level=2] [ref=e328]
+              - generic [ref=e331]: 41,00 €
+              - button [ref=e332]:
+                - img [ref=e333]
+          - listitem [ref=e336]:
+            - link "Target Star Wars Millennium Falcon Dartboard Bundle dartboard fléchette star wars premium Target Star Wars Millennium Falcon Dartboard Bundle 1 Set – Kit Fléchettes Premium Officiel 179,95 €" [ref=e337] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/target-star-wars-millennium-falcon-dartboard-bundle/
+              - img "Target Star Wars Millennium Falcon Dartboard Bundle dartboard fléchette star wars premium" [ref=e338]
+              - heading "Target Star Wars Millennium Falcon Dartboard Bundle 1 Set – Kit Fléchettes Premium Officiel" [level=2] [ref=e339]
+              - generic [ref=e342]: 179,95 €
+              - button [ref=e343]:
+                - img [ref=e344]
+          - listitem [ref=e347]:
+            - link "XQ FENIX MOLDEDFLIGHTS 22MM BL XQ FENIX MOLDEDFLIGHTS 28MM BL XQ FENIX MOLDEDFLIGHTS 22MM BL 6,95 €" [ref=e348] [cursor=pointer]:
+              - /url: https://elitedarts.fr/produit/xq-fenix-moldedflights-22mm-bl-2/
+              - img "XQ FENIX MOLDEDFLIGHTS 22MM BL XQ FENIX MOLDEDFLIGHTS 28MM BL" [ref=e349]
+              - heading "XQ FENIX MOLDEDFLIGHTS 22MM BL" [level=2] [ref=e350]
+              - generic [ref=e353]: 6,95 €
+              - button [ref=e354]:
+                - img [ref=e355]
+      - generic [ref=e359]:
+        - img "nouveautés Promotions" [ref=e361]
+        - heading "Ajoutez votre titre ici" [level=2] [ref=e363]:
+          - link "Ajoutez votre titre ici" [ref=e364] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+        - paragraph [ref=e366]: "Découvrez nos produits en nouveautés :"
+  - contentinfo [ref=e367]:
+    - generic [ref=e369]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e375]
+      - generic [ref=e381]:
+        - textbox "Entrez votre mail :" [ref=e385]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e387] [cursor=pointer]:
+          - img [ref=e388]
+          - text: newsletter
+    - generic [ref=e394]:
+      - generic [ref=e396]:
+        - generic [ref=e398]:
+          - link [ref=e400] [cursor=pointer]:
+            - /url: https://elitedarts.fr
+          - paragraph [ref=e402]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e406] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e407]: Jki-facebook-light
+            - generic [ref=e408]: ףּ
+        - generic [ref=e410]:
+          - heading "Liens rapides" [level=4] [ref=e412]
+          - list [ref=e414]:
+            - listitem [ref=e415]:
+              - link "Boutique" [ref=e416] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e417]: Boutique
+            - listitem [ref=e418]:
+              - link "Promotions" [ref=e419] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e420]: Promotions
+            - listitem [ref=e421]:
+              - link "Nouveautés" [ref=e422] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e423]: Nouveautés
+            - listitem [ref=e424]
+            - listitem [ref=e425]:
+              - link "Panier" [ref=e426] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e427]: Panier
+        - generic [ref=e429]:
+          - heading "Réseaux sociaux" [level=4] [ref=e431]
+          - list [ref=e433]:
+            - listitem [ref=e434]:
+              - link "Facebook" [ref=e435] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e436]: Facebook
+        - generic [ref=e438]:
+          - heading "Contact" [level=4] [ref=e440]
+          - list [ref=e442]:
+            - listitem [ref=e443]:
+              - img [ref=e445]
+              - generic [ref=e447]: Maillane, 13910
+            - listitem [ref=e448]:
+              - link "+33 6 15 63 48 41" [ref=e449] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e451]
+                - generic [ref=e453]: +33 6 15 63 48 41
+            - listitem [ref=e454]:
+              - link "commande@elitedarts.com" [ref=e455] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e457]
+                - generic [ref=e459]: commande@elitedarts.com
+            - listitem [ref=e460]:
+              - link "CGVs et CGUs" [ref=e461] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e462]: CGVs et CGUs
+            - listitem [ref=e463]:
+              - link "Mentions légales" [ref=e464] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e465]: Mentions légales
+            - listitem [ref=e466]:
+              - link "Politique de confidentialité" [ref=e467] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e468]: Politique de confidentialité
+      - paragraph [ref=e476]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e477]: desktop
+  - status [ref=e478]

@@ -1,0 +1,309 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://elitedarts.fr
+      - search [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Recherche de produits
+          - searchbox "Recherche de produits" [ref=e18]
+          - button "Rechercher":
+            - img
+      - link "Boutique" [ref=e24] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+    - generic [ref=e26]:
+      - link "CATÉGORIES ▼" [ref=e32] [cursor=pointer]:
+        - /url: https://elitedarts.fr/boutique/
+        - generic [ref=e33]: CATÉGORIES
+        - generic [ref=e34]: ▼
+      - heading "Tous les produits" [level=2] [ref=e37]:
+        - link "Tous les produits" [ref=e38] [cursor=pointer]:
+          - /url: https://elitedarts.fr/boutique/
+      - heading "liste d'envies" [level=2] [ref=e41]:
+        - link "liste d'envies" [ref=e42] [cursor=pointer]:
+          - /url: https://elitedarts.fr/liste-de-souhaits/
+      - heading "Nouveautés" [level=2] [ref=e47]:
+        - link "Nouveautés" [ref=e48] [cursor=pointer]:
+          - /url: https://elitedarts.fr/nouveautes/
+      - heading "Promotions" [level=2] [ref=e51]:
+        - link "Promotions" [ref=e52] [cursor=pointer]:
+          - /url: https://elitedarts.fr/promotions/
+      - heading "Contact" [level=2] [ref=e55]:
+        - link "Contact" [ref=e56] [cursor=pointer]:
+          - /url: https://elitedarts.fr/contact/
+      - link "0,00 € 0 Panier" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e65]: 0,00 €
+        - generic [ref=e66]:
+          - generic [ref=e67]: "0"
+          - img [ref=e68]
+          - generic [ref=e70]: Panier
+      - link [ref=e74] [cursor=pointer]:
+        - /url: https://elitedarts.fr/mon-compte-2/
+        - img [ref=e75]
+  - generic [ref=e77]:
+    - generic [ref=e84]:
+      - generic [ref=e87]:
+        - button "Voir la galerie d’images en plein écran" [ref=e88] [cursor=pointer]:
+          - img [ref=e90]
+        - generic [ref=e91]:
+          - generic:
+            - link "GOAT QUARTERBACK TUNGSTEN 23 GRAM GOAT QUARTERBACK TUNGSTEN 24 GRAM GOAT QUARTERBACK TUNGSTEN 25 GRAM" [ref=e93] [cursor=pointer]:
+              - /url: https://elitedarts.fr/wp-content/uploads/2026/02/IMG_3462.webp
+              - img "GOAT QUARTERBACK TUNGSTEN 23 GRAM GOAT QUARTERBACK TUNGSTEN 24 GRAM GOAT QUARTERBACK TUNGSTEN 25 GRAM" [ref=e94]
+            - link "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 2" [ref=e96] [cursor=pointer]:
+              - /url: https://elitedarts.fr/wp-content/uploads/2026/02/IMG_3463.webp
+              - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 2" [ref=e97]
+            - link "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 3" [ref=e99] [cursor=pointer]:
+              - /url: https://elitedarts.fr/wp-content/uploads/2026/02/IMG_3467.webp
+              - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 3" [ref=e100]
+            - link "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 4" [ref=e102] [cursor=pointer]:
+              - /url: https://elitedarts.fr/wp-content/uploads/2026/02/IMG_3465.jpg
+              - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 4" [ref=e103]
+            - link "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 5" [ref=e105] [cursor=pointer]:
+              - /url: https://elitedarts.fr/wp-content/uploads/2026/02/IMG_3464.webp
+              - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 5" [ref=e106]
+        - list [ref=e107]:
+          - listitem [ref=e108]:
+            - img "GOAT QUARTERBACK TUNGSTEN 23 GRAM GOAT QUARTERBACK TUNGSTEN 24 GRAM GOAT QUARTERBACK TUNGSTEN 25 GRAM" [ref=e109] [cursor=pointer]
+          - listitem [ref=e110]:
+            - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 2" [ref=e111] [cursor=pointer]
+          - listitem [ref=e112]:
+            - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 3" [ref=e113] [cursor=pointer]
+          - listitem [ref=e114]:
+            - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 4" [ref=e115] [cursor=pointer]
+          - listitem [ref=e116]:
+            - img "GOAT QUARTERBACK TUNGSTEN 24 GRAM – Image 5" [ref=e117] [cursor=pointer]
+      - generic [ref=e118]:
+        - heading "GOAT QUARTERBACK TUNGSTEN 24 GRAM" [level=2] [ref=e120]
+        - paragraph [ref=e123]:
+          - text: Les
+          - strong [ref=e124]: GOAT QUARTERBACK TUNGSTEN 24 GRAM
+          - text: combinent
+          - strong [ref=e125]: précision, style et contrôle
+          - text: grâce à un
+          - strong [ref=e126]: barrel en tungstène 95 %
+          - text: et un design inspiré du football américain.
+        - paragraph [ref=e128]:
+          - generic [ref=e130]: 64,95 €
+        - generic [ref=e132]:
+          - paragraph [ref=e133]: En stock
+          - generic [ref=e135]:
+            - generic [ref=e136]: quantité de GOAT QUARTERBACK TUNGSTEN 24 GRAM
+            - button "Ajouter au panier" [ref=e137] [cursor=pointer]
+          - iframe [ref=e139]:
+            
+    - generic [ref=e146]:
+      - tablist [ref=e147]:
+        - tab "Description" [selected] [ref=e148] [cursor=pointer]
+        - tab "Informations complémentaires" [ref=e149] [cursor=pointer]
+        - tab "Avis (0)" [ref=e150] [cursor=pointer]
+      - tabpanel "Description" [ref=e151]:
+        - heading "Description" [level=2] [ref=e152]
+        - paragraph [ref=e153]:
+          - text: Envie d’un
+          - strong [ref=e154]: jeu de fléchettes performant et original
+          - text: "? Les"
+          - strong [ref=e155]: GOAT QUARTERBACK TUNGSTEN 24 GRAM
+          - text: combinent
+          - strong [ref=e156]: précision, style et contrôle
+          - text: grâce à un
+          - strong [ref=e157]: barrel en tungstène 95 %
+          - text: et un design inspiré du football américain. Le revêtement
+          - strong [ref=e158]: PVD bronze
+          - text: offre une
+          - strong [ref=e159]: adhérence optimale
+          - text: et protège le barrel tout en apportant une touche élégante.
+        - paragraph [ref=e160]:
+          - text: Les fléchettes sont livrées avec des
+          - strong [ref=e161]: tiges GripTech noires
+          - text: et des
+          - strong [ref=e162]: ailes Quarterback
+          - text: ", pour un ensemble complet prêt à l’emploi."
+        - paragraph [ref=e163]:
+          - strong [ref=e164]: "Caractéristiques techniques :"
+        - list [ref=e165]:
+          - listitem [ref=e166]:
+            - paragraph [ref=e167]:
+              - strong [ref=e168]: "Matériau :"
+              - text: 95 % tungstène – fin, stable et durable
+          - listitem [ref=e169]:
+            - paragraph [ref=e170]:
+              - strong [ref=e171]: "Finition :"
+              - text: Revêtement PVD bronze pour style et protection
+          - listitem [ref=e172]:
+            - paragraph [ref=e173]:
+              - strong [ref=e174]: "Design du barrel :"
+              - text: Inspiré des lacets de football américain pour une adhérence optimale
+          - listitem [ref=e175]:
+            - paragraph [ref=e176]:
+              - strong [ref=e177]: "Shafts :"
+              - text: GripTech noirs inclus
+          - listitem [ref=e178]:
+            - paragraph [ref=e179]:
+              - strong [ref=e180]: "Flights :"
+              - text: Quarterback inclus
+          - listitem [ref=e181]:
+            - paragraph [ref=e182]:
+              - strong [ref=e183]: "Dimensions :"
+              - text: 44.00 mm de longueur, diamètre 7.30 mm
+          - listitem [ref=e184]:
+            - paragraph [ref=e185]:
+              - strong [ref=e186]: "Poids :"
+              - text: 24 g
+        - paragraph [ref=e187]:
+          - strong [ref=e188]: "Pourquoi choisir les GOAT QUARTERBACK 24 g :"
+        - list [ref=e189]:
+          - listitem [ref=e190]:
+            - paragraph [ref=e191]:
+              - strong [ref=e192]: Adhérence maximale
+              - text: grâce aux rainures en forme de ballon de football
+          - listitem [ref=e193]:
+            - paragraph [ref=e194]:
+              - strong [ref=e195]: Précision et contrôle
+              - text: sur chaque lancer
+          - listitem [ref=e196]:
+            - paragraph [ref=e197]:
+              - strong [ref=e198]: Design unique et élégant
+              - text: qui se démarque sur le board
+          - listitem [ref=e199]:
+            - paragraph [ref=e200]:
+              - strong [ref=e201]: Équilibre parfait
+              - text: pour entraînement et compétition
+        - paragraph [ref=e202]:
+          - text: Les
+          - strong [ref=e203]: GOAT QUARTERBACK TUNGSTEN 24 GRAM
+          - text: sont parfaites pour les joueurs cherchant
+          - strong [ref=e204]: performance, constance et style
+          - text: à chaque lancer.
+      - text:     
+    - generic [ref=e210]:
+      - generic [ref=e214]:
+        - generic [ref=e217]: 
+        - generic [ref=e218]:
+          - generic [ref=e219]: Livraison en 3j ouvrés
+          - paragraph [ref=e220]: Nous livrons en 3j de partout dans la France Métropolitaine.
+      - generic [ref=e224]:
+        - generic [ref=e227]: 響
+        - generic [ref=e228]:
+          - generic [ref=e229]: 30 jours garanties
+          - paragraph [ref=e230]: Profitez de la garantie légale de 30 jours si le produit ne vous convient pas.
+      - generic [ref=e234]:
+        - img [ref=e237]
+        - generic [ref=e239]:
+          - generic [ref=e240]: Paiements sécurisés
+          - paragraph [ref=e241]: Nous passons par Stripe, leader du marché pour sécurisé vos transactions.
+    - generic [ref=e247]:
+      - heading "Produits similaires" [level=2] [ref=e248]
+      - list [ref=e249]:
+        - listitem [ref=e250]:
+          - generic [ref=e252]:
+            - img [ref=e253]
+            - generic [ref=e255]: Ajouter à la liste d’envies
+          - link "GOAT CEREMONY TUNGSTEN 24 GRAM GOAT CEREMONY TUNGSTEN 22 GRAM GOAT CEREMONY TUNGSTEN 22/24 GRAM 69,95 €" [ref=e256] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/goat-ceremony-tungsten-22-gram/
+            - img "GOAT CEREMONY TUNGSTEN 24 GRAM GOAT CEREMONY TUNGSTEN 22 GRAM" [ref=e257]
+            - heading "GOAT CEREMONY TUNGSTEN 22/24 GRAM" [level=2] [ref=e258]
+            - generic [ref=e261]: 69,95 €
+          - link "Sélectionner les options pour “GOAT CEREMONY TUNGSTEN 22/24 GRAM”" [ref=e263] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/goat-ceremony-tungsten-22-gram/
+            - text: Choix des options
+          - generic [ref=e264]: Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit
+        - listitem [ref=e265]:
+          - generic [ref=e267]:
+            - img [ref=e268]
+            - generic [ref=e270]: Ajouter à la liste d’envies
+          - link "GOAT ATHLETE BLACK STEELTIP 23G GOAT ATHLETE BLACK STEELTIP 24G GOAT ATHLETE BLACK STEELTIP 23G 54,95 €" [ref=e271] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/goat-athlete-black-steeltip-23g/
+            - img "GOAT ATHLETE BLACK STEELTIP 23G GOAT ATHLETE BLACK STEELTIP 24G" [ref=e272]
+            - heading "GOAT ATHLETE BLACK STEELTIP 23G" [level=2] [ref=e273]
+            - generic [ref=e276]: 54,95 €
+          - 'button "Ajouter au panier : “GOAT ATHLETE BLACK STEELTIP 23G”" [ref=e278] [cursor=pointer]': Ajouter au panier
+        - listitem [ref=e280]:
+          - generic [ref=e282]:
+            - img [ref=e283]
+            - generic [ref=e285]: Ajouter à la liste d’envies
+          - link "WRAITH ROSS SMITH 90% TUNG 22G WRAITH ROSS SMITH 90% TUNG 22G 93,95 €" [ref=e286] [cursor=pointer]:
+            - /url: https://elitedarts.fr/produit/wraith-ross-smith-90-tung-22g/
+            - img "WRAITH ROSS SMITH 90% TUNG 22G" [ref=e287]
+            - heading "WRAITH ROSS SMITH 90% TUNG 22G" [level=2] [ref=e288]
+            - generic [ref=e291]: 93,95 €
+          - 'button "Ajouter au panier : “WRAITH ROSS SMITH 90% TUNG 22G”" [ref=e293] [cursor=pointer]': Ajouter au panier
+  - contentinfo [ref=e299]:
+    - generic [ref=e301]:
+      - heading "Inscrivez vous à notre newsletter" [level=2] [ref=e307]
+      - generic [ref=e313]:
+        - textbox "Entrez votre mail :" [ref=e317]:
+          - /placeholder: "Entrez votre mail : "
+        - button "newsletter" [ref=e319] [cursor=pointer]:
+          - img [ref=e320]
+          - text: newsletter
+    - generic [ref=e326]:
+      - generic [ref=e328]:
+        - generic [ref=e330]:
+          - generic [ref=e331]:
+            - link:
+              - /url: https://elitedarts.fr
+          - paragraph [ref=e333]: Votre boutique de matériel de fléchette française, des marques de qualitée, un service client prioritaire.
+          - link "Jki-facebook-light" [ref=e337] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61586928003277
+            - generic [ref=e338]: Jki-facebook-light
+            - generic [ref=e339]: ףּ
+        - generic [ref=e341]:
+          - heading "Liens rapides" [level=4] [ref=e343]
+          - list [ref=e345]:
+            - listitem [ref=e346]:
+              - link "Boutique" [ref=e347] [cursor=pointer]:
+                - /url: https://elitedarts.fr/boutique/
+                - generic [ref=e348]: Boutique
+            - listitem [ref=e349]:
+              - link "Promotions" [ref=e350] [cursor=pointer]:
+                - /url: https://elitedarts.fr/promotions/
+                - generic [ref=e351]: Promotions
+            - listitem [ref=e352]:
+              - link "Nouveautés" [ref=e353] [cursor=pointer]:
+                - /url: https://elitedarts.fr/nouveautes/
+                - generic [ref=e354]: Nouveautés
+            - listitem [ref=e355]
+            - listitem [ref=e356]:
+              - link "Panier" [ref=e357] [cursor=pointer]:
+                - /url: https://elitedarts.fr/panier/
+                - generic [ref=e358]: Panier
+        - generic [ref=e360]:
+          - heading "Réseaux sociaux" [level=4] [ref=e362]
+          - list [ref=e364]:
+            - listitem [ref=e365]:
+              - link "Facebook" [ref=e366] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61586928003277
+                - generic [ref=e367]: Facebook
+        - generic [ref=e369]:
+          - heading "Contact" [level=4] [ref=e371]
+          - list [ref=e373]:
+            - listitem [ref=e374]:
+              - img [ref=e376]
+              - generic [ref=e378]: Maillane, 13910
+            - listitem [ref=e379]:
+              - link "+33 6 15 63 48 41" [ref=e380] [cursor=pointer]:
+                - /url: tel:+33615634841
+                - img [ref=e382]
+                - generic [ref=e384]: +33 6 15 63 48 41
+            - listitem [ref=e385]:
+              - link "commande@elitedarts.com" [ref=e386] [cursor=pointer]:
+                - /url: mailto:commande@elitedarts.fr
+                - img [ref=e388]
+                - generic [ref=e390]: commande@elitedarts.com
+            - listitem [ref=e391]:
+              - link "CGVs et CGUs" [ref=e392] [cursor=pointer]:
+                - /url: https://elitedarts.fr/cgvs-et-cgus/
+                - generic [ref=e393]: CGVs et CGUs
+            - listitem [ref=e394]:
+              - link "Mentions légales" [ref=e395] [cursor=pointer]:
+                - /url: https://elitedarts.fr/mentions-legales/
+                - generic [ref=e396]: Mentions légales
+            - listitem [ref=e397]:
+              - link "Politique de confidentialité" [ref=e398] [cursor=pointer]:
+                - /url: https://elitedarts.fr/politique-de-confidentialite-2/
+                - generic [ref=e399]: Politique de confidentialité
+      - paragraph [ref=e407]: Elite Darts © 2026. Tous droits réservés.
+  - generic [ref=e408]: desktop
+  - status [ref=e409]

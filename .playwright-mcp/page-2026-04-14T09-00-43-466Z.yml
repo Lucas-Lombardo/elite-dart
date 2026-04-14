@@ -1,0 +1,1550 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - button "fermer" [ref=e4] [cursor=pointer]:
+        - generic [ref=e5]: fermer
+        - img [ref=e6]
+      - generic [ref=e12]:
+        - generic [ref=e15]:
+          - group [ref=e16]:
+            - link "Expédition dans les 24 heures" [ref=e17] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+              - img [ref=e18]
+              - paragraph [ref=e21]: Expédition dans les 24 heures
+          - group [ref=e22]:
+            - link "Livraison gratuite à partir de 75 €." [ref=e23] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+              - img [ref=e24]
+              - paragraph [ref=e27]: Livraison gratuite à partir de 75 €.
+          - group [ref=e28]:
+            - link "Programme de fidélité" [ref=e29] [cursor=pointer]:
+              - /url: /loyalty/
+              - img [ref=e30]
+              - paragraph [ref=e33]: Programme de fidélité
+          - group [ref=e34]:
+            - link "Retours dans un délai de 30 jours" [ref=e35] [cursor=pointer]:
+              - /url: /service/retours/
+              - img [ref=e36]
+              - paragraph [ref=e39]: Retours dans un délai de 30 jours
+        - link "avis" [ref=e42] [cursor=pointer]:
+          - /url: https://www.trstd.com/fr-fr/company/dartshopper_b_v_/
+          - text: 140.000+ Avis
+    - banner [ref=e43]:
+      - generic [ref=e45]:
+        - img [ref=e47]
+        - generic [ref=e52]:
+          - link "retour à la page d’accueil" [ref=e53] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e54]: retour à la page d’accueil
+            - img [ref=e55]
+            - img [ref=e60]
+          - generic [ref=e63]:
+            - button "rechercher" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]:
+                - generic [ref=e67]: rechercher
+                - img [ref=e68]
+            - combobox "Qu'est-ce que tu cherches?" [ref=e72]
+        - generic [ref=e73]:
+          - link "Service client disponible Service client" [ref=e74] [cursor=pointer]:
+            - /url: https://help.dartshopper.com/hc/fr
+            - generic [ref=e77]: Service client disponible
+            - generic [ref=e78]: Service client
+          - button "Compte" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]:
+              - generic [ref=e81]: Compte
+              - img [ref=e82]
+          - link "Ma liste de souhaits" [ref=e86] [cursor=pointer]:
+            - /url: /liste-de-souhaits/
+            - generic [ref=e87]: Ma liste de souhaits
+            - img [ref=e88]
+          - button "Panier 0" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]:
+              - generic [ref=e92]: Panier
+              - img [ref=e93]
+              - generic [ref=e100]: "0"
+      - navigation "Main" [ref=e102]:
+        - generic [ref=e103]:
+          - list [ref=e105]:
+            - listitem [ref=e106]:
+              - link "Catégories" [ref=e107] [cursor=pointer]:
+                - /url: /catalog/
+                - text: Catégories
+                - img [ref=e108]
+            - listitem [ref=e111]:
+              - link "Launches" [ref=e112] [cursor=pointer]:
+                - /url: /launches/
+                - text: Launches
+                - img [ref=e113]
+            - listitem [ref=e116]:
+              - link "Joueurs de fléchettes" [ref=e117] [cursor=pointer]:
+                - /url: /joueurs/
+                - text: Joueurs de fléchettes
+                - img [ref=e118]
+            - listitem [ref=e121]:
+              - link "Inspiration" [ref=e122] [cursor=pointer]:
+                - /url: /inspirations/
+                - generic [ref=e125]: Inspiration
+          - generic [ref=e126]:
+            - link "Personnalisation" [ref=e127] [cursor=pointer]:
+              - /url: /personnalisation/
+              - generic [ref=e129]: Personnalisation
+            - link "Nouveauté" [ref=e130] [cursor=pointer]:
+              - /url: /nouveaute/
+              - generic [ref=e132]: Nouveauté
+            - link "Soldes" [ref=e133] [cursor=pointer]:
+              - /url: /vente/
+              - generic [ref=e135]: Soldes
+    - main [ref=e136]:
+      - generic [ref=e139]:
+        - generic [ref=e141]:
+          - navigation "Breadcrumb" [ref=e143]:
+            - button "Retour" [ref=e144] [cursor=pointer]:
+              - img [ref=e145]
+              - generic [ref=e148]: Retour
+            - list [ref=e150]:
+              - listitem [ref=e151]:
+                - link "home" [ref=e153] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e155]:
+                - generic [ref=e156]: pointe acier
+          - heading "Pointe Acier" [level=1] [ref=e157]
+          - generic [ref=e158]:
+            - article [ref=e159]: Vous êtes sur le point d’acheter votre premier jeu de fléchettes en acier – passionnant ! Mais avec autant d’options disponibles, le choix peut sembler compliqué. Quelles fléchettes choisir ? Lesquell
+            - button "En savoir plus" [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]: En savoir plus
+              - img [ref=e162]
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - group [ref=e168]:
+                - generic [ref=e169]:
+                  - link "Top 10 Fléchettes Pointe Acier image Top 10 Fléchettes Pointe Acier" [ref=e170] [cursor=pointer]:
+                    - /url: /pointe-acier/top-10-flechettes-pointe-acier/
+                    - img "Top 10 Fléchettes Pointe Acier image" [ref=e172]
+                    - generic [ref=e173]: Top 10 Fléchettes Pointe Acier
+                  - link "Guide pour choisir vos fléchettes idéales image Guide pour choisir vos fléchettes idéales" [ref=e174] [cursor=pointer]:
+                    - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+                    - img "Guide pour choisir vos fléchettes idéales image" [ref=e176]
+                    - generic [ref=e177]: Guide pour choisir vos fléchettes idéales
+              - group [ref=e178]:
+                - generic [ref=e179]:
+                  - link "DS Exclusives - Fléchettes Pointe Acier image DS Exclusives - Fléchettes Pointe Acier" [ref=e180] [cursor=pointer]:
+                    - /url: /pointe-acier/dartshopper-exclusives-flechettes-pointe-acier/
+                    - img "DS Exclusives - Fléchettes Pointe Acier image" [ref=e182]
+                    - generic [ref=e183]: DS Exclusives - Fléchettes Pointe Acier
+                  - link "Fléchettes Pointe Acier Target image Fléchettes Pointe Acier Target" [ref=e184] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-target/
+                    - img "Fléchettes Pointe Acier Target image" [ref=e186]
+                    - generic [ref=e187]: Fléchettes Pointe Acier Target
+              - group [ref=e188]:
+                - generic [ref=e189]:
+                  - link "Fléchettes Pointe Acier Harrows image Fléchettes Pointe Acier Harrows" [ref=e190] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-harrows/
+                    - img "Fléchettes Pointe Acier Harrows image" [ref=e192]
+                    - generic [ref=e193]: Fléchettes Pointe Acier Harrows
+                  - link "Fléchettes Pointe Acier KOTO image Fléchettes Pointe Acier KOTO" [ref=e194] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-koto/
+                    - img "Fléchettes Pointe Acier KOTO image" [ref=e196]
+                    - generic [ref=e197]: Fléchettes Pointe Acier KOTO
+              - group [ref=e198]:
+                - generic [ref=e199]:
+                  - link "Fléchettes Pointe Acier Winmau image Fléchettes Pointe Acier Winmau" [ref=e200] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-winmau/
+                    - img "Fléchettes Pointe Acier Winmau image" [ref=e202]
+                    - generic [ref=e203]: Fléchettes Pointe Acier Winmau
+                  - link "Fléchettes Pointe Acier Shot image Fléchettes Pointe Acier Shot" [ref=e204] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-shot/
+                    - img "Fléchettes Pointe Acier Shot image" [ref=e206]
+                    - generic [ref=e207]: Fléchettes Pointe Acier Shot
+              - group [ref=e208]:
+                - generic [ref=e209]:
+                  - link "Fléchettes Pointe Acier GOAT image Fléchettes Pointe Acier GOAT" [ref=e210] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-goat/
+                    - img "Fléchettes Pointe Acier GOAT image" [ref=e212]
+                    - generic [ref=e213]: Fléchettes Pointe Acier GOAT
+                  - link "Fléchettes Pointe Acier Red Dragon image Fléchettes Pointe Acier Red Dragon" [ref=e214] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-red-dragon/
+                    - img "Fléchettes Pointe Acier Red Dragon image" [ref=e216]
+                    - generic [ref=e217]: Fléchettes Pointe Acier Red Dragon
+              - group [ref=e218]:
+                - generic [ref=e219]:
+                  - link "Fléchettes Pointe Acier Mission image Fléchettes Pointe Acier Mission" [ref=e220] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-mission/
+                    - img "Fléchettes Pointe Acier Mission image" [ref=e222]
+                    - generic [ref=e223]: Fléchettes Pointe Acier Mission
+                  - link "Fléchettes Pointe Acier Unicorn image Fléchettes Pointe Acier Unicorn" [ref=e224] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-unicorn/
+                    - img "Fléchettes Pointe Acier Unicorn image" [ref=e226]
+                    - generic [ref=e227]: Fléchettes Pointe Acier Unicorn
+              - group [ref=e228]:
+                - generic [ref=e229]:
+                  - link "Fléchettes Pointe Acier One80 image Fléchettes Pointe Acier One80" [ref=e230] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-one80/
+                    - img "Fléchettes Pointe Acier One80 image" [ref=e232]
+                    - generic [ref=e233]: Fléchettes Pointe Acier One80
+                  - link "Fléchettes Pointe Acier Bull's Germany image Fléchettes Pointe Acier Bull's Germany" [ref=e234] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-bulls-germany/
+                    - img "Fléchettes Pointe Acier Bull's Germany image" [ref=e236]
+                    - generic [ref=e237]: Fléchettes Pointe Acier Bull's Germany
+              - group [ref=e238]:
+                - generic [ref=e239]:
+                  - link "Fléchettes Pointe Acier Cuesoul image Fléchettes Pointe Acier Cuesoul" [ref=e240] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-cuesoul/
+                    - img "Fléchettes Pointe Acier Cuesoul image" [ref=e242]
+                    - generic [ref=e243]: Fléchettes Pointe Acier Cuesoul
+                  - link "Fléchettes Pointe Acier Target Japan image Fléchettes Pointe Acier Target Japan" [ref=e244] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-target-japan/
+                    - img "Fléchettes Pointe Acier Target Japan image" [ref=e246]
+                    - generic [ref=e247]: Fléchettes Pointe Acier Target Japan
+              - group [ref=e248]:
+                - generic [ref=e249]:
+                  - link "Fléchettes Pointe Acier Loxley image Fléchettes Pointe Acier Loxley" [ref=e250] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-loxley/
+                    - img "Fléchettes Pointe Acier Loxley image" [ref=e252]
+                    - generic [ref=e253]: Fléchettes Pointe Acier Loxley
+                  - link "Fléchettes Pointe Acier Bull's image Fléchettes Pointe Acier Bull's" [ref=e254] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-bulls/
+                    - img "Fléchettes Pointe Acier Bull's image" [ref=e256]
+                    - generic [ref=e257]: Fléchettes Pointe Acier Bull's
+              - group [ref=e258]:
+                - generic [ref=e259]:
+                  - link "Fléchettes Pointe Acier Legend Darts image Fléchettes Pointe Acier Legend Darts" [ref=e260] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-legend-darts/
+                    - img "Fléchettes Pointe Acier Legend Darts image" [ref=e262]
+                    - generic [ref=e263]: Fléchettes Pointe Acier Legend Darts
+                  - link "Fléchettes Pointe Acier Dynasty image Fléchettes Pointe Acier Dynasty" [ref=e264] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-dynasty/
+                    - img "Fléchettes Pointe Acier Dynasty image" [ref=e266]
+                    - generic [ref=e267]: Fléchettes Pointe Acier Dynasty
+              - group [ref=e268]:
+                - generic [ref=e269]:
+                  - link "Fléchettes Pointe Acier Cosmo image Fléchettes Pointe Acier Cosmo" [ref=e270] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-cosmo/
+                    - img "Fléchettes Pointe Acier Cosmo image" [ref=e272]
+                    - generic [ref=e273]: Fléchettes Pointe Acier Cosmo
+                  - link "Fléchettes Pointe Acier Datadart image Fléchettes Pointe Acier Datadart" [ref=e274] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-datadart/
+                    - img "Fléchettes Pointe Acier Datadart image" [ref=e276]
+                    - generic [ref=e277]: Fléchettes Pointe Acier Datadart
+              - group [ref=e278]:
+                - generic [ref=e279]:
+                  - link "Fléchettes Pointe Acier XQmax image Fléchettes Pointe Acier XQmax" [ref=e280] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-xqmax/
+                    - img "Fléchettes Pointe Acier XQmax image" [ref=e282]
+                    - generic [ref=e283]: Fléchettes Pointe Acier XQmax
+                  - link "Fléchettes Pointe Acier Designa image Fléchettes Pointe Acier Designa" [ref=e284] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-designa/
+                    - img "Fléchettes Pointe Acier Designa image" [ref=e286]
+                    - generic [ref=e287]: Fléchettes Pointe Acier Designa
+              - group [ref=e288]:
+                - generic [ref=e289]:
+                  - link "Fléchettes Pointe Acier Perfect Nine image Fléchettes Pointe Acier Perfect Nine" [ref=e290] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-perfect-nine/
+                    - img "Fléchettes Pointe Acier Perfect Nine image" [ref=e292]
+                    - generic [ref=e293]: Fléchettes Pointe Acier Perfect Nine
+                  - link "Fléchettes Pointe Acier Karella image Fléchettes Pointe Acier Karella" [ref=e294] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-karella/
+                    - img "Fléchettes Pointe Acier Karella image" [ref=e296]
+                    - generic [ref=e297]: Fléchettes Pointe Acier Karella
+              - group [ref=e298]:
+                - generic [ref=e299]:
+                  - link "Fléchettes Pointe Acier Galaxy image Fléchettes Pointe Acier Galaxy" [ref=e300] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-galaxy/
+                    - img "Fléchettes Pointe Acier Galaxy image" [ref=e302]
+                    - generic [ref=e303]: Fléchettes Pointe Acier Galaxy
+                  - link "Fléchettes Pointe Acier Dpuls image Fléchettes Pointe Acier Dpuls" [ref=e304] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-dpuls/
+                    - img "Fléchettes Pointe Acier Dpuls image" [ref=e306]
+                    - generic [ref=e307]: Fléchettes Pointe Acier Dpuls
+              - group [ref=e308]:
+                - generic [ref=e309]:
+                  - link "Fléchettes Pointe Acier DW Original image Fléchettes Pointe Acier DW Original" [ref=e310] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-dw-original/
+                    - img "Fléchettes Pointe Acier DW Original image" [ref=e312]
+                    - generic [ref=e313]: Fléchettes Pointe Acier DW Original
+                  - link "Fléchettes Pointe Acier Reel Darts image Fléchettes Pointe Acier Reel Darts" [ref=e314] [cursor=pointer]:
+                    - /url: /pointe-acier/flechettes-pointe-acier-reel-darts/
+                    - img "Fléchettes Pointe Acier Reel Darts image" [ref=e316]
+                    - generic [ref=e317]: Fléchettes Pointe Acier Reel Darts
+              - group [ref=e318]:
+                - link "Fléchettes Pointe Acier Bullet image Fléchettes Pointe Acier Bullet" [ref=e320] [cursor=pointer]:
+                  - /url: /pointe-acier/flechettes-pointe-acier-bullet/
+                  - img "Fléchettes Pointe Acier Bullet image" [ref=e322]
+                  - generic [ref=e323]: Fléchettes Pointe Acier Bullet
+            - button "bouton suivant du carrousel" [ref=e324] [cursor=pointer]:
+              - generic [ref=e325]:
+                - generic [ref=e326]: bouton suivant du carrousel
+                - img [ref=e327]
+        - generic [ref=e331]:
+          - generic [ref=e333]:
+            - generic [ref=e334]:
+              - button "Prix" [expanded] [ref=e335] [cursor=pointer]:
+                - generic [ref=e337]: Prix
+                - img [ref=e339]
+              - region "Prix" [ref=e341]:
+                - generic [ref=e343]:
+                  - generic [ref=e345]:
+                    - slider "Minimum" [ref=e349]
+                    - slider "Maximum" [ref=e351]
+                  - generic [ref=e352]:
+                    - spinbutton "minimum Prix" [ref=e353]: "7.12"
+                    - spinbutton "maximum Prix" [ref=e354]: "699.95"
+            - generic [ref=e355]:
+              - button "Poids Fléchettes bouton d’ouverture de la fenêtre" [expanded] [ref=e356] [cursor=pointer]:
+                - generic [ref=e357]:
+                  - generic [ref=e358]: Poids Fléchettes
+                  - generic "bouton d’ouverture de la fenêtre" [ref=e359]:
+                    - img [ref=e360]
+                - img [ref=e364]
+              - region "Poids Fléchettes bouton d’ouverture de la fenêtre" [ref=e366]:
+                - generic [ref=e367]:
+                  - generic [ref=e368]:
+                    - textbox [ref=e369]
+                    - img [ref=e370]
+                  - button "23 Gramme (682)" [ref=e373] [cursor=pointer]:
+                    - generic [ref=e375]: 23 Gramme
+                    - generic [ref=e376]: (682)
+                  - button "24 Gramme (688)" [ref=e377] [cursor=pointer]:
+                    - generic [ref=e379]: 24 Gramme
+                    - generic [ref=e380]: (688)
+                  - button "22 Gramme (648)" [ref=e381] [cursor=pointer]:
+                    - generic [ref=e383]: 22 Gramme
+                    - generic [ref=e384]: (648)
+                  - button "21 Gramme (340)" [ref=e385] [cursor=pointer]:
+                    - generic [ref=e387]: 21 Gramme
+                    - generic [ref=e388]: (340)
+                  - button "25 Gramme (392)" [ref=e389] [cursor=pointer]:
+                    - generic [ref=e391]: 25 Gramme
+                    - generic [ref=e392]: (392)
+                  - button "Plus" [ref=e393] [cursor=pointer]:
+                    - generic [ref=e394]:
+                      - text: Plus
+                      - img [ref=e396]
+            - generic [ref=e398]:
+              - button "Niveau de préhension des fléchettes bouton d’ouverture de la fenêtre" [expanded] [ref=e399] [cursor=pointer]:
+                - generic [ref=e400]:
+                  - generic [ref=e401]: Niveau de préhension des fléchettes
+                  - generic "bouton d’ouverture de la fenêtre" [ref=e402]:
+                    - img [ref=e403]
+                - img [ref=e407]
+              - region "Niveau de préhension des fléchettes bouton d’ouverture de la fenêtre" [ref=e409]:
+                - generic [ref=e410]:
+                  - button "1 (8)" [ref=e411] [cursor=pointer]:
+                    - generic [ref=e413]: "1"
+                    - generic [ref=e414]: (8)
+                  - button "1.5 (54)" [ref=e415] [cursor=pointer]:
+                    - generic [ref=e417]: "1.5"
+                    - generic [ref=e418]: (54)
+                  - button "2 (297)" [ref=e419] [cursor=pointer]:
+                    - generic [ref=e421]: "2"
+                    - generic [ref=e422]: (297)
+                  - button "2.5 (501)" [ref=e423] [cursor=pointer]:
+                    - generic [ref=e425]: "2.5"
+                    - generic [ref=e426]: (501)
+                  - button "3 (331)" [ref=e427] [cursor=pointer]:
+                    - generic [ref=e429]: "3"
+                    - generic [ref=e430]: (331)
+                  - button "Plus" [ref=e431] [cursor=pointer]:
+                    - generic [ref=e432]:
+                      - text: Plus
+                      - img [ref=e434]
+            - generic [ref=e436]:
+              - button "Forme des fléchettes bouton d’ouverture de la fenêtre" [expanded] [ref=e437] [cursor=pointer]:
+                - generic [ref=e438]:
+                  - generic [ref=e439]: Forme des fléchettes
+                  - generic "bouton d’ouverture de la fenêtre" [ref=e440]:
+                    - img [ref=e441]
+                - img [ref=e445]
+              - region "Forme des fléchettes bouton d’ouverture de la fenêtre" [ref=e447]:
+                - generic [ref=e448]:
+                  - button "Straight (838)" [ref=e449] [cursor=pointer]:
+                    - generic [ref=e451]: Straight
+                    - generic [ref=e452]: (838)
+                  - button "Tapered (255)" [ref=e453] [cursor=pointer]:
+                    - generic [ref=e455]: Tapered
+                    - generic [ref=e456]: (255)
+                  - button "Teardrop (118)" [ref=e457] [cursor=pointer]:
+                    - generic [ref=e459]: Teardrop
+                    - generic [ref=e460]: (118)
+                  - button "Torpedo (193)" [ref=e461] [cursor=pointer]:
+                    - generic [ref=e463]: Torpedo
+                    - generic [ref=e464]: (193)
+                  - button "Scalloped (141)" [ref=e465] [cursor=pointer]:
+                    - generic [ref=e467]: Scalloped
+                    - generic [ref=e468]: (141)
+                  - button "Plus" [ref=e469] [cursor=pointer]:
+                    - generic [ref=e470]:
+                      - text: Plus
+                      - img [ref=e472]
+            - generic [ref=e474]:
+              - button "Matériel Fléchettes" [expanded] [ref=e475] [cursor=pointer]:
+                - generic [ref=e477]: Matériel Fléchettes
+                - img [ref=e479]
+              - region "Matériel Fléchettes" [ref=e481]:
+                - generic [ref=e482]:
+                  - button "Tungsten 90% (1066)" [ref=e483] [cursor=pointer]:
+                    - generic [ref=e485]: Tungsten 90%
+                    - generic [ref=e486]: (1066)
+                  - button "Tungsten 95% (118)" [ref=e487] [cursor=pointer]:
+                    - generic [ref=e489]: Tungsten 95%
+                    - generic [ref=e490]: (118)
+                  - button "Tungsten 97% (19)" [ref=e491] [cursor=pointer]:
+                    - generic [ref=e493]: Tungsten 97%
+                    - generic [ref=e494]: (19)
+                  - button "Tungsten 85% (28)" [ref=e495] [cursor=pointer]:
+                    - generic [ref=e497]: Tungsten 85%
+                    - generic [ref=e498]: (28)
+                  - button "Tungsten 80% (112)" [ref=e499] [cursor=pointer]:
+                    - generic [ref=e501]: Tungsten 80%
+                    - generic [ref=e502]: (112)
+                  - button "Plus" [ref=e503] [cursor=pointer]:
+                    - generic [ref=e504]:
+                      - text: Plus
+                      - img [ref=e506]
+          - generic [ref=e510]:
+            - generic [ref=e511]:
+              - generic [ref=e512]: 1457 articles
+              - generic [ref=e513]:
+                - generic [ref=e514]: Recommandé
+                - img [ref=e515]
+                - combobox "Trier par" [ref=e517] [cursor=pointer]:
+                  - option "Recommandé" [selected]
+                  - option "Dernières arrivées"
+                  - 'option "Prix: Ordre croissant"'
+                  - 'option "Prix: Ordre décroissant"'
+                  - option "% de réduction le plus élevé"
+            - generic [ref=e519]:
+              - generic [ref=e520]:
+                - link "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e521] [cursor=pointer]:
+                  - /url: /koto-sting-black-pvd-90/
+                  - img "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e523]
+                - generic [ref=e524]:
+                  - generic [ref=e525]:
+                    - link "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e526] [cursor=pointer]:
+                      - /url: /koto-sting-black-pvd-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (492)" [ref=e527] [cursor=pointer]:
+                      - generic [ref=e528]: ouvrir le panneau des avis
+                      - generic [ref=e529]:
+                        - generic [ref=e530]:
+                          - img "star" [ref=e531]
+                          - img "star" [ref=e533]
+                          - img "star" [ref=e535]
+                          - img "star" [ref=e537]
+                          - img "star" [ref=e539]
+                          - generic [ref=e541]: 4.5 étoiles de notation
+                        - generic [ref=e542]: 4.5 (492)
+                  - generic [ref=e543]:
+                    - generic [ref=e544]:
+                      - img [ref=e545]
+                      - generic [ref=e549]: En stock
+                    - generic [ref=e553]:
+                      - generic [ref=e554]: 44,
+                      - superscript [ref=e555]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e558] [cursor=pointer]:
+                  - generic [ref=e559]:
+                    - generic [ref=e560]: ajouter à la liste de souhaits
+                    - img [ref=e562]
+              - generic [ref=e564]:
+                - link "Red Dragon Miami 85% Dartshopper Exclusives - Fléchettes pointe Acier" [ref=e565] [cursor=pointer]:
+                  - /url: /red-dragon-miami-85-dartshopper-exclusives-flechettes-pointe-acier/
+                  - img "Red Dragon Miami 85% Dartshopper Exclusives - Fléchettes pointe Acier" [ref=e567]
+                - generic [ref=e568]:
+                  - generic [ref=e569]:
+                    - link "Red Dragon Miami 85% Dartshopper Exclusives - Fléchettes pointe Acier" [ref=e570] [cursor=pointer]:
+                      - /url: /red-dragon-miami-85-dartshopper-exclusives-flechettes-pointe-acier/
+                    - button "ouvrir le panneau des avis star star star star star 4 étoiles de notation 4.0 (1)" [ref=e571] [cursor=pointer]:
+                      - generic [ref=e572]: ouvrir le panneau des avis
+                      - generic [ref=e573]:
+                        - generic [ref=e574]:
+                          - img "star" [ref=e575]
+                          - img "star" [ref=e577]
+                          - img "star" [ref=e579]
+                          - img "star" [ref=e581]
+                          - img "star" [ref=e583]
+                          - generic [ref=e585]: 4 étoiles de notation
+                        - generic [ref=e586]: 4.0 (1)
+                  - generic [ref=e587]:
+                    - generic [ref=e588]:
+                      - img [ref=e589]
+                      - generic [ref=e593]: En stock
+                    - generic [ref=e597]:
+                      - generic [ref=e598]: 42,
+                      - superscript [ref=e599]: "85"
+                - button "ajouter à la liste de souhaits" [ref=e602] [cursor=pointer]:
+                  - generic [ref=e603]:
+                    - generic [ref=e604]: ajouter à la liste de souhaits
+                    - img [ref=e606]
+              - generic [ref=e608]:
+                - link "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e609] [cursor=pointer]:
+                  - /url: /koto-brass-multiset-12-darts-23g/
+                  - img "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e611]
+                - generic [ref=e612]:
+                  - generic [ref=e613]:
+                    - link "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e614] [cursor=pointer]:
+                      - /url: /koto-brass-multiset-12-darts-23g/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (806)" [ref=e615] [cursor=pointer]:
+                      - generic [ref=e616]: ouvrir le panneau des avis
+                      - generic [ref=e617]:
+                        - generic [ref=e618]:
+                          - img "star" [ref=e619]
+                          - img "star" [ref=e621]
+                          - img "star" [ref=e623]
+                          - img "star" [ref=e625]
+                          - img "star" [ref=e627]
+                          - generic [ref=e629]: 4.5 étoiles de notation
+                        - generic [ref=e630]: 4.5 (806)
+                  - generic [ref=e631]:
+                    - generic [ref=e632]:
+                      - img [ref=e633]
+                      - generic [ref=e637]: En stock
+                    - generic [ref=e641]:
+                      - generic [ref=e642]: 19,
+                      - superscript [ref=e643]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e646] [cursor=pointer]:
+                  - generic [ref=e647]:
+                    - generic [ref=e648]: ajouter à la liste de souhaits
+                    - img [ref=e650]
+              - generic [ref=e652]:
+                - link "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e653] [cursor=pointer]:
+                  - /url: /target-luke-littler-brass/
+                  - img "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e655]
+                - generic [ref=e656]:
+                  - generic [ref=e657]:
+                    - link "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e658] [cursor=pointer]:
+                      - /url: /target-luke-littler-brass/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (218)" [ref=e659] [cursor=pointer]:
+                      - generic [ref=e660]: ouvrir le panneau des avis
+                      - generic [ref=e661]:
+                        - generic [ref=e662]:
+                          - img "star" [ref=e663]
+                          - img "star" [ref=e665]
+                          - img "star" [ref=e667]
+                          - img "star" [ref=e669]
+                          - img "star" [ref=e671]
+                          - generic [ref=e673]: 4.5 étoiles de notation
+                        - generic [ref=e674]: 4.5 (218)
+                  - generic [ref=e675]:
+                    - generic [ref=e676]:
+                      - img [ref=e677]
+                      - generic [ref=e681]: En stock
+                    - generic [ref=e685]:
+                      - generic [ref=e686]: 19,
+                      - superscript [ref=e687]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e690] [cursor=pointer]:
+                  - generic [ref=e691]:
+                    - generic [ref=e692]: ajouter à la liste de souhaits
+                    - img [ref=e694]
+              - generic [ref=e696]:
+                - link "2 Sets KOTO Black Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e697] [cursor=pointer]:
+                  - /url: /2-koto-black-brass-darts-90-pieces-accessories/
+                  - img "2 Sets KOTO Black Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e699]
+                - generic [ref=e700]:
+                  - generic [ref=e701]:
+                    - link "2 Sets KOTO Black Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e702] [cursor=pointer]:
+                      - /url: /2-koto-black-brass-darts-90-pieces-accessories/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (707)" [ref=e703] [cursor=pointer]:
+                      - generic [ref=e704]: ouvrir le panneau des avis
+                      - generic [ref=e705]:
+                        - generic [ref=e706]:
+                          - img "star" [ref=e707]
+                          - img "star" [ref=e709]
+                          - img "star" [ref=e711]
+                          - img "star" [ref=e713]
+                          - img "star" [ref=e715]
+                          - generic [ref=e717]: 4.4 étoiles de notation
+                        - generic [ref=e718]: 4.4 (707)
+                  - generic [ref=e719]:
+                    - generic [ref=e720]:
+                      - img [ref=e721]
+                      - generic [ref=e725]: En stock
+                    - generic [ref=e729]:
+                      - generic [ref=e730]: 9,
+                      - superscript [ref=e731]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e734] [cursor=pointer]:
+                  - generic [ref=e735]:
+                    - generic [ref=e736]: ajouter à la liste de souhaits
+                    - img [ref=e738]
+              - generic [ref=e740]:
+                - link "KOTO Supreme Brass Giftset 23g - Fléchettes pointe Acier -10%" [ref=e741] [cursor=pointer]:
+                  - /url: /koto-supreme-brass-giftset-23g/
+                  - img "KOTO Supreme Brass Giftset 23g - Fléchettes pointe Acier" [ref=e743]
+                  - generic [ref=e747]: "-10%"
+                - generic [ref=e748]:
+                  - generic [ref=e749]:
+                    - link "KOTO Supreme Brass Giftset 23g - Fléchettes pointe Acier" [ref=e750] [cursor=pointer]:
+                      - /url: /koto-supreme-brass-giftset-23g/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (90)" [ref=e751] [cursor=pointer]:
+                      - generic [ref=e752]: ouvrir le panneau des avis
+                      - generic [ref=e753]:
+                        - generic [ref=e754]:
+                          - img "star" [ref=e755]
+                          - img "star" [ref=e757]
+                          - img "star" [ref=e759]
+                          - img "star" [ref=e761]
+                          - img "star" [ref=e763]
+                          - generic [ref=e765]: 4.4 étoiles de notation
+                        - generic [ref=e766]: 4.4 (90)
+                  - generic [ref=e767]:
+                    - generic [ref=e768]:
+                      - img [ref=e769]
+                      - generic [ref=e773]: En stock
+                    - generic [ref=e774]:
+                      - generic [ref=e777]:
+                        - generic [ref=e778]: 17,
+                        - superscript [ref=e779]: "95"
+                      - generic [ref=e782]: 19,95
+                - button "ajouter à la liste de souhaits" [ref=e784] [cursor=pointer]:
+                  - generic [ref=e785]:
+                    - generic [ref=e786]: ajouter à la liste de souhaits
+                    - img [ref=e788]
+              - generic [ref=e790]:
+                - link "Target Luke Littler World Champion 2025 Swiss Point 90% - Fléchettes pointe Acier" [ref=e791] [cursor=pointer]:
+                  - /url: /target-luke-littler-world-champion-2025-swiss-poin/
+                  - img "Target Luke Littler World Champion 2025 Swiss Point 90% - Fléchettes pointe Acier" [ref=e793]
+                - generic [ref=e794]:
+                  - generic [ref=e795]:
+                    - link "Target Luke Littler World Champion 2025 Swiss Point 90% - Fléchettes pointe Acier" [ref=e796] [cursor=pointer]:
+                      - /url: /target-luke-littler-world-champion-2025-swiss-poin/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (92)" [ref=e797] [cursor=pointer]:
+                      - generic [ref=e798]: ouvrir le panneau des avis
+                      - generic [ref=e799]:
+                        - generic [ref=e800]:
+                          - img "star" [ref=e801]
+                          - img "star" [ref=e803]
+                          - img "star" [ref=e805]
+                          - img "star" [ref=e807]
+                          - img "star" [ref=e809]
+                          - generic [ref=e811]: 4.7 étoiles de notation
+                        - generic [ref=e812]: 4.7 (92)
+                  - generic [ref=e813]:
+                    - generic [ref=e814]:
+                      - img [ref=e815]
+                      - generic [ref=e819]: En stock
+                    - generic [ref=e823]:
+                      - generic [ref=e824]: 219,
+                      - superscript [ref=e825]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e828] [cursor=pointer]:
+                  - generic [ref=e829]:
+                    - generic [ref=e830]: ajouter à la liste de souhaits
+                    - img [ref=e832]
+              - generic [ref=e834]:
+                - link "Target Exo 02 Swiss Point 90% - Fléchettes pointe Acier" [ref=e835] [cursor=pointer]:
+                  - /url: /target-exo-02-swiss-point-90/
+                  - img "Target Exo 02 Swiss Point 90% - Fléchettes pointe Acier" [ref=e837]
+                - generic [ref=e838]:
+                  - generic [ref=e839]:
+                    - link "Target Exo 02 Swiss Point 90% - Fléchettes pointe Acier" [ref=e840] [cursor=pointer]:
+                      - /url: /target-exo-02-swiss-point-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (134)" [ref=e841] [cursor=pointer]:
+                      - generic [ref=e842]: ouvrir le panneau des avis
+                      - generic [ref=e843]:
+                        - generic [ref=e844]:
+                          - img "star" [ref=e845]
+                          - img "star" [ref=e847]
+                          - img "star" [ref=e849]
+                          - img "star" [ref=e851]
+                          - img "star" [ref=e853]
+                          - generic [ref=e855]: 4.7 étoiles de notation
+                        - generic [ref=e856]: 4.7 (134)
+                  - generic [ref=e857]:
+                    - generic [ref=e858]:
+                      - img [ref=e859]
+                      - generic [ref=e863]: En stock
+                    - generic [ref=e867]:
+                      - generic [ref=e868]: 59,
+                      - superscript [ref=e869]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e872] [cursor=pointer]:
+                  - generic [ref=e873]:
+                    - generic [ref=e874]: ajouter à la liste de souhaits
+                    - img [ref=e876]
+              - generic [ref=e878]:
+                - link "Winmau Tuscan 90% Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e879] [cursor=pointer]:
+                  - /url: /winmau-tuscan-90/
+                  - img "Winmau Tuscan 90% Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e881]
+                - generic [ref=e882]:
+                  - generic [ref=e883]:
+                    - link "Winmau Tuscan 90% Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e884] [cursor=pointer]:
+                      - /url: /winmau-tuscan-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (190)" [ref=e885] [cursor=pointer]:
+                      - generic [ref=e886]: ouvrir le panneau des avis
+                      - generic [ref=e887]:
+                        - generic [ref=e888]:
+                          - img "star" [ref=e889]
+                          - img "star" [ref=e891]
+                          - img "star" [ref=e893]
+                          - img "star" [ref=e895]
+                          - img "star" [ref=e897]
+                          - generic [ref=e899]: 4.5 étoiles de notation
+                        - generic [ref=e900]: 4.5 (190)
+                  - generic [ref=e901]:
+                    - generic [ref=e902]:
+                      - img [ref=e903]
+                      - generic [ref=e907]: En stock
+                    - generic [ref=e911]:
+                      - generic [ref=e912]: 39,
+                      - superscript [ref=e913]: "90"
+                - button "ajouter à la liste de souhaits" [ref=e916] [cursor=pointer]:
+                  - generic [ref=e917]:
+                    - generic [ref=e918]: ajouter à la liste de souhaits
+                    - img [ref=e920]
+              - generic [ref=e922]:
+                - link "KOTO Sting Blue Electro 90% - Fléchettes pointe Acier" [ref=e923] [cursor=pointer]:
+                  - /url: /koto-sting-blue-electro-90/
+                  - img "KOTO Sting Blue Electro 90% - Fléchettes pointe Acier" [ref=e925]
+                - generic [ref=e926]:
+                  - generic [ref=e927]:
+                    - link "KOTO Sting Blue Electro 90% - Fléchettes pointe Acier" [ref=e928] [cursor=pointer]:
+                      - /url: /koto-sting-blue-electro-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (114)" [ref=e929] [cursor=pointer]:
+                      - generic [ref=e930]: ouvrir le panneau des avis
+                      - generic [ref=e931]:
+                        - generic [ref=e932]:
+                          - img "star" [ref=e933]
+                          - img "star" [ref=e935]
+                          - img "star" [ref=e937]
+                          - img "star" [ref=e939]
+                          - img "star" [ref=e941]
+                          - generic [ref=e943]: 4.7 étoiles de notation
+                        - generic [ref=e944]: 4.7 (114)
+                  - generic [ref=e945]:
+                    - generic [ref=e946]:
+                      - img [ref=e947]
+                      - generic [ref=e951]: En stock
+                    - generic [ref=e955]:
+                      - generic [ref=e956]: 49,
+                      - superscript [ref=e957]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e960] [cursor=pointer]:
+                  - generic [ref=e961]:
+                    - generic [ref=e962]: ajouter à la liste de souhaits
+                    - img [ref=e964]
+              - generic [ref=e966]:
+                - link "Target Luke Littler Loadout Swiss Point 90% - Fléchettes pointe Acier" [ref=e967] [cursor=pointer]:
+                  - /url: /target-luke-littler-loadout-swiss-point-90/
+                  - img "Target Luke Littler Loadout Swiss Point 90% - Fléchettes pointe Acier" [ref=e969]
+                - generic [ref=e970]:
+                  - generic [ref=e971]:
+                    - link "Target Luke Littler Loadout Swiss Point 90% - Fléchettes pointe Acier" [ref=e972] [cursor=pointer]:
+                      - /url: /target-luke-littler-loadout-swiss-point-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.1 étoiles de notation 4.1 (264)" [ref=e973] [cursor=pointer]:
+                      - generic [ref=e974]: ouvrir le panneau des avis
+                      - generic [ref=e975]:
+                        - generic [ref=e976]:
+                          - img "star" [ref=e977]
+                          - img "star" [ref=e979]
+                          - img "star" [ref=e981]
+                          - img "star" [ref=e983]
+                          - img "star" [ref=e985]
+                          - generic [ref=e987]: 4.1 étoiles de notation
+                        - generic [ref=e988]: 4.1 (264)
+                  - generic [ref=e989]:
+                    - generic [ref=e990]:
+                      - img [ref=e991]
+                      - generic [ref=e995]: En stock
+                    - generic [ref=e999]:
+                      - generic [ref=e1000]: 79,
+                      - superscript [ref=e1001]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1004] [cursor=pointer]:
+                  - generic [ref=e1005]:
+                    - generic [ref=e1006]: ajouter à la liste de souhaits
+                    - img [ref=e1008]
+              - generic [ref=e1010]:
+                - link "Target Exo 03 Swiss Point 90% - Fléchettes pointe Acier" [ref=e1011] [cursor=pointer]:
+                  - /url: /target-exo-03-swiss-point-90/
+                  - img "Target Exo 03 Swiss Point 90% - Fléchettes pointe Acier" [ref=e1013]
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]:
+                    - link "Target Exo 03 Swiss Point 90% - Fléchettes pointe Acier" [ref=e1016] [cursor=pointer]:
+                      - /url: /target-exo-03-swiss-point-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (120)" [ref=e1017] [cursor=pointer]:
+                      - generic [ref=e1018]: ouvrir le panneau des avis
+                      - generic [ref=e1019]:
+                        - generic [ref=e1020]:
+                          - img "star" [ref=e1021]
+                          - img "star" [ref=e1023]
+                          - img "star" [ref=e1025]
+                          - img "star" [ref=e1027]
+                          - img "star" [ref=e1029]
+                          - generic [ref=e1031]: 4.4 étoiles de notation
+                        - generic [ref=e1032]: 4.4 (120)
+                  - generic [ref=e1033]:
+                    - generic [ref=e1034]:
+                      - img [ref=e1035]
+                      - generic [ref=e1039]: En stock
+                    - generic [ref=e1043]:
+                      - generic [ref=e1044]: 59,
+                      - superscript [ref=e1045]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1048] [cursor=pointer]:
+                  - generic [ref=e1049]:
+                    - generic [ref=e1050]: ajouter à la liste de souhaits
+                    - img [ref=e1052]
+              - generic [ref=e1054]:
+                - link "KOTO Black Academy Brass - Fléchettes pointe Acier" [ref=e1055] [cursor=pointer]:
+                  - /url: /koto-black-academy-brass/
+                  - img "KOTO Black Academy Brass - Fléchettes pointe Acier" [ref=e1057]
+                - generic [ref=e1058]:
+                  - generic [ref=e1059]:
+                    - link "KOTO Black Academy Brass - Fléchettes pointe Acier" [ref=e1060] [cursor=pointer]:
+                      - /url: /koto-black-academy-brass/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (106)" [ref=e1061] [cursor=pointer]:
+                      - generic [ref=e1062]: ouvrir le panneau des avis
+                      - generic [ref=e1063]:
+                        - generic [ref=e1064]:
+                          - img "star" [ref=e1065]
+                          - img "star" [ref=e1067]
+                          - img "star" [ref=e1069]
+                          - img "star" [ref=e1071]
+                          - img "star" [ref=e1073]
+                          - generic [ref=e1075]: 4.5 étoiles de notation
+                        - generic [ref=e1076]: 4.5 (106)
+                  - generic [ref=e1077]:
+                    - generic [ref=e1078]:
+                      - img [ref=e1079]
+                      - generic [ref=e1083]: En stock
+                    - generic [ref=e1087]:
+                      - generic [ref=e1088]: 9,
+                      - superscript [ref=e1089]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1092] [cursor=pointer]:
+                  - generic [ref=e1093]:
+                    - generic [ref=e1094]: ajouter à la liste de souhaits
+                    - img [ref=e1096]
+              - generic [ref=e1098]:
+                - link "Target Nathan Aspinall G2 Swiss Point 95% - Fléchettes pointe Acier" [ref=e1099] [cursor=pointer]:
+                  - /url: /target-nathan-aspinall-g2-swiss-point-95/
+                  - img "Target Nathan Aspinall G2 Swiss Point 95% - Fléchettes pointe Acier" [ref=e1101]
+                - generic [ref=e1102]:
+                  - generic [ref=e1103]:
+                    - link "Target Nathan Aspinall G2 Swiss Point 95% - Fléchettes pointe Acier" [ref=e1104] [cursor=pointer]:
+                      - /url: /target-nathan-aspinall-g2-swiss-point-95/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (203)" [ref=e1105] [cursor=pointer]:
+                      - generic [ref=e1106]: ouvrir le panneau des avis
+                      - generic [ref=e1107]:
+                        - generic [ref=e1108]:
+                          - img "star" [ref=e1109]
+                          - img "star" [ref=e1111]
+                          - img "star" [ref=e1113]
+                          - img "star" [ref=e1115]
+                          - img "star" [ref=e1117]
+                          - generic [ref=e1119]: 4.7 étoiles de notation
+                        - generic [ref=e1120]: 4.7 (203)
+                  - generic [ref=e1121]:
+                    - generic [ref=e1122]:
+                      - img [ref=e1123]
+                      - generic [ref=e1127]: En stock
+                    - generic [ref=e1131]:
+                      - generic [ref=e1132]: 139,
+                      - superscript [ref=e1133]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1136] [cursor=pointer]:
+                  - generic [ref=e1137]:
+                    - generic [ref=e1138]: ajouter à la liste de souhaits
+                    - img [ref=e1140]
+              - generic [ref=e1142]:
+                - link "Target Luke Littler G1 Prodigy Swiss Point 90% - Fléchettes pointe Acier" [ref=e1143] [cursor=pointer]:
+                  - /url: /target-luke-littler-g1-prodigy-swiss-point-90/
+                  - img "Target Luke Littler G1 Prodigy Swiss Point 90% - Fléchettes pointe Acier" [ref=e1145]
+                - generic [ref=e1146]:
+                  - generic [ref=e1147]:
+                    - link "Target Luke Littler G1 Prodigy Swiss Point 90% - Fléchettes pointe Acier" [ref=e1148] [cursor=pointer]:
+                      - /url: /target-luke-littler-g1-prodigy-swiss-point-90/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (171)" [ref=e1149] [cursor=pointer]:
+                      - generic [ref=e1150]: ouvrir le panneau des avis
+                      - generic [ref=e1151]:
+                        - generic [ref=e1152]:
+                          - img "star" [ref=e1153]
+                          - img "star" [ref=e1155]
+                          - img "star" [ref=e1157]
+                          - img "star" [ref=e1159]
+                          - img "star" [ref=e1161]
+                          - generic [ref=e1163]: 4.7 étoiles de notation
+                        - generic [ref=e1164]: 4.7 (171)
+                  - generic [ref=e1165]:
+                    - generic [ref=e1166]:
+                      - img [ref=e1167]
+                      - generic [ref=e1171]: En stock
+                    - generic [ref=e1175]:
+                      - generic [ref=e1176]: 219,
+                      - superscript [ref=e1177]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1180] [cursor=pointer]:
+                  - generic [ref=e1181]:
+                    - generic [ref=e1182]: ajouter à la liste de souhaits
+                    - img [ref=e1184]
+              - generic [ref=e1186]:
+                - link "2 Sets KOTO Straight Silver Red Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e1187] [cursor=pointer]:
+                  - /url: /koto-silver-red-brass-darts-90-pieces-accessories-flechettes-pointe-acier/
+                  - img "2 Sets KOTO Straight Silver Red Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e1189]
+                - generic [ref=e1190]:
+                  - generic [ref=e1191]:
+                    - link "2 Sets KOTO Straight Silver Red Brass Darts + 90 Pieces Accessories - Fléchettes pointe Acier" [ref=e1192] [cursor=pointer]:
+                      - /url: /koto-silver-red-brass-darts-90-pieces-accessories-flechettes-pointe-acier/
+                    - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (21)" [ref=e1193] [cursor=pointer]:
+                      - generic [ref=e1194]: ouvrir le panneau des avis
+                      - generic [ref=e1195]:
+                        - generic [ref=e1196]:
+                          - img "star" [ref=e1197]
+                          - img "star" [ref=e1199]
+                          - img "star" [ref=e1201]
+                          - img "star" [ref=e1203]
+                          - img "star" [ref=e1205]
+                          - generic [ref=e1207]: 4.6 étoiles de notation
+                        - generic [ref=e1208]: 4.6 (21)
+                  - generic [ref=e1209]:
+                    - generic [ref=e1210]:
+                      - img [ref=e1211]
+                      - generic [ref=e1215]: En stock
+                    - generic [ref=e1219]:
+                      - generic [ref=e1220]: 9,
+                      - superscript [ref=e1221]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1224] [cursor=pointer]:
+                  - generic [ref=e1225]:
+                    - generic [ref=e1226]: ajouter à la liste de souhaits
+                    - img [ref=e1228]
+              - generic [ref=e1230]:
+                - link "KOTO Academy Class 2 Brass - Fléchettes pointe Acier" [ref=e1231] [cursor=pointer]:
+                  - /url: /koto-academy-class-2-brass/
+                  - img "KOTO Academy Class 2 Brass - Fléchettes pointe Acier" [ref=e1233]
+                - generic [ref=e1234]:
+                  - generic [ref=e1235]:
+                    - link "KOTO Academy Class 2 Brass - Fléchettes pointe Acier" [ref=e1236] [cursor=pointer]:
+                      - /url: /koto-academy-class-2-brass/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (23)" [ref=e1237] [cursor=pointer]:
+                      - generic [ref=e1238]: ouvrir le panneau des avis
+                      - generic [ref=e1239]:
+                        - generic [ref=e1240]:
+                          - img "star" [ref=e1241]
+                          - img "star" [ref=e1243]
+                          - img "star" [ref=e1245]
+                          - img "star" [ref=e1247]
+                          - img "star" [ref=e1249]
+                          - generic [ref=e1251]: 4.4 étoiles de notation
+                        - generic [ref=e1252]: 4.4 (23)
+                  - generic [ref=e1253]:
+                    - generic [ref=e1254]:
+                      - img [ref=e1255]
+                      - generic [ref=e1259]: En stock
+                    - generic [ref=e1263]:
+                      - generic [ref=e1264]: 9,
+                      - superscript [ref=e1265]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1268] [cursor=pointer]:
+                  - generic [ref=e1269]:
+                    - generic [ref=e1270]: ajouter à la liste de souhaits
+                    - img [ref=e1272]
+              - generic [ref=e1274]:
+                - link "Target Luke Littler G1 90% Swiss Point - Fléchettes pointe Acier" [ref=e1275] [cursor=pointer]:
+                  - /url: /target-luke-littler-g1-90-swiss-point/
+                  - img "Target Luke Littler G1 90% Swiss Point - Fléchettes pointe Acier" [ref=e1277]
+                - generic [ref=e1278]:
+                  - generic [ref=e1279]:
+                    - link "Target Luke Littler G1 90% Swiss Point - Fléchettes pointe Acier" [ref=e1280] [cursor=pointer]:
+                      - /url: /target-luke-littler-g1-90-swiss-point/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (385)" [ref=e1281] [cursor=pointer]:
+                      - generic [ref=e1282]: ouvrir le panneau des avis
+                      - generic [ref=e1283]:
+                        - generic [ref=e1284]:
+                          - img "star" [ref=e1285]
+                          - img "star" [ref=e1287]
+                          - img "star" [ref=e1289]
+                          - img "star" [ref=e1291]
+                          - img "star" [ref=e1293]
+                          - generic [ref=e1295]: 4.4 étoiles de notation
+                        - generic [ref=e1296]: 4.4 (385)
+                  - generic [ref=e1297]:
+                    - generic [ref=e1298]:
+                      - img [ref=e1299]
+                      - generic [ref=e1303]: En stock
+                    - generic [ref=e1307]:
+                      - generic [ref=e1308]: 169,
+                      - superscript [ref=e1309]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1312] [cursor=pointer]:
+                  - generic [ref=e1313]:
+                    - generic [ref=e1314]: ajouter à la liste de souhaits
+                    - img [ref=e1316]
+              - generic [ref=e1318]:
+                - link "Red Dragon Gerwyn Price Iceman Brass Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e1319] [cursor=pointer]:
+                  - /url: /red-dragon-gerwyn-price-iceman-brass/
+                  - img "Red Dragon Gerwyn Price Iceman Brass Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e1321]
+                - generic [ref=e1322]:
+                  - generic [ref=e1323]:
+                    - link "Red Dragon Gerwyn Price Iceman Brass Exclusivites Dartshopper - Fléchettes pointe Acier" [ref=e1324] [cursor=pointer]:
+                      - /url: /red-dragon-gerwyn-price-iceman-brass/
+                    - button "ouvrir le panneau des avis star star star star star 4.4 étoiles de notation 4.4 (87)" [ref=e1325] [cursor=pointer]:
+                      - generic [ref=e1326]: ouvrir le panneau des avis
+                      - generic [ref=e1327]:
+                        - generic [ref=e1328]:
+                          - img "star" [ref=e1329]
+                          - img "star" [ref=e1331]
+                          - img "star" [ref=e1333]
+                          - img "star" [ref=e1335]
+                          - img "star" [ref=e1337]
+                          - generic [ref=e1339]: 4.4 étoiles de notation
+                        - generic [ref=e1340]: 4.4 (87)
+                  - generic [ref=e1341]:
+                    - generic [ref=e1342]:
+                      - img [ref=e1343]
+                      - generic [ref=e1347]: En stock
+                    - generic [ref=e1351]:
+                      - generic [ref=e1352]: 19,
+                      - superscript [ref=e1353]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1356] [cursor=pointer]:
+                  - generic [ref=e1357]:
+                    - generic [ref=e1358]: ajouter à la liste de souhaits
+                    - img [ref=e1360]
+              - generic [ref=e1362]:
+                - link "Target Stephen Bunting 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1363] [cursor=pointer]:
+                  - /url: /target-stephen-bunting-95k-swiss-point-95/
+                  - img "Target Stephen Bunting 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1365]
+                - generic [ref=e1366]:
+                  - generic [ref=e1367]:
+                    - link "Target Stephen Bunting 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1368] [cursor=pointer]:
+                      - /url: /target-stephen-bunting-95k-swiss-point-95/
+                    - button "ouvrir le panneau des avis star star star star star 4.8 étoiles de notation 4.8 (45)" [ref=e1369] [cursor=pointer]:
+                      - generic [ref=e1370]: ouvrir le panneau des avis
+                      - generic [ref=e1371]:
+                        - generic [ref=e1372]:
+                          - img "star" [ref=e1373]
+                          - img "star" [ref=e1375]
+                          - img "star" [ref=e1377]
+                          - img "star" [ref=e1379]
+                          - img "star" [ref=e1381]
+                          - generic [ref=e1383]: 4.8 étoiles de notation
+                        - generic [ref=e1384]: 4.8 (45)
+                  - generic [ref=e1385]:
+                    - generic [ref=e1386]:
+                      - img [ref=e1387]
+                      - generic [ref=e1391]: En stock
+                    - generic [ref=e1395]:
+                      - generic [ref=e1396]: 169,
+                      - superscript [ref=e1397]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1400] [cursor=pointer]:
+                  - generic [ref=e1401]:
+                    - generic [ref=e1402]: ajouter à la liste de souhaits
+                    - img [ref=e1404]
+              - generic [ref=e1406]:
+                - link "Target Rob Cross 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1407] [cursor=pointer]:
+                  - /url: /target-rob-cross-95k-swiss-point-95/
+                  - img "Target Rob Cross 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1409]
+                - generic [ref=e1410]:
+                  - generic [ref=e1411]:
+                    - link "Target Rob Cross 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1412] [cursor=pointer]:
+                      - /url: /target-rob-cross-95k-swiss-point-95/
+                    - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (32)" [ref=e1413] [cursor=pointer]:
+                      - generic [ref=e1414]: ouvrir le panneau des avis
+                      - generic [ref=e1415]:
+                        - generic [ref=e1416]:
+                          - img "star" [ref=e1417]
+                          - img "star" [ref=e1419]
+                          - img "star" [ref=e1421]
+                          - img "star" [ref=e1423]
+                          - img "star" [ref=e1425]
+                          - generic [ref=e1427]: 4.7 étoiles de notation
+                        - generic [ref=e1428]: 4.7 (32)
+                  - generic [ref=e1429]:
+                    - generic [ref=e1430]:
+                      - img [ref=e1431]
+                      - generic [ref=e1435]: En stock
+                    - generic [ref=e1439]:
+                      - generic [ref=e1440]: 169,
+                      - superscript [ref=e1441]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1444] [cursor=pointer]:
+                  - generic [ref=e1445]:
+                    - generic [ref=e1446]: ajouter à la liste de souhaits
+                    - img [ref=e1448]
+              - generic [ref=e1450]:
+                - link "KOTO Knight Natural 80% - Fléchettes pointe Acier" [ref=e1451] [cursor=pointer]:
+                  - /url: /koto-knight-natural-80/
+                  - img "KOTO Knight Natural 80% - Fléchettes pointe Acier" [ref=e1453]
+                - generic [ref=e1454]:
+                  - generic [ref=e1455]:
+                    - link "KOTO Knight Natural 80% - Fléchettes pointe Acier" [ref=e1456] [cursor=pointer]:
+                      - /url: /koto-knight-natural-80/
+                    - button "ouvrir le panneau des avis star star star star star 4.8 étoiles de notation 4.8 (9)" [ref=e1457] [cursor=pointer]:
+                      - generic [ref=e1458]: ouvrir le panneau des avis
+                      - generic [ref=e1459]:
+                        - generic [ref=e1460]:
+                          - img "star" [ref=e1461]
+                          - img "star" [ref=e1463]
+                          - img "star" [ref=e1465]
+                          - img "star" [ref=e1467]
+                          - img "star" [ref=e1469]
+                          - generic [ref=e1471]: 4.8 étoiles de notation
+                        - generic [ref=e1472]: 4.8 (9)
+                  - generic [ref=e1473]:
+                    - generic [ref=e1474]:
+                      - img [ref=e1475]
+                      - generic [ref=e1479]: En stock
+                    - generic [ref=e1483]:
+                      - generic [ref=e1484]: 41,
+                      - superscript [ref=e1485]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1488] [cursor=pointer]:
+                  - generic [ref=e1489]:
+                    - generic [ref=e1490]: ajouter à la liste de souhaits
+                    - img [ref=e1492]
+              - generic [ref=e1494]:
+                - link "Target Nathan Aspinall 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1495] [cursor=pointer]:
+                  - /url: /target-nathan-aspinall-95k-swiss-point-95-pour-cent-flechettes-pointe-acier/
+                  - img "Target Nathan Aspinall 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1497]
+                - generic [ref=e1498]:
+                  - generic [ref=e1499]:
+                    - link "Target Nathan Aspinall 95K Swiss Point 95% - Fléchettes pointe Acier" [ref=e1500] [cursor=pointer]:
+                      - /url: /target-nathan-aspinall-95k-swiss-point-95-pour-cent-flechettes-pointe-acier/
+                    - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (36)" [ref=e1501] [cursor=pointer]:
+                      - generic [ref=e1502]: ouvrir le panneau des avis
+                      - generic [ref=e1503]:
+                        - generic [ref=e1504]:
+                          - img "star" [ref=e1505]
+                          - img "star" [ref=e1507]
+                          - img "star" [ref=e1509]
+                          - img "star" [ref=e1511]
+                          - img "star" [ref=e1513]
+                          - generic [ref=e1515]: 4.6 étoiles de notation
+                        - generic [ref=e1516]: 4.6 (36)
+                  - generic [ref=e1517]:
+                    - generic [ref=e1518]:
+                      - img [ref=e1519]
+                      - generic [ref=e1523]: En stock
+                    - generic [ref=e1527]:
+                      - generic [ref=e1528]: 169,
+                      - superscript [ref=e1529]: "99"
+                - button "ajouter à la liste de souhaits" [ref=e1532] [cursor=pointer]:
+                  - generic [ref=e1533]:
+                    - generic [ref=e1534]: ajouter à la liste de souhaits
+                    - img [ref=e1536]
+              - generic [ref=e1538]:
+                - link "KOTO Dual Force Brass - Fléchettes pointe Acier" [ref=e1539] [cursor=pointer]:
+                  - /url: /koto-dual-force-brass-flechettes-pointe-acier/
+                  - img "KOTO Dual Force Brass - Fléchettes pointe Acier" [ref=e1541]
+                - generic [ref=e1542]:
+                  - generic [ref=e1543]:
+                    - link "KOTO Dual Force Brass - Fléchettes pointe Acier" [ref=e1544] [cursor=pointer]:
+                      - /url: /koto-dual-force-brass-flechettes-pointe-acier/
+                    - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (17)" [ref=e1545] [cursor=pointer]:
+                      - generic [ref=e1546]: ouvrir le panneau des avis
+                      - generic [ref=e1547]:
+                        - generic [ref=e1548]:
+                          - img "star" [ref=e1549]
+                          - img "star" [ref=e1551]
+                          - img "star" [ref=e1553]
+                          - img "star" [ref=e1555]
+                          - img "star" [ref=e1557]
+                          - generic [ref=e1559]: 4.5 étoiles de notation
+                        - generic [ref=e1560]: 4.5 (17)
+                  - generic [ref=e1561]:
+                    - generic [ref=e1562]:
+                      - img [ref=e1563]
+                      - generic [ref=e1567]: En stock
+                    - generic [ref=e1571]:
+                      - generic [ref=e1572]: 14,
+                      - superscript [ref=e1573]: "95"
+                - button "ajouter à la liste de souhaits" [ref=e1576] [cursor=pointer]:
+                  - generic [ref=e1577]:
+                    - generic [ref=e1578]: ajouter à la liste de souhaits
+                    - img [ref=e1580]
+              - generic [ref=e1583]:
+                - img [ref=e1585]
+                - img "dart aid" [ref=e1590]
+                - generic [ref=e1591]:
+                  - generic [ref=e1592]: Aide pour votre décision
+                  - paragraph [ref=e1593]: "Découvrez en 2 minutes quels fléchettes vous conviennent. Commençons:"
+                - link "Commencez le guide de sélection" [ref=e1594] [cursor=pointer]:
+                  - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+                  - text: Commencez le guide de sélection
+              - generic [ref=e1597]:
+                - link "Expédition dans les 24 heures" [ref=e1598] [cursor=pointer]:
+                  - /url: /service/frais-de-livraison-et-delais-de-livraison/
+                  - img [ref=e1599]
+                  - paragraph [ref=e1604]:
+                    - text: Expédition dans les
+                    - strong [ref=e1605]: 24 heures
+                - link "Livraison gratuite à partir de 75 €." [ref=e1606] [cursor=pointer]:
+                  - /url: /service/frais-de-livraison-et-delais-de-livraison/
+                  - img [ref=e1607]
+                  - paragraph [ref=e1612]:
+                    - strong [ref=e1613]: Livraison gratuite
+                    - text: à partir de 75 €.
+                - link "Programme de fidélité" [ref=e1614] [cursor=pointer]:
+                  - /url: /loyalty/
+                  - img [ref=e1615]
+                  - paragraph [ref=e1620]: Programme de fidélité
+                - link "Retours dans un délai de 30 jours" [ref=e1621] [cursor=pointer]:
+                  - /url: /service/retours/
+                  - img [ref=e1622]
+                  - paragraph [ref=e1627]: Retours dans un délai de 30 jours
+            - navigation "Pagination" [ref=e1628]:
+              - link "Previous page" [disabled]:
+                - /url: "?tn_p=0"
+                - img
+                - generic: Précédent
+              - link "Page 1" [disabled]:
+                - /url: "?tn_p=1"
+                - text: "1"
+              - link "Page 2" [ref=e1629] [cursor=pointer]:
+                - /url: "?tn_p=2"
+                - text: "2"
+              - link "Page 3" [ref=e1630] [cursor=pointer]:
+                - /url: "?tn_p=3"
+                - text: "3"
+              - link "Page 4" [ref=e1631] [cursor=pointer]:
+                - /url: "?tn_p=4"
+                - text: "4"
+              - link "Page 5" [ref=e1632] [cursor=pointer]:
+                - /url: "?tn_p=5"
+                - text: "5"
+              - generic "More pages" [ref=e1633]:
+                - generic [ref=e1634]: ...
+              - link "Page 61" [ref=e1635] [cursor=pointer]:
+                - /url: "?tn_p=61"
+                - text: "61"
+              - link "Next page" [ref=e1636] [cursor=pointer]:
+                - /url: "?tn_p=2"
+                - generic [ref=e1637]: Suivant
+                - img [ref=e1638]
+            - generic [ref=e1641]:
+              - generic [ref=e1642]:
+                - 'heading "Choisir les bonnes fléchettes : guide pour débutants" [level=2] [ref=e1643]':
+                  - strong [ref=e1644]: "Choisir les bonnes fléchettes : guide pour débutants"
+                - paragraph [ref=e1645]:
+                  - text: Vous êtes sur le point d’acheter votre premier jeu de fléchettes en acier – passionnant ! Mais avec autant d’options disponibles, le choix peut sembler compliqué. Quelles fléchettes choisir ? Lesquelles conviennent aux débutants ? Et pourquoi certaines sont-elles plus chères que d’autres ? Pas de panique – chez Dartshopper, nous vous guidons pas à pas. Dans ce guide, nous expliquons exactement ce qu’il faut rechercher pour choisir vos premières
+                  - strong [ref=e1646]: fléchettes pointe acier
+                  - text: ", afin que vous puissiez faire le bon choix et profiter pleinement de votre parcours dans le jeu de fléchettes."
+                - heading "Différences de matériaux des fléchettes" [level=2] [ref=e1647]:
+                  - strong [ref=e1648]: Différences de matériaux des fléchettes
+                - paragraph [ref=e1649]: "Chaque fléchette est composée de quatre parties :"
+                - list [ref=e1650]:
+                  - listitem [ref=e1651]:
+                    - paragraph [ref=e1652]:
+                      - strong [ref=e1653]: La pointe
+                      - text: ": la partie qui pénètre dans le"
+                      - strong [ref=e1654]:
+                        - link "cible de fléchettes" [ref=e1656] [cursor=pointer]:
+                          - /url: /cibles/
+                      - text: et détermine votre score.
+                  - listitem [ref=e1657]:
+                    - paragraph [ref=e1658]:
+                      - strong [ref=e1659]: Le barrel
+                      - text: ": la partie centrale que vous tenez lors du lancer."
+                  - listitem [ref=e1660]:
+                    - paragraph [ref=e1661]:
+                      - strong [ref=e1662]: Le shaft
+                      - text: ": qui maintient la"
+                      - strong [ref=e1663]: flight
+                      - text: et se visse dans le barrel.
+                  - listitem [ref=e1664]:
+                    - paragraph [ref=e1665]:
+                      - strong [ref=e1666]: La flight
+                      - text: ": les \"ailes\" à l’arrière qui stabilisent la fléchette en vol."
+                - paragraph [ref=e1667]:
+                  - text: La plus grande différence réside dans le
+                  - strong [ref=e1668]: barrel
+                  - text: ", car c’est la partie que vous tenez en main."
+                - paragraph [ref=e1669]:
+                  - text: Certaines fléchettes sont en
+                  - strong [ref=e1670]: laiton
+                  - text: ". Elles sont généralement plus légères et plus épaisses, ce qui les rend abordables et idéales pour les débutants : faciles à tenir et parfaites comme point de départ."
+                - paragraph [ref=e1671]:
+                  - text: Pour les joueurs plus sérieux souhaitant passer au niveau professionnel, les fléchettes en
+                  - strong [ref=e1672]: tungstène
+                  - text: sont recommandées. Le tungstène est un matériau plus lourd et plus solide, permettant de fabriquer des fléchettes plus fines tout en conservant le même poids. Cette finesse permet de mieux viser dans des zones comme le
+                  - strong [ref=e1673]: triple 20
+                  - text: ", pour des lancers précis et un meilleur regroupement. Sur l’emballage, vous trouverez souvent un pourcentage comme 80 % ou 90 %, indiquant la proportion de tungstène dans le barrel. Plus le pourcentage est élevé, plus la fléchette est fine et précise, sans perte de poids. Les fléchettes 90 % tungstène sont très populaires, des débutants aux professionnels. Utilisez nos filtres pour sélectionner facilement vos préférences."
+                - heading "Quel est le meilleur poids pour les fléchettes ?" [level=2] [ref=e1674]:
+                  - strong [ref=e1675]: Quel est le meilleur poids pour les fléchettes ?
+                - paragraph [ref=e1676]:
+                  - text: "Il n’y a pas de “poids idéal” : cela dépend de votre confort. Les fléchettes pèsent généralement entre"
+                  - strong [ref=e1677]: 18 et 26 grammes
+                  - text: ", beaucoup de joueurs choisissant entre"
+                  - strong [ref=e1678]: 21 et 24 grammes
+                  - text: . Ce poids constitue un bon compromis pour la plupart des joueurs.
+                - paragraph [ref=e1679]: Le poids influence la trajectoire. Les fléchettes légères (<20 g) sont plus rapides et nécessitent moins d’effort, notamment pour un lancer rapide, mais elles sont plus sensibles aux écarts de précision. Les fléchettes plus lourdes (>25 g) volent plus droit, moins sensibles aux petites erreurs, mais nécessitent plus de force et peuvent tomber plus vite.
+                - paragraph [ref=e1680]:
+                  - text: "Autre point : les fléchettes plus lourdes ont un"
+                  - strong [ref=e1681]: barrel plus épais
+                  - text: ", réduisant l’espace pour les triples et doubles. Les fléchettes légères sont plus fines, laissant plus de place pour grouper plusieurs fléchettes. Il est donc conseillé d’essayer différents poids pour trouver celui qui vous convient."
+                - paragraph [ref=e1682]:
+                  - text: Un poids courant pour débutants est
+                  - strong [ref=e1683]: 23 g
+                  - text: ", un équilibre parfait entre légèreté et stabilité, ni trop fin ni trop épais, offrant un bon contrôle et un point de départ idéal pour expérimenter plus tard."
+                - paragraph [ref=e1684]: Utilisez nos filtres de recherche pour trouver facilement le poids parfait pour vous.
+                - heading "La forme du barrel" [level=2] [ref=e1685]:
+                  - strong [ref=e1686]: La forme du barrel
+                - paragraph [ref=e1687]:
+                  - text: La forme du
+                  - strong [ref=e1688]: barrel
+                  - text: "influence votre prise et la trajectoire des fléchettes. Les formes les plus courantes sont :"
+                - list [ref=e1689]:
+                  - listitem [ref=e1690]:
+                    - paragraph [ref=e1691]:
+                      - strong [ref=e1692]:
+                        - link "Straight Barrel" [ref=e1694] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=straight
+                      - text: ": épaisseur uniforme, idéal pour regrouper les fléchettes dans le"
+                      - strong [ref=e1695]: triple 20
+                      - text: .
+                  - listitem [ref=e1696]:
+                    - paragraph [ref=e1697]:
+                      - strong [ref=e1698]:
+                        - link "Tapered Barrel" [ref=e1700] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=tapered
+                      - text: ": plus épais à l’avant ou à l’arrière, offrant plus de grip et de contrôle."
+                  - listitem [ref=e1701]:
+                    - paragraph [ref=e1702]:
+                      - strong [ref=e1703]:
+                        - link "Torpedo Barrel" [ref=e1705] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=torpedo
+                      - text: ": épais au centre et effilé aux extrémités, pour un vol droit et précis."
+                  - listitem [ref=e1706]:
+                    - paragraph [ref=e1707]:
+                      - strong [ref=e1708]:
+                        - link "Scalloped Barrel" [ref=e1710] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=scalloped
+                      - text: ": indentations pour une prise constante."
+                  - listitem [ref=e1711]:
+                    - paragraph [ref=e1712]:
+                      - strong [ref=e1713]:
+                        - link "Bomb Barrel" [ref=e1715] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=bomb
+                      - text: ": court et épais, idéal pour empiler les fléchettes et les"
+                      - strong [ref=e1716]: marker darts
+                      - text: .
+                  - listitem [ref=e1717]:
+                    - paragraph [ref=e1718]:
+                      - strong [ref=e1719]:
+                        - link "Teardrop Barrel" [ref=e1721] [cursor=pointer]:
+                          - /url: /pointe-acier/?tn_fk_ae-splitsen-barrel_shape_profile_tweakwise=teardrop
+                      - text: ": plus épais à l’avant, offrant confort et position de prise claire."
+                - paragraph [ref=e1722]:
+                  - text: Chaque barrel a ses avantages et inconvénients. Pour débuter, un
+                  - strong [ref=e1723]: barrel droit
+                  - text: est un choix sûr, mais n’hésitez pas à tester différentes formes pour trouver ce qui vous convient.
+                - heading "Niveau de grip" [level=2] [ref=e1724]:
+                  - strong [ref=e1725]: Niveau de grip
+                - paragraph [ref=e1726]:
+                  - text: Le
+                  - strong [ref=e1727]: grip
+                  - text: influence le contrôle et la précision. Il varie de 1 (très lisse) à 5 (très rugueux). Les mains moites peuvent nécessiter un grip élevé pour éviter que les fléchettes glissent. Les mains plus douces peuvent préférer un grip moyen pour faciliter le lâcher. Testez différents grips et utilisez nos filtres pour choisir celui qui vous convient.
+                - heading "Prêt à trouver vos fléchettes idéales ?" [level=2] [ref=e1728]:
+                  - strong [ref=e1729]: Prêt à trouver vos fléchettes idéales ?
+                - paragraph [ref=e1730]:
+                  - text: Chez Dartshopper, nous savons qu’il peut être difficile de choisir ses fléchettes, surtout pour débutants. Nous facilitons le choix avec des explications claires, des filtres pratiques et notre
+                  - strong [ref=e1731]:
+                    - link "Dart Choice Aid" [ref=e1733] [cursor=pointer]:
+                      - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+                  - text: .
+                - paragraph [ref=e1734]: Besoin d’aide ? Contactez notre service client. Votre parcours de fléchettes commence avec les bonnes fléchettes, et nous vous aiderons à trouver le set parfait pour votre style !
+                - paragraph [ref=e1735]
+              - img "Darts" [ref=e1737]
+    - contentinfo [ref=e1738]:
+      - article [ref=e1740]:
+        - generic [ref=e1742]:
+          - generic [ref=e1744]:
+            - generic [ref=e1745]: •
+            - generic [ref=e1746]: 140.000+ Avis
+          - generic [ref=e1749]:
+            - group [ref=e1750]:
+              - img [ref=e1751]
+              - paragraph [ref=e1754]:
+                - text: Expédition dans les
+                - strong [ref=e1755]: 24 heures
+            - group [ref=e1756]:
+              - img [ref=e1757]
+              - paragraph [ref=e1760]:
+                - text: Retours dans un délai de
+                - strong [ref=e1761]: 30 jours
+            - group [ref=e1762]:
+              - img [ref=e1763]
+              - paragraph [ref=e1766]:
+                - strong [ref=e1767]: Livraison gratuite
+                - text: à partir de 75 €.
+            - group [ref=e1768]:
+              - img [ref=e1769]
+              - paragraph [ref=e1772]:
+                - text: Expédition dans les
+                - strong [ref=e1773]: 24 heures
+            - group [ref=e1774]:
+              - img [ref=e1775]
+              - paragraph [ref=e1778]:
+                - text: Retours dans un délai de
+                - strong [ref=e1779]: 30 jours
+            - group [ref=e1780]:
+              - img [ref=e1781]
+              - paragraph [ref=e1784]:
+                - strong [ref=e1785]: Livraison gratuite
+                - text: à partir de 75 €.
+            - group [ref=e1786]:
+              - img [ref=e1787]
+              - paragraph [ref=e1790]:
+                - text: Expédition dans les
+                - strong [ref=e1791]: 24 heures
+            - group [ref=e1792]:
+              - img [ref=e1793]
+              - paragraph [ref=e1796]:
+                - text: Retours dans un délai de
+                - strong [ref=e1797]: 30 jours
+            - group [ref=e1798]:
+              - img [ref=e1799]
+              - paragraph [ref=e1802]:
+                - strong [ref=e1803]: Livraison gratuite
+                - text: à partir de 75 €.
+        - generic [ref=e1804]:
+          - img [ref=e1805]
+          - img [ref=e1810]
+      - generic [ref=e1815]:
+        - link "Questions fréquemment posées Réponse directe" [ref=e1816] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr/sections/29997693722525-FAQ
+          - generic [ref=e1818]:
+            - generic [ref=e1820]: Questions fréquemment posées
+            - generic [ref=e1821]: Réponse directe
+        - link "Envoyer un e-mail Réponse sous 1 jour ouvrable" [ref=e1822] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr
+          - generic [ref=e1824]:
+            - generic [ref=e1826]: Envoyer un e-mail
+            - generic [ref=e1827]: Réponse sous 1 jour ouvrable
+        - link "Discuter avec Dartshopper Service client disponible Le chat est disponible 24h/24 et 7j/7" [ref=e1828] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr
+          - generic [ref=e1830]:
+            - generic [ref=e1831]:
+              - generic [ref=e1832]: Discuter avec Dartshopper
+              - generic [ref=e1835]: Service client disponible
+            - generic [ref=e1836]: Le chat est disponible 24h/24 et 7j/7
+        - link "Appelez-nous au +33 366 88 03 41 Service client disponible Disponible en semaine de 10h00 à 17h00" [ref=e1837] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr/articles/11468113586333-Accessibilit%C3%A9-t%C3%A9l%C3%A9phonique
+          - generic [ref=e1839]:
+            - generic [ref=e1840]:
+              - generic [ref=e1841]: Appelez-nous au +33 366 88 03 41
+              - generic [ref=e1844]: Service client disponible
+            - generic [ref=e1845]: Disponible en semaine de 10h00 à 17h00
+      - generic [ref=e1850]:
+        - generic [ref=e1851]:
+          - heading "Abonez-vous à notre bulletin" [level=2] [ref=e1852]
+          - paragraph [ref=e1853]: Recevez les dernières offres et promotions
+        - generic [ref=e1854]:
+          - textbox "Adresse email" [ref=e1859]
+          - button "Abonnez-vous dès maintenant à notre newsletter S'abonner!" [ref=e1860] [cursor=pointer]:
+            - generic [ref=e1861]:
+              - generic [ref=e1862]: Abonnez-vous dès maintenant à notre newsletter
+              - generic [ref=e1863]: S'abonner!
+      - generic [ref=e1864]:
+        - navigation [ref=e1865]:
+          - generic [ref=e1866]:
+            - heading "Customer Service" [level=3] [ref=e1867]
+            - link "Informations de contact" [ref=e1869] [cursor=pointer]:
+              - /url: /service/informations-de-contact/
+            - link "Expédition & Livraison" [ref=e1871] [cursor=pointer]:
+              - /url: /service/frais-de-livraison-et-delais-de-livraison/
+            - link "Retours" [ref=e1873] [cursor=pointer]:
+              - /url: /service/retours/
+            - link "Modes de paiement" [ref=e1875] [cursor=pointer]:
+              - /url: /service/payment-methods/
+            - link "Devis" [ref=e1877] [cursor=pointer]:
+              - /url: https://help.dartshopper.com/hc/fr/requests/new?ticket_form_id=14815304393245
+          - generic [ref=e1878]:
+            - heading "About Us & Services" [level=3] [ref=e1879]
+            - link "À propos de nous" [ref=e1881] [cursor=pointer]:
+              - /url: /service/a-propos-de-nous/
+            - link "Blogs" [ref=e1883] [cursor=pointer]:
+              - /url: /blog/
+            - link "Points de fidélité" [ref=e1885] [cursor=pointer]:
+              - /url: /loyalty/
+            - link "Codes de réduction & Bons cadeaux" [ref=e1887] [cursor=pointer]:
+              - /url: /service/code-de-reduction-carte-cadeau/
+          - generic [ref=e1888]:
+            - heading "Account" [level=3] [ref=e1889]
+            - link "Mon Compte" [ref=e1891] [cursor=pointer]:
+              - /url: /account/
+            - link "Se connecter" [ref=e1893] [cursor=pointer]:
+              - /url: /login/
+            - link "S'inscrire" [ref=e1895] [cursor=pointer]:
+              - /url: /signup/
+            - link "Mot de passe oublié" [ref=e1897] [cursor=pointer]:
+              - /url: /forgot-password/
+            - link "Statut de commande" [ref=e1899] [cursor=pointer]:
+              - /url: /account/orders/
+            - link "Historique des commandes" [ref=e1901] [cursor=pointer]:
+              - /url: /account/orders/
+            - link "Liste de souhaits" [ref=e1903] [cursor=pointer]:
+              - /url: /account/wishlist/
+            - link "Préférences" [ref=e1905] [cursor=pointer]:
+              - /url: /account/address-book/
+          - generic [ref=e1906]:
+            - heading "Shopping & Inspiration" [level=3] [ref=e1907]
+            - link "Aide à la décision de fléchettes" [ref=e1909] [cursor=pointer]:
+              - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+            - link "Promotions" [ref=e1911] [cursor=pointer]:
+              - /url: /vente/
+            - link "Nouveautés" [ref=e1913] [cursor=pointer]:
+              - /url: /nouveaute/
+            - link "Launches" [ref=e1915] [cursor=pointer]:
+              - /url: /launches/
+            - link "Marques" [ref=e1917] [cursor=pointer]:
+              - /url: /brands/
+            - link "Personnalisation de produit" [ref=e1919] [cursor=pointer]:
+              - /url: /personnalisation/
+            - link "Catégories de produits" [ref=e1921] [cursor=pointer]:
+              - /url: /catalog/
+          - article [ref=e1922]:
+            - generic [ref=e1923]:
+              - heading "Suivez-nous sur les réseaux sociaux" [level=4] [ref=e1924]
+              - generic [ref=e1925]:
+                - link "facebook" [ref=e1926] [cursor=pointer]:
+                  - /url: https://www.facebook.com/dartshoppercom/
+                  - img [ref=e1927]
+                - link "instagram" [ref=e1929] [cursor=pointer]:
+                  - /url: https://www.instagram.com/dartshopper
+                  - img [ref=e1930]
+                - link "youtube" [ref=e1932] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UC6lpgmsTNlEbC6b4Cc7PFGg
+                  - img [ref=e1933]
+                - link "tiktok" [ref=e1935] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@dartshopper
+                  - img [ref=e1936]
+            - generic [ref=e1938]:
+              - heading "Téléchargez l’application" [level=4] [ref=e1939]
+              - generic [ref=e1940]:
+                - link "Download the IOS app" [ref=e1941] [cursor=pointer]:
+                  - /url: https://apps.apple.com/fr/app/dartshopper/id6739139442
+                  - img "App store button" [ref=e1942]
+                - link "Download the android app" [ref=e1943] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=com.dartshopper
+                  - img "Playstore button" [ref=e1944]
+        - article [ref=e1945]:
+          - paragraph [ref=e1946]: © 2014 - 2026 · Dartshopper B.V.
+          - generic [ref=e1947]:
+            - link "Conditions générales" [ref=e1948] [cursor=pointer]:
+              - /url: /service/conditions-generales/
+            - link "Politique de confidentialité" [ref=e1949] [cursor=pointer]:
+              - /url: /service/confidentialite/
+            - link "Cookies" [ref=e1950] [cursor=pointer]:
+              - /url: /service/cookies/
+      - generic [ref=e1952]:
+        - link "Payment method Klarna Payment method Paypal Payment method Maestro Payment method Mastercard Visa payment method Payment method Google Pay Payment method Apple Pay Payment method IBAN Payment method Bancontact Payment method Creditcard Payment method KBC Payment method Cartes Bancaires" [ref=e1953] [cursor=pointer]:
+          - /url: /service/payment-methods/
+          - img "Payment method Klarna" [ref=e1955]
+          - img "Payment method Paypal" [ref=e1957]
+          - img "Payment method Maestro" [ref=e1959]
+          - img "Payment method Mastercard" [ref=e1961]
+          - img "Visa payment method" [ref=e1963]
+          - img "Payment method Google Pay" [ref=e1965]
+          - img "Payment method Apple Pay" [ref=e1967]
+          - img "Payment method IBAN" [ref=e1969]
+          - img "Payment method Bancontact" [ref=e1971]
+          - img "Payment method Creditcard" [ref=e1973]
+          - img "Payment method KBC" [ref=e1975]
+          - img "Payment method Cartes Bancaires" [ref=e1977]
+        - link "Delivery method UPS Delivery method GLS Delivery method Colisprive Delivery method Fedex" [ref=e1978] [cursor=pointer]:
+          - /url: /service/frais-de-livraison-et-delais-de-livraison/
+          - img "Delivery method UPS" [ref=e1980]
+          - img "Delivery method GLS" [ref=e1982]
+          - img "Delivery method Colisprive" [ref=e1984]
+          - img "Delivery method Fedex" [ref=e1986]
+  - alert [ref=e1987]
+  - dialog "Cookie consent dialog" [ref=e1989]:
+    - generic [ref=e1990]: Nous voulons améliorer votre expérience
+    - generic [ref=e1991]:
+      - generic [ref=e1992]:
+        - text: Nous utilisons des cookies pour améliorer notre site et vous montrer du contenu et des publicités plus pertinents. Les cookies essentiels sont toujours placés et garantissent le bon fonctionnement de notre site.
+        - text: De plus, nous et nos 7 partenaires pouvons placer des cookies analytiques et de ciblage sur et en dehors de notre site pour collecter des données personnelles, telles que votre adresse IP et votre comportement de navigation. Cela nous permet de vous proposer du contenu et des publicités plus pertinents sur notre site et ailleurs.
+        - text: Vous pouvez accepter ou refuser tous les cookies. Pour plus de détails sur nos cookies et pour ajuster vos préférences, cliquez sur « Afficher les détails ». Vous pouvez modifier vos préférences (ultérieurement) via notre page de cookies, accessible dans le menu en bas de chaque page. Pour plus d'informations sur la collecte de données, consultez notre
+      - link "politique de confidentialité, opens a new window" [ref=e1993] [cursor=pointer]:
+        - /url: /service/confidentialite/
+        - text: politique de confidentialité
+    - generic [ref=e1994]:
+      - button "Accepter tout" [ref=e1995] [cursor=pointer]
+      - button "Refuser tout" [ref=e1996] [cursor=pointer]
+    - button "Afficher les détails" [ref=e1997] [cursor=pointer]:
+      - generic [ref=e1998]: Afficher les détails

@@ -1,0 +1,1407 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - button "fermer" [ref=e4] [cursor=pointer]:
+      - generic [ref=e5]: fermer
+      - img [ref=e6]
+    - generic [ref=e12]:
+      - generic [ref=e15]:
+        - group [ref=e16]:
+          - link "Expédition dans les 24 heures" [ref=e17] [cursor=pointer]:
+            - /url: /service/frais-de-livraison-et-delais-de-livraison/
+            - img [ref=e18]
+            - paragraph [ref=e21]: Expédition dans les 24 heures
+        - group [ref=e22]:
+          - link "Livraison gratuite à partir de 75 €." [ref=e23] [cursor=pointer]:
+            - /url: /service/frais-de-livraison-et-delais-de-livraison/
+            - img [ref=e24]
+            - paragraph [ref=e27]: Livraison gratuite à partir de 75 €.
+        - group [ref=e28]:
+          - link "Programme de fidélité" [ref=e29] [cursor=pointer]:
+            - /url: /loyalty/
+            - img [ref=e30]
+            - paragraph [ref=e33]: Programme de fidélité
+        - group [ref=e34]:
+          - link "Retours dans un délai de 30 jours" [ref=e35] [cursor=pointer]:
+            - /url: /service/retours/
+            - img [ref=e36]
+            - paragraph [ref=e39]: Retours dans un délai de 30 jours
+      - link "avis" [ref=e42] [cursor=pointer]:
+        - /url: https://www.trstd.com/fr-fr/company/dartshopper_b_v_/
+        - text: 140.000+ Avis
+  - banner [ref=e43]:
+    - generic [ref=e45]:
+      - img [ref=e47]
+      - generic [ref=e52]:
+        - link "retour à la page d’accueil" [ref=e53] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e54]: retour à la page d’accueil
+          - img [ref=e55]
+          - img [ref=e60]
+        - generic [ref=e63]:
+          - button "rechercher" [ref=e64] [cursor=pointer]:
+            - generic [ref=e66]:
+              - generic [ref=e67]: rechercher
+              - img [ref=e68]
+          - combobox "Qu'est-ce que tu cherches?" [ref=e72]
+      - generic [ref=e73]:
+        - link "Service client" [ref=e74] [cursor=pointer]:
+          - /url: https://help.dartshopper.com/hc/fr
+          - generic [ref=e76]: Service client
+        - button "Compte" [ref=e77] [cursor=pointer]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: Compte
+            - img [ref=e80]
+        - link "Ma liste de souhaits" [ref=e84] [cursor=pointer]:
+          - /url: /liste-de-souhaits/
+          - generic [ref=e85]: Ma liste de souhaits
+          - img [ref=e86]
+        - button "Panier 0" [ref=e88] [cursor=pointer]:
+          - generic [ref=e89]:
+            - generic [ref=e90]: Panier
+            - img [ref=e91]
+            - generic [ref=e98]: "0"
+    - navigation "Main" [ref=e100]:
+      - generic [ref=e101]:
+        - list [ref=e103]:
+          - listitem [ref=e104]:
+            - link "Catégories" [ref=e105] [cursor=pointer]:
+              - /url: /catalog/
+              - text: Catégories
+              - img [ref=e106]
+          - listitem [ref=e109]:
+            - link "Launches" [ref=e110] [cursor=pointer]:
+              - /url: /launches/
+              - text: Launches
+              - img [ref=e111]
+          - listitem [ref=e114]:
+            - link "Joueurs de fléchettes" [ref=e115] [cursor=pointer]:
+              - /url: /joueurs/
+              - text: Joueurs de fléchettes
+              - img [ref=e116]
+          - listitem [ref=e119]:
+            - link "Inspiration" [ref=e120] [cursor=pointer]:
+              - /url: /inspirations/
+              - generic [ref=e123]: Inspiration
+        - generic [ref=e124]:
+          - link "Personnalisation" [ref=e125] [cursor=pointer]:
+            - /url: /personnalisation/
+            - generic [ref=e127]: Personnalisation
+          - link "Nouveauté" [ref=e128] [cursor=pointer]:
+            - /url: /nouveaute/
+            - generic [ref=e130]: Nouveauté
+          - link "Soldes" [ref=e131] [cursor=pointer]:
+            - /url: /vente/
+            - generic [ref=e133]: Soldes
+  - main [ref=e134]:
+    - heading "Dartshopper" [level=1] [ref=e135]
+    - generic [ref=e136]:
+      - generic [ref=e139]:
+        - group [ref=e140]:
+          - link "Target's March 26 product launch, featuring Target darts and packaging in shadowed lighting." [ref=e141] [cursor=pointer]:
+            - /url: /launches/target-launch/
+            - img "Target's March 26 product launch, featuring Target darts and packaging in shadowed lighting." [ref=e142]
+        - group [ref=e143]:
+          - link "Ritchie Edhouse in a blue shirt stands next to a display of colorful Shot dart barrels with intricate designs, against a dark background with alchemical symbols." [ref=e144] [cursor=pointer]:
+            - /url: /brands/shot/?tn_sort=Dernières+arrivées
+            - img "Ritchie Edhouse in a blue shirt stands next to a display of colorful Shot dart barrels with intricate designs, against a dark background with alchemical symbols." [ref=e145]
+        - group [ref=e146]:
+          - link "Sleek black and gold darts with vibrant details and \"Mission March Launch\" text on a dark background." [ref=e147] [cursor=pointer]:
+            - /url: /brands/mission/?tn_sort=Dernières+arrivées
+            - img "Sleek black and gold darts with vibrant details and \"Mission March Launch\" text on a dark background." [ref=e148]
+        - group [ref=e149]:
+          - link "Graphic showing four dart designs labeled \"Goat,\" \"Velocity,\" \"Finish Line,\" and \"Curveball,\" each with distinct patterns and colors." [ref=e150] [cursor=pointer]:
+            - /url: /brands/goat/?tn_sort=Dernières+arrivées
+            - img "Graphic showing four dart designs labeled \"Goat,\" \"Velocity,\" \"Finish Line,\" and \"Curveball,\" each with distinct patterns and colors." [ref=e151]
+        - group [ref=e152]:
+          - link "Harrows Quick Point pro player darts in various styles with bold text highlighting \"Upgraded.\" Ryan Searle, Luke Woodhouse, Dave Chisnall and Damon Heta darts." [ref=e153] [cursor=pointer]:
+            - /url: /pointe-acier/flechettes-pointe-acier-harrows/harrows-quick-point/?tn_sort=Dernières+arrivées
+            - img "Harrows Quick Point pro player darts in various styles with bold text highlighting \"Upgraded.\" Ryan Searle, Luke Woodhouse, Dave Chisnall and Damon Heta darts." [ref=e154]
+        - group [ref=e155]:
+          - link "Five colorful, sleek Dynasty darts with metallic barrels and branded flights on a dark background, featuring a Dynasty logo on the left." [ref=e156] [cursor=pointer]:
+            - /url: /brands/dynasty/?tn_sort=Dernières+arrivées
+            - img "Five colorful, sleek Dynasty darts with metallic barrels and branded flights on a dark background, featuring a Dynasty logo on the left." [ref=e157]
+        - group [ref=e158]:
+          - link "Target Bolide Void darts labeled \"VOID,\" with \"Dart of the Month\" in text, and the Target logo. Dark, moody lighting." [ref=e159] [cursor=pointer]:
+            - /url: /resultats-de-recherche/?tn_fk_wel_of_geen_sale=oui&tn_q=target+bolide+void+90
+            - img "Target Bolide Void darts labeled \"VOID,\" with \"Dart of the Month\" in text, and the Target logo. Dark, moody lighting." [ref=e160]
+      - generic [ref=e163]:
+        - link "PRODUITS PERSONNALISÉS Afficher plus Trapezoid Icon Banner_Personaliseren 2" [ref=e164] [cursor=pointer]:
+          - /url: /personnalisation/
+          - heading "PRODUITS PERSONNALISÉS" [level=2] [ref=e165]
+          - generic [ref=e166]:
+            - generic [ref=e167]: Afficher plus
+            - generic [ref=e168]:
+              - img "Trapezoid Icon" [ref=e169]
+              - img [ref=e171]
+          - img "Banner_Personaliseren 2" [ref=e174]
+        - link "POINTS DE FIDELITE Afficher plus Trapezoid Icon Loyality card" [ref=e175] [cursor=pointer]:
+          - /url: /loyalty/
+          - heading "POINTS DE FIDELITE" [level=2] [ref=e176]
+          - generic [ref=e177]:
+            - generic [ref=e178]: Afficher plus
+            - generic [ref=e179]:
+              - img "Trapezoid Icon" [ref=e180]
+              - img [ref=e182]
+          - img "Loyality card" [ref=e185]
+        - link "Three translucent dart shafts layered over a red background with a large white \"K\" and the word \"FLEX\", Target logo in the corner. Afficher plus Trapezoid Icon" [ref=e186] [cursor=pointer]:
+          - /url: /ailettes/ailettes-target/target-k-flex-system/
+          - img "Three translucent dart shafts layered over a red background with a large white \"K\" and the word \"FLEX\", Target logo in the corner." [ref=e187]
+          - heading [level=2]
+          - generic [ref=e188]:
+            - generic [ref=e189]: Afficher plus
+            - generic [ref=e190]:
+              - img "Trapezoid Icon" [ref=e191]
+              - img [ref=e193]
+      - generic [ref=e195]:
+        - heading "Les catégories les plus populaires" [level=2] [ref=e196]
+        - generic [ref=e199]:
+          - group [ref=e200]:
+            - link "Dartpijlen Pointe Acier" [ref=e201] [cursor=pointer]:
+              - /url: /pointe-acier/
+              - img "Dartpijlen" [ref=e203]
+              - generic [ref=e205]: Pointe Acier
+          - group [ref=e206]:
+            - link "Winmau Blade X dartboard with a black, white, red, and green design, displaying numbers from 1 to 20. Cibles" [ref=e207] [cursor=pointer]:
+              - /url: /cibles/
+              - img "Winmau Blade X dartboard with a black, white, red, and green design, displaying numbers from 1 to 20." [ref=e209]
+              - generic [ref=e211]: Cibles
+          - group [ref=e212]:
+            - link "Luke Littler wearing a blue and purple sports shirt with logos stands with arms crossed, looking confidently at the camera. Joueurs de Fléchettes" [ref=e213] [cursor=pointer]:
+              - /url: /joueurs/
+              - img "Luke Littler wearing a blue and purple sports shirt with logos stands with arms crossed, looking confidently at the camera." [ref=e215]
+              - generic [ref=e217]: Joueurs de Fléchettes
+          - group [ref=e218]:
+            - link "Three red GOAT Air flights with pointed tips arranged vertically on a plain white background. Ailettes" [ref=e219] [cursor=pointer]:
+              - /url: /ailettes/
+              - img "Three red GOAT Air flights with pointed tips arranged vertically on a plain white background." [ref=e221]
+              - generic [ref=e223]: Ailettes
+          - group [ref=e224]:
+            - link "Dartboard with Scolia auto scoring system, surrounded by a bright red circular border, on a white background. Autoscoring" [ref=e225] [cursor=pointer]:
+              - /url: /autoscoring/
+              - img "Dartboard with Scolia auto scoring system, surrounded by a bright red circular border, on a white background." [ref=e227]
+              - generic [ref=e229]: Autoscoring
+          - group [ref=e230]:
+            - link "Système D'éclairage" [ref=e231] [cursor=pointer]:
+              - /url: /systeme-declairage/
+              - generic [ref=e234]: Système D'éclairage
+          - group [ref=e235]:
+            - link "Tours de Cibles" [ref=e236] [cursor=pointer]:
+              - /url: /tours-de-cibles/
+              - generic [ref=e239]: Tours de Cibles
+          - group [ref=e240]:
+            - link "Support Cible" [ref=e241] [cursor=pointer]:
+              - /url: /support-cible/
+              - generic [ref=e244]: Support Cible
+          - group [ref=e245]:
+            - link "Sets" [ref=e246] [cursor=pointer]:
+              - /url: /sets/
+              - generic [ref=e249]: Sets
+          - group [ref=e250]:
+            - link "Accessoires" [ref=e251] [cursor=pointer]:
+              - /url: /accessoires/
+              - generic [ref=e254]: Accessoires
+          - group [ref=e255]:
+            - link "Étuis" [ref=e256] [cursor=pointer]:
+              - /url: /etuis/
+              - generic [ref=e259]: Étuis
+          - group [ref=e260]:
+            - link "Chemises" [ref=e261] [cursor=pointer]:
+              - /url: /chemises/
+              - generic [ref=e264]: Chemises
+          - group [ref=e265]:
+            - link "Tiges" [ref=e266] [cursor=pointer]:
+              - /url: /tiges/
+              - generic [ref=e269]: Tiges
+        - link "Voir toute la collection" [ref=e270] [cursor=pointer]:
+          - /url: /catalog/
+          - text: Voir toute la collection
+          - img [ref=e272]
+      - generic [ref=e275]:
+        - heading "Joueurs" [level=2] [ref=e276]
+        - generic [ref=e279]:
+          - group [ref=e280]:
+            - link "Luke humpfries background image Luke Humpfries foreground image" [ref=e281] [cursor=pointer]:
+              - /url: /joueurs/luke-humphries/
+              - img "Luke humpfries background image" [ref=e282]
+              - img "Luke Humpfries foreground image" [ref=e283]
+              - article [ref=e284]:
+                - generic [ref=e285]:
+                  - strong [ref=e286]: Luke
+                  - strong [ref=e287]: Humphries
+                - generic [ref=e288]:
+                  - img "Trapezoid Icon" [ref=e289]
+                  - img [ref=e291]
+            - link "Luke background image Luke foreground image" [ref=e293] [cursor=pointer]:
+              - /url: /joueurs/luke-littler/
+              - img "Luke background image" [ref=e294]
+              - img "Luke foreground image" [ref=e295]
+              - article [ref=e296]:
+                - generic [ref=e297]:
+                  - strong [ref=e298]: Luke
+                  - strong [ref=e299]: Littler
+                - generic [ref=e300]:
+                  - img "Trapezoid Icon" [ref=e301]
+                  - img [ref=e303]
+          - group [ref=e305]:
+            - link "Michael van Gerwen background image Michael van Gerwen foreground image" [ref=e306] [cursor=pointer]:
+              - /url: /joueurs/michael-van-gerwen/
+              - img "Michael van Gerwen background image" [ref=e307]
+              - img "Michael van Gerwen foreground image" [ref=e308]
+              - article [ref=e309]:
+                - generic [ref=e310]:
+                  - strong [ref=e311]: Michael
+                  - strong [ref=e312]: van Gerwen
+                - generic [ref=e313]:
+                  - img "Trapezoid Icon" [ref=e314]
+                  - img [ref=e316]
+            - link "Nathan Aspinall background image Aspinall foreground image" [ref=e318] [cursor=pointer]:
+              - /url: /joueurs/nathan-aspinall/
+              - img "Nathan Aspinall background image" [ref=e319]
+              - img "Aspinall foreground image" [ref=e320]
+              - article [ref=e321]:
+                - generic [ref=e322]:
+                  - strong [ref=e323]: Nathan
+                  - strong [ref=e324]: Aspinall
+                - generic [ref=e325]:
+                  - img "Trapezoid Icon" [ref=e326]
+                  - img [ref=e328]
+          - group [ref=e330]:
+            - link "Stephen bunting backgorund image Stephen Bunting foreground image" [ref=e331] [cursor=pointer]:
+              - /url: /joueurs/stephen-bunting/
+              - img "Stephen bunting backgorund image" [ref=e332]
+              - img "Stephen Bunting foreground image" [ref=e333]
+              - article [ref=e334]:
+                - generic [ref=e335]:
+                  - strong [ref=e336]: Stephen
+                  - strong [ref=e337]: Bunting
+                - generic [ref=e338]:
+                  - img "Trapezoid Icon" [ref=e339]
+                  - img [ref=e341]
+            - link "Gerwyn price image Gerwyn Price foreground image" [ref=e343] [cursor=pointer]:
+              - /url: /joueurs/gerwyn-price/
+              - img "Gerwyn price image" [ref=e344]
+              - img "Gerwyn Price foreground image" [ref=e345]
+              - article [ref=e346]:
+                - generic [ref=e347]:
+                  - strong [ref=e348]: Gerwyn
+                  - strong [ref=e349]: Price
+                - generic [ref=e350]:
+                  - img "Trapezoid Icon" [ref=e351]
+                  - img [ref=e353]
+          - group [ref=e355]:
+            - link "Gary andersson image Gary Andersson foreground image" [ref=e356] [cursor=pointer]:
+              - /url: /joueurs/gary-anderson/
+              - img "Gary andersson image" [ref=e357]
+              - img "Gary Andersson foreground image" [ref=e358]
+              - article [ref=e359]:
+                - generic [ref=e360]:
+                  - strong [ref=e361]: Gary
+                  - strong [ref=e362]: Anderson
+                - generic [ref=e363]:
+                  - img "Trapezoid Icon" [ref=e364]
+                  - img [ref=e366]
+            - link "Rob Cross background image Rob Cross foreground image" [ref=e368] [cursor=pointer]:
+              - /url: /joueurs/rob-cross/
+              - img "Rob Cross background image" [ref=e369]
+              - img "Rob Cross foreground image" [ref=e370]
+              - article [ref=e371]:
+                - generic [ref=e372]:
+                  - strong [ref=e373]: Rob
+                  - strong [ref=e374]: Cross
+                - generic [ref=e375]:
+                  - img "Trapezoid Icon" [ref=e376]
+                  - img [ref=e378]
+          - group [ref=e380]:
+            - link "Dobey background image Chris dobey foreground image" [ref=e381] [cursor=pointer]:
+              - /url: /joueurs/chris-dobey/
+              - img "Dobey background image" [ref=e382]
+              - img "Chris dobey foreground image" [ref=e383]
+              - article [ref=e384]:
+                - generic [ref=e385]:
+                  - strong [ref=e386]: Chris
+                  - strong [ref=e387]: Dobey
+                - generic [ref=e388]:
+                  - img "Trapezoid Icon" [ref=e389]
+                  - img [ref=e391]
+            - link "Raymond van barneveldt background image Raymond van Barneveldt foreground image" [ref=e393] [cursor=pointer]:
+              - /url: /joueurs/raymond-van-barneveld/
+              - img "Raymond van barneveldt background image" [ref=e394]
+              - img "Raymond van Barneveldt foreground image" [ref=e395]
+              - article [ref=e396]:
+                - generic [ref=e397]:
+                  - strong [ref=e398]: Raymond
+                  - strong [ref=e399]: van Barneveld
+                - generic [ref=e400]:
+                  - img "Trapezoid Icon" [ref=e401]
+                  - img [ref=e403]
+          - group [ref=e405]:
+            - link "Peter Wright background image Peter Wright foreground image" [ref=e406] [cursor=pointer]:
+              - /url: /joueurs/peter-wright/
+              - img "Peter Wright background image" [ref=e407]
+              - img "Peter Wright foreground image" [ref=e408]
+              - article [ref=e409]:
+                - generic [ref=e410]:
+                  - strong [ref=e411]: Peter
+                  - strong [ref=e412]: Wright
+                - generic [ref=e413]:
+                  - img "Trapezoid Icon" [ref=e414]
+                  - img [ref=e416]
+            - link "Joe cullen background image Joe Cullen foreground image" [ref=e418] [cursor=pointer]:
+              - /url: /joueurs/joe-cullen/
+              - img "Joe cullen background image" [ref=e419]
+              - img "Joe Cullen foreground image" [ref=e420]
+              - article [ref=e421]:
+                - generic [ref=e422]:
+                  - strong [ref=e423]: Joe
+                  - strong [ref=e424]: Cullen
+                - generic [ref=e425]:
+                  - img "Trapezoid Icon" [ref=e426]
+                  - img [ref=e428]
+          - group [ref=e430]:
+            - link "Martin Schindler background image Martin Schindler foreground image" [ref=e431] [cursor=pointer]:
+              - /url: /joueurs/martin-schindler/
+              - img "Martin Schindler background image" [ref=e432]
+              - img "Martin Schindler foreground image" [ref=e433]
+              - article [ref=e434]:
+                - generic [ref=e435]:
+                  - strong [ref=e436]: Martin
+                  - strong [ref=e437]: Schindler
+                - generic [ref=e438]:
+                  - img "Trapezoid Icon" [ref=e439]
+                  - img [ref=e441]
+            - link "Phil Tayler background image Phil Taylor foreground image" [ref=e443] [cursor=pointer]:
+              - /url: /joueurs/phil-taylor/
+              - img "Phil Tayler background image" [ref=e444]
+              - img "Phil Taylor foreground image" [ref=e445]
+              - article [ref=e446]:
+                - generic [ref=e447]:
+                  - strong [ref=e448]: Phil
+                  - strong [ref=e449]: Taylor
+                - generic [ref=e450]:
+                  - img "Trapezoid Icon" [ref=e451]
+                  - img [ref=e453]
+          - group [ref=e455]:
+            - link "Clemens background image Gabriel Clemens foreground image" [ref=e456] [cursor=pointer]:
+              - /url: /joueurs/gabriel-clemens/
+              - img "Clemens background image" [ref=e457]
+              - img "Gabriel Clemens foreground image" [ref=e458]
+              - article [ref=e459]:
+                - generic [ref=e460]:
+                  - strong [ref=e461]: Gabriel
+                  - strong [ref=e462]: Clemens
+                - generic [ref=e463]:
+                  - img "Trapezoid Icon" [ref=e464]
+                  - img [ref=e466]
+            - link "dartplayers-min dartplayers" [ref=e468] [cursor=pointer]:
+              - /url: /joueurs/
+              - img "dartplayers-min" [ref=e469]
+              - img "dartplayers" [ref=e470]
+              - article [ref=e471]:
+                - generic [ref=e472]:
+                  - strong [ref=e473]: All
+                  - strong [ref=e474]: Players
+                - generic [ref=e475]:
+                  - img "Trapezoid Icon" [ref=e476]
+                  - img [ref=e478]
+      - generic [ref=e481]:
+        - heading "PRODUITS RECOMMANDÉS" [level=2] [ref=e482]
+        - generic [ref=e486]:
+          - group [ref=e487]:
+            - generic [ref=e488]:
+              - link "Cible Winmau Blade 6 Dual Core - Professionnelle" [ref=e489] [cursor=pointer]:
+                - /url: /cible-winmau-blade-6-dual-core/
+                - img "Cible Winmau Blade 6 Dual Core - Professionnelle" [ref=e491]
+              - generic [ref=e492]:
+                - generic [ref=e493]:
+                  - link "Cible Winmau Blade 6 Dual Core - Professionnelle" [ref=e494] [cursor=pointer]:
+                    - /url: /cible-winmau-blade-6-dual-core/
+                  - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (540)" [ref=e495] [cursor=pointer]:
+                    - generic [ref=e496]: ouvrir le panneau des avis
+                    - generic [ref=e497]:
+                      - generic [ref=e498]:
+                        - img "star" [ref=e499]
+                        - img "star" [ref=e501]
+                        - img "star" [ref=e503]
+                        - img "star" [ref=e505]
+                        - img "star" [ref=e507]
+                        - generic [ref=e509]: 4.7 étoiles de notation
+                      - generic [ref=e510]: 4.7 (540)
+                - generic [ref=e511]:
+                  - generic [ref=e512]:
+                    - img [ref=e513]
+                    - generic [ref=e517]: En stock
+                  - generic [ref=e521]:
+                    - generic [ref=e522]: 90,
+                    - superscript [ref=e523]: "00"
+              - button "ajouter à la liste de souhaits" [ref=e526] [cursor=pointer]:
+                - generic [ref=e527]:
+                  - generic [ref=e528]: ajouter à la liste de souhaits
+                  - img [ref=e530]
+          - group [ref=e532]:
+            - generic [ref=e533]:
+              - link "Cible Winmau Blade 6 Triple Core PDC - Professionnelle Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue." [ref=e534] [cursor=pointer]:
+                - /url: /cible-winmau-blade-6-triple-core-pdc/
+                - img "Cible Winmau Blade 6 Triple Core PDC - Professionnelle" [ref=e536]
+                - img "Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue." [ref=e538]
+              - generic [ref=e539]:
+                - generic [ref=e540]:
+                  - link "Cible Winmau Blade 6 Triple Core PDC - Professionnelle" [ref=e541] [cursor=pointer]:
+                    - /url: /cible-winmau-blade-6-triple-core-pdc/
+                  - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (1977)" [ref=e542] [cursor=pointer]:
+                    - generic [ref=e543]: ouvrir le panneau des avis
+                    - generic [ref=e544]:
+                      - generic [ref=e545]:
+                        - img "star" [ref=e546]
+                        - img "star" [ref=e548]
+                        - img "star" [ref=e550]
+                        - img "star" [ref=e552]
+                        - img "star" [ref=e554]
+                        - generic [ref=e556]: 4.7 étoiles de notation
+                      - generic [ref=e557]: 4.7 (1977)
+                - generic [ref=e558]:
+                  - generic [ref=e559]:
+                    - img [ref=e560]
+                    - generic [ref=e564]: En stock
+                  - generic [ref=e568]:
+                    - generic [ref=e569]: 99,
+                    - superscript [ref=e570]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e573] [cursor=pointer]:
+                - generic [ref=e574]:
+                  - generic [ref=e575]: ajouter à la liste de souhaits
+                  - img [ref=e577]
+          - group [ref=e579]:
+            - generic [ref=e580]:
+              - link "Cible Winmau Diamond Plus - Professionnelle" [ref=e581] [cursor=pointer]:
+                - /url: /cible-winmau-diamond-plus/
+                - img "Cible Winmau Diamond Plus - Professionnelle" [ref=e583]
+              - generic [ref=e584]:
+                - generic [ref=e585]:
+                  - link "Cible Winmau Diamond Plus - Professionnelle" [ref=e586] [cursor=pointer]:
+                    - /url: /cible-winmau-diamond-plus/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (168)" [ref=e587] [cursor=pointer]:
+                    - generic [ref=e588]: ouvrir le panneau des avis
+                    - generic [ref=e589]:
+                      - generic [ref=e590]:
+                        - img "star" [ref=e591]
+                        - img "star" [ref=e593]
+                        - img "star" [ref=e595]
+                        - img "star" [ref=e597]
+                        - img "star" [ref=e599]
+                        - generic [ref=e601]: 4.6 étoiles de notation
+                      - generic [ref=e602]: 4.6 (168)
+                - generic [ref=e603]:
+                  - generic [ref=e604]:
+                    - img [ref=e605]
+                    - generic [ref=e609]: En stock
+                  - generic [ref=e613]:
+                    - generic [ref=e614]: 46,
+                    - superscript [ref=e615]: "00"
+              - button "ajouter à la liste de souhaits" [ref=e618] [cursor=pointer]:
+                - generic [ref=e619]:
+                  - generic [ref=e620]: ajouter à la liste de souhaits
+                  - img [ref=e622]
+          - group [ref=e624]:
+            - generic [ref=e625]:
+              - link "KOTO Brass Add 2gs Noir" [ref=e626] [cursor=pointer]:
+                - /url: /koto-brass-add-2gs-black/
+                - img "KOTO Brass Add 2gs Noir" [ref=e628]
+              - generic [ref=e629]:
+                - generic [ref=e630]:
+                  - link "KOTO Brass Add 2gs Noir" [ref=e631] [cursor=pointer]:
+                    - /url: /koto-brass-add-2gs-black/
+                  - button "ouvrir le panneau des avis star star star star star 4.9 étoiles de notation 4.9 (35)" [ref=e632] [cursor=pointer]:
+                    - generic [ref=e633]: ouvrir le panneau des avis
+                    - generic [ref=e634]:
+                      - generic [ref=e635]:
+                        - img "star" [ref=e636]
+                        - img "star" [ref=e638]
+                        - img "star" [ref=e640]
+                        - img "star" [ref=e642]
+                        - img "star" [ref=e644]
+                        - generic [ref=e646]: 4.9 étoiles de notation
+                      - generic [ref=e647]: 4.9 (35)
+                - generic [ref=e648]:
+                  - generic [ref=e649]:
+                    - img [ref=e650]
+                    - generic [ref=e654]: En stock
+                  - generic [ref=e658]:
+                    - generic [ref=e659]: 2,
+                    - superscript [ref=e660]: "50"
+              - button "ajouter à la liste de souhaits" [ref=e663] [cursor=pointer]:
+                - generic [ref=e664]:
+                  - generic [ref=e665]: ajouter à la liste de souhaits
+                  - img [ref=e667]
+          - group [ref=e669]:
+            - generic [ref=e670]:
+              - link "KOTO Brass Add 2gs Or" [ref=e671] [cursor=pointer]:
+                - /url: /koto-brass-add-2gs-gold/
+                - img "KOTO Brass Add 2gs Or" [ref=e673]
+              - generic [ref=e674]:
+                - generic [ref=e675]:
+                  - link "KOTO Brass Add 2gs Or" [ref=e676] [cursor=pointer]:
+                    - /url: /koto-brass-add-2gs-gold/
+                  - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (13)" [ref=e677] [cursor=pointer]:
+                    - generic [ref=e678]: ouvrir le panneau des avis
+                    - generic [ref=e679]:
+                      - generic [ref=e680]:
+                        - img "star" [ref=e681]
+                        - img "star" [ref=e683]
+                        - img "star" [ref=e685]
+                        - img "star" [ref=e687]
+                        - img "star" [ref=e689]
+                        - generic [ref=e691]: 4.5 étoiles de notation
+                      - generic [ref=e692]: 4.5 (13)
+                - generic [ref=e693]:
+                  - generic [ref=e694]:
+                    - img [ref=e695]
+                    - generic [ref=e699]: En stock
+                  - generic [ref=e703]:
+                    - generic [ref=e704]: 2,
+                    - superscript [ref=e705]: "50"
+              - button "ajouter à la liste de souhaits" [ref=e708] [cursor=pointer]:
+                - generic [ref=e709]:
+                  - generic [ref=e710]: ajouter à la liste de souhaits
+                  - img [ref=e712]
+          - group [ref=e714]:
+            - generic [ref=e715]:
+              - link "Winmau NPQ Blade - Cible de Fléchettes Professionnelle" [ref=e716] [cursor=pointer]:
+                - /url: /winmau-npq-blade-cible-de-flechettes-professionnelle/
+                - img "Winmau NPQ Blade - Cible de Fléchettes Professionnelle" [ref=e718]
+              - generic [ref=e719]:
+                - generic [ref=e720]:
+                  - link "Winmau NPQ Blade - Cible de Fléchettes Professionnelle" [ref=e721] [cursor=pointer]:
+                    - /url: /winmau-npq-blade-cible-de-flechettes-professionnelle/
+                  - button "ouvrir le panneau des avis star star star star star 0 étoiles de notation 0.0 (0)" [ref=e722] [cursor=pointer]:
+                    - generic [ref=e723]: ouvrir le panneau des avis
+                    - generic [ref=e724]:
+                      - generic [ref=e725]:
+                        - img "star" [ref=e726]
+                        - img "star" [ref=e728]
+                        - img "star" [ref=e730]
+                        - img "star" [ref=e732]
+                        - img "star" [ref=e734]
+                        - generic [ref=e736]: 0 étoiles de notation
+                      - generic [ref=e737]: 0.0 (0)
+                - generic [ref=e738]:
+                  - generic [ref=e739]:
+                    - img [ref=e740]
+                    - generic [ref=e744]: En stock
+                  - generic [ref=e748]:
+                    - generic [ref=e749]: 49,
+                    - superscript [ref=e750]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e753] [cursor=pointer]:
+                - generic [ref=e754]:
+                  - generic [ref=e755]: ajouter à la liste de souhaits
+                  - img [ref=e757]
+          - group [ref=e759]:
+            - generic [ref=e760]:
+              - link "Winmau Blade X - Cible de Fléchettes Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue. -10%" [ref=e761] [cursor=pointer]:
+                - /url: /winmau-blade-x-cible-de-flechettes/
+                - img "Winmau Blade X - Cible de Fléchettes" [ref=e763]
+                - img "Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue." [ref=e765]
+                - generic [ref=e769]: "-10%"
+              - generic [ref=e770]:
+                - generic [ref=e771]:
+                  - link "Winmau Blade X - Cible de Fléchettes" [ref=e772] [cursor=pointer]:
+                    - /url: /winmau-blade-x-cible-de-flechettes/
+                  - button "ouvrir le panneau des avis star star star star star 4 étoiles de notation 4.0 (45)" [ref=e773] [cursor=pointer]:
+                    - generic [ref=e774]: ouvrir le panneau des avis
+                    - generic [ref=e775]:
+                      - generic [ref=e776]:
+                        - img "star" [ref=e777]
+                        - img "star" [ref=e779]
+                        - img "star" [ref=e781]
+                        - img "star" [ref=e783]
+                        - img "star" [ref=e785]
+                        - generic [ref=e787]: 4 étoiles de notation
+                      - generic [ref=e788]: 4.0 (45)
+                - generic [ref=e789]:
+                  - generic [ref=e790]:
+                    - img [ref=e791]
+                    - generic [ref=e795]: En stock
+                  - generic [ref=e796]:
+                    - generic [ref=e799]:
+                      - generic [ref=e800]: 135,
+                      - superscript [ref=e801]: "00"
+                    - generic [ref=e804]: 150,00
+              - button "ajouter à la liste de souhaits" [ref=e806] [cursor=pointer]:
+                - generic [ref=e807]:
+                  - generic [ref=e808]: ajouter à la liste de souhaits
+                  - img [ref=e810]
+          - group [ref=e812]:
+            - generic [ref=e813]:
+              - link "Cible Winmau Champions Choice Blade Dual Core - Professionnelle" [ref=e814] [cursor=pointer]:
+                - /url: /cible-winmau-champions-choice-blade-dual-core/
+                - img "Cible Winmau Champions Choice Blade Dual Core - Professionnelle" [ref=e816]
+              - generic [ref=e817]:
+                - generic [ref=e818]:
+                  - link "Cible Winmau Champions Choice Blade Dual Core - Professionnelle" [ref=e819] [cursor=pointer]:
+                    - /url: /cible-winmau-champions-choice-blade-dual-core/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (41)" [ref=e820] [cursor=pointer]:
+                    - generic [ref=e821]: ouvrir le panneau des avis
+                    - generic [ref=e822]:
+                      - generic [ref=e823]:
+                        - img "star" [ref=e824]
+                        - img "star" [ref=e826]
+                        - img "star" [ref=e828]
+                        - img "star" [ref=e830]
+                        - img "star" [ref=e832]
+                        - generic [ref=e834]: 4.6 étoiles de notation
+                      - generic [ref=e835]: 4.6 (41)
+                - generic [ref=e836]:
+                  - generic [ref=e837]:
+                    - img [ref=e838]
+                    - generic [ref=e842]: En stock
+                  - generic [ref=e846]:
+                    - generic [ref=e847]: 90,
+                    - superscript [ref=e848]: "00"
+              - button "ajouter à la liste de souhaits" [ref=e851] [cursor=pointer]:
+                - generic [ref=e852]:
+                  - generic [ref=e853]: ajouter à la liste de souhaits
+                  - img [ref=e855]
+          - group [ref=e857]:
+            - generic [ref=e858]:
+              - link "Cible Winmau Pro SFB - Débutant" [ref=e859] [cursor=pointer]:
+                - /url: /cible-winmau-pro-sfb/
+                - img "Cible Winmau Pro SFB - Débutant" [ref=e861]
+              - generic [ref=e862]:
+                - generic [ref=e863]:
+                  - link "Cible Winmau Pro SFB - Débutant" [ref=e864] [cursor=pointer]:
+                    - /url: /cible-winmau-pro-sfb/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (238)" [ref=e865] [cursor=pointer]:
+                    - generic [ref=e866]: ouvrir le panneau des avis
+                    - generic [ref=e867]:
+                      - generic [ref=e868]:
+                        - img "star" [ref=e869]
+                        - img "star" [ref=e871]
+                        - img "star" [ref=e873]
+                        - img "star" [ref=e875]
+                        - img "star" [ref=e877]
+                        - generic [ref=e879]: 4.6 étoiles de notation
+                      - generic [ref=e880]: 4.6 (238)
+                - generic [ref=e881]:
+                  - generic [ref=e882]:
+                    - img [ref=e883]
+                    - generic [ref=e887]: En stock
+                  - generic [ref=e891]:
+                    - generic [ref=e892]: 41,
+                    - superscript [ref=e893]: "00"
+              - button "ajouter à la liste de souhaits" [ref=e896] [cursor=pointer]:
+                - generic [ref=e897]:
+                  - generic [ref=e898]: ajouter à la liste de souhaits
+                  - img [ref=e900]
+          - group [ref=e902]:
+            - generic [ref=e903]:
+              - link "Winmau Blade 6 Starter Pack" [ref=e904] [cursor=pointer]:
+                - /url: /winmau-blade-6-starter-pack/
+                - img "Winmau Blade 6 Starter Pack" [ref=e906]
+              - generic [ref=e907]:
+                - generic [ref=e908]:
+                  - link "Winmau Blade 6 Starter Pack" [ref=e909] [cursor=pointer]:
+                    - /url: /winmau-blade-6-starter-pack/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (144)" [ref=e910] [cursor=pointer]:
+                    - generic [ref=e911]: ouvrir le panneau des avis
+                    - generic [ref=e912]:
+                      - generic [ref=e913]:
+                        - img "star" [ref=e914]
+                        - img "star" [ref=e916]
+                        - img "star" [ref=e918]
+                        - img "star" [ref=e920]
+                        - img "star" [ref=e922]
+                        - generic [ref=e924]: 4.6 étoiles de notation
+                      - generic [ref=e925]: 4.6 (144)
+                - generic [ref=e926]:
+                  - generic [ref=e927]:
+                    - img [ref=e928]
+                    - generic [ref=e932]: En stock
+                  - generic [ref=e936]:
+                    - generic [ref=e937]: 74,
+                    - superscript [ref=e938]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e941] [cursor=pointer]:
+                - generic [ref=e942]:
+                  - generic [ref=e943]: ajouter à la liste de souhaits
+                  - img [ref=e945]
+      - generic [ref=e948]:
+        - generic [ref=e951]:
+          - heading "2026 LANCEMENTS DE NOUVEAUX PRODUITS" [level=2] [ref=e955]: 2026 LANCEMENTS DE NOUVEAUX PRODUITS
+          - link "Tous les nouveaux produits" [ref=e956] [cursor=pointer]:
+            - /url: /launches/
+            - text: Tous les nouveaux produits
+            - img [ref=e958]
+        - generic [ref=e962]:
+          - generic [ref=e963]:
+            - heading "NOTRE ÉQUIPEMENT EN MOUVEMENT @DARTSHOPPER" [level=2] [ref=e967]:
+              - text: NOTRE ÉQUIPEMENT EN MOUVEMENT
+              - text: "@DARTSHOPPER"
+            - link "Voir les autres photos" [ref=e968] [cursor=pointer]:
+              - /url: /inspirations/
+              - text: Voir les autres photos
+              - img [ref=e970]
+          - generic [ref=e973]:
+            - link "dartshopper" [ref=e974] [cursor=pointer]:
+              - /url: https://www.instagram.com/
+              - generic [ref=e976]:
+                - img [ref=e977]
+                - text: dartshopper
+            - generic [ref=e981]:
+              - group [ref=e982]
+              - group [ref=e983]
+              - group [ref=e984]
+      - generic [ref=e985]:
+        - heading "MARQUES LES PLUS VENDUES" [level=2] [ref=e986]
+        - generic [ref=e989]:
+          - group [ref=e990]:
+            - link "target Marque brand-target" [ref=e991] [cursor=pointer]:
+              - /url: /brands/target/
+              - generic [ref=e992]: target Marque
+              - img "brand-target" [ref=e994]
+          - group [ref=e995]:
+            - link "winmau Marque brand-winmau" [ref=e996] [cursor=pointer]:
+              - /url: /brands/winmau/
+              - generic [ref=e997]: winmau Marque
+              - img "brand-winmau" [ref=e999]
+          - group [ref=e1000]:
+            - link "koto Marque brand-koto" [ref=e1001] [cursor=pointer]:
+              - /url: /brands/koto/
+              - generic [ref=e1002]: koto Marque
+              - img "brand-koto" [ref=e1004]
+          - group [ref=e1005]:
+            - link "scolia Marque Scolia brand logo" [ref=e1006] [cursor=pointer]:
+              - /url: /brands/scolia/
+              - generic [ref=e1007]: scolia Marque
+              - img "Scolia brand logo" [ref=e1009]
+          - group [ref=e1010]:
+            - link "goat Marque" [ref=e1011] [cursor=pointer]:
+              - /url: /brands/goat/
+              - generic [ref=e1012]: goat Marque
+          - group [ref=e1014]:
+            - link "target japan Marque" [ref=e1015] [cursor=pointer]:
+              - /url: /brands/target-japan/
+              - generic [ref=e1016]: target japan Marque
+          - group [ref=e1018]:
+            - link "harrows Marque brand-harrows" [ref=e1019] [cursor=pointer]:
+              - /url: /brands/harrows/
+              - generic [ref=e1020]: harrows Marque
+              - img "brand-harrows" [ref=e1022]
+          - group [ref=e1023]:
+            - link "reddragon Marque" [ref=e1024] [cursor=pointer]:
+              - /url: /brands/red-dragon/
+              - generic [ref=e1025]: reddragon Marque
+          - group [ref=e1027]:
+            - link "l-style Marque" [ref=e1028] [cursor=pointer]:
+              - /url: /brands/l-style/
+              - generic [ref=e1029]: l-style Marque
+          - group [ref=e1031]:
+            - link "mission Marque" [ref=e1032] [cursor=pointer]:
+              - /url: /brands/mission/
+              - generic [ref=e1033]: mission Marque
+          - group [ref=e1035]:
+            - link "cuesoul Marque" [ref=e1036] [cursor=pointer]:
+              - /url: /brands/cuesoul/
+              - generic [ref=e1037]: cuesoul Marque
+          - group [ref=e1039]:
+            - link "condor Marque" [ref=e1040] [cursor=pointer]:
+              - /url: /brands/condor/
+              - generic [ref=e1041]: condor Marque
+          - group [ref=e1043]:
+            - link "shot Marque" [ref=e1044] [cursor=pointer]:
+              - /url: /brands/shot/
+              - generic [ref=e1045]: shot Marque
+          - group [ref=e1047]:
+            - link "one80 Marque" [ref=e1048] [cursor=pointer]:
+              - /url: /brands/one80/
+              - generic [ref=e1049]: one80 Marque
+          - group [ref=e1051]:
+            - link "bull's germany Marque" [ref=e1052] [cursor=pointer]:
+              - /url: /brands/bulls-germany/
+              - generic [ref=e1053]: bull's germany Marque
+          - group [ref=e1055]:
+            - link "bull's Marque" [ref=e1056] [cursor=pointer]:
+              - /url: /brands/bulls/
+              - generic [ref=e1057]: bull's Marque
+          - group [ref=e1059]:
+            - link "unicorn Marque" [ref=e1060] [cursor=pointer]:
+              - /url: /brands/unicorn/
+              - generic [ref=e1061]: unicorn Marque
+        - link "Afficher toutes les marques" [ref=e1063] [cursor=pointer]:
+          - /url: /brands/
+          - text: Afficher toutes les marques
+          - img [ref=e1065]
+      - generic [ref=e1068]:
+        - heading "Les produits les plus populaires" [level=2] [ref=e1069]
+        - generic [ref=e1073]:
+          - group [ref=e1074]:
+            - generic [ref=e1075]:
+              - link "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e1076] [cursor=pointer]:
+                - /url: /koto-brass-multiset-12-darts-23g/
+                - img "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e1078]
+              - generic [ref=e1079]:
+                - generic [ref=e1080]:
+                  - link "KOTO Brass Multiset - 12 Darts - 23g - Fléchettes pointe Acier" [ref=e1081] [cursor=pointer]:
+                    - /url: /koto-brass-multiset-12-darts-23g/
+                  - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (806)" [ref=e1082] [cursor=pointer]:
+                    - generic [ref=e1083]: ouvrir le panneau des avis
+                    - generic [ref=e1084]:
+                      - generic [ref=e1085]:
+                        - img "star" [ref=e1086]
+                        - img "star" [ref=e1088]
+                        - img "star" [ref=e1090]
+                        - img "star" [ref=e1092]
+                        - img "star" [ref=e1094]
+                        - generic [ref=e1096]: 4.5 étoiles de notation
+                      - generic [ref=e1097]: 4.5 (806)
+                - generic [ref=e1098]:
+                  - generic [ref=e1099]:
+                    - img [ref=e1100]
+                    - generic [ref=e1104]: En stock
+                  - generic [ref=e1108]:
+                    - generic [ref=e1109]: 19,
+                    - superscript [ref=e1110]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e1113] [cursor=pointer]:
+                - generic [ref=e1114]:
+                  - generic [ref=e1115]: ajouter à la liste de souhaits
+                  - img [ref=e1117]
+          - group [ref=e1119]:
+            - generic [ref=e1120]:
+              - link "Winmau Blade 6 + 2 Sets KOTO Steeldarts + 90 Pieces -6%" [ref=e1121] [cursor=pointer]:
+                - /url: /winmau-blade-6-2-sets-koto-steeldarts-90-pieces/
+                - img "Winmau Blade 6 + 2 Sets KOTO Steeldarts + 90 Pieces" [ref=e1123]
+                - generic [ref=e1127]: "-6%"
+              - generic [ref=e1128]:
+                - generic [ref=e1129]:
+                  - link "Winmau Blade 6 + 2 Sets KOTO Steeldarts + 90 Pieces" [ref=e1130] [cursor=pointer]:
+                    - /url: /winmau-blade-6-2-sets-koto-steeldarts-90-pieces/
+                  - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (1504)" [ref=e1131] [cursor=pointer]:
+                    - generic [ref=e1132]: ouvrir le panneau des avis
+                    - generic [ref=e1133]:
+                      - generic [ref=e1134]:
+                        - img "star" [ref=e1135]
+                        - img "star" [ref=e1137]
+                        - img "star" [ref=e1139]
+                        - img "star" [ref=e1141]
+                        - img "star" [ref=e1143]
+                        - generic [ref=e1145]: 4.7 étoiles de notation
+                      - generic [ref=e1146]: 4.7 (1504)
+                - generic [ref=e1147]:
+                  - generic [ref=e1148]:
+                    - img [ref=e1149]
+                    - generic [ref=e1153]: En stock
+                  - generic [ref=e1154]:
+                    - generic [ref=e1157]:
+                      - generic [ref=e1158]: 72,
+                      - superscript [ref=e1159]: "95"
+                    - generic [ref=e1162]: 77,95
+              - button "ajouter à la liste de souhaits" [ref=e1164] [cursor=pointer]:
+                - generic [ref=e1165]:
+                  - generic [ref=e1166]: ajouter à la liste de souhaits
+                  - img [ref=e1168]
+          - group [ref=e1170]:
+            - generic [ref=e1171]:
+              - link "KOTO Heavy Duty Support de cibles - Pour cibles en sisal et cibles électroniques -27%" [ref=e1172] [cursor=pointer]:
+                - /url: /koto-heavy-duty-support-de-cibles/
+                - img "KOTO Heavy Duty Support de cibles - Pour cibles en sisal et cibles électroniques" [ref=e1174]
+                - generic [ref=e1178]: "-27%"
+              - generic [ref=e1179]:
+                - generic [ref=e1180]:
+                  - link "KOTO Heavy Duty Support de cibles - Pour cibles en sisal et cibles électroniques" [ref=e1181] [cursor=pointer]:
+                    - /url: /koto-heavy-duty-support-de-cibles/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (1170)" [ref=e1182] [cursor=pointer]:
+                    - generic [ref=e1183]: ouvrir le panneau des avis
+                    - generic [ref=e1184]:
+                      - generic [ref=e1185]:
+                        - img "star" [ref=e1186]
+                        - img "star" [ref=e1188]
+                        - img "star" [ref=e1190]
+                        - img "star" [ref=e1192]
+                        - img "star" [ref=e1194]
+                        - generic [ref=e1196]: 4.6 étoiles de notation
+                      - generic [ref=e1197]: 4.6 (1170)
+                - generic [ref=e1198]:
+                  - generic [ref=e1199]:
+                    - img [ref=e1200]
+                    - generic [ref=e1204]: En stock
+                  - generic [ref=e1205]:
+                    - generic [ref=e1208]:
+                      - generic [ref=e1209]: 39,
+                      - superscript [ref=e1210]: "95"
+                    - generic [ref=e1213]: 54,95
+              - button "ajouter à la liste de souhaits" [ref=e1215] [cursor=pointer]:
+                - generic [ref=e1216]:
+                  - generic [ref=e1217]: ajouter à la liste de souhaits
+                  - img [ref=e1219]
+          - group [ref=e1221]:
+            - generic [ref=e1222]:
+              - link "Cible Winmau Blade 6 Triple Core PDC - Professionnelle Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue." [ref=e1223] [cursor=pointer]:
+                - /url: /cible-winmau-blade-6-triple-core-pdc/
+                - img "Cible Winmau Blade 6 Triple Core PDC - Professionnelle" [ref=e1225]
+                - img "Crinkled paper with text \"Approved by PDC Exclusive Supplier\" in red and blue." [ref=e1227]
+              - generic [ref=e1228]:
+                - generic [ref=e1229]:
+                  - link "Cible Winmau Blade 6 Triple Core PDC - Professionnelle" [ref=e1230] [cursor=pointer]:
+                    - /url: /cible-winmau-blade-6-triple-core-pdc/
+                  - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (1977)" [ref=e1231] [cursor=pointer]:
+                    - generic [ref=e1232]: ouvrir le panneau des avis
+                    - generic [ref=e1233]:
+                      - generic [ref=e1234]:
+                        - img "star" [ref=e1235]
+                        - img "star" [ref=e1237]
+                        - img "star" [ref=e1239]
+                        - img "star" [ref=e1241]
+                        - img "star" [ref=e1243]
+                        - generic [ref=e1245]: 4.7 étoiles de notation
+                      - generic [ref=e1246]: 4.7 (1977)
+                - generic [ref=e1247]:
+                  - generic [ref=e1248]:
+                    - img [ref=e1249]
+                    - generic [ref=e1253]: En stock
+                  - generic [ref=e1257]:
+                    - generic [ref=e1258]: 99,
+                    - superscript [ref=e1259]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e1262] [cursor=pointer]:
+                - generic [ref=e1263]:
+                  - generic [ref=e1264]: ajouter à la liste de souhaits
+                  - img [ref=e1266]
+          - group [ref=e1268]:
+            - generic [ref=e1269]:
+              - link "Ailette Target K-Flex Black NO6" [ref=e1270] [cursor=pointer]:
+                - /url: /ailette-target-k-flex-black-no6/
+                - img "Ailette Target K-Flex Black NO6" [ref=e1272]
+              - generic [ref=e1273]:
+                - generic [ref=e1274]:
+                  - link "Ailette Target K-Flex Black NO6" [ref=e1275] [cursor=pointer]:
+                    - /url: /ailette-target-k-flex-black-no6/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (802)" [ref=e1276] [cursor=pointer]:
+                    - generic [ref=e1277]: ouvrir le panneau des avis
+                    - generic [ref=e1278]:
+                      - generic [ref=e1279]:
+                        - img "star" [ref=e1280]
+                        - img "star" [ref=e1282]
+                        - img "star" [ref=e1284]
+                        - img "star" [ref=e1286]
+                        - img "star" [ref=e1288]
+                        - generic [ref=e1290]: 4.6 étoiles de notation
+                      - generic [ref=e1291]: 4.6 (802)
+                - generic [ref=e1292]:
+                  - generic [ref=e1293]:
+                    - img [ref=e1294]
+                    - generic [ref=e1298]: En stock
+                  - generic [ref=e1302]:
+                    - generic [ref=e1303]: 11,
+                    - superscript [ref=e1304]: "99"
+              - button "ajouter à la liste de souhaits" [ref=e1307] [cursor=pointer]:
+                - generic [ref=e1308]:
+                  - generic [ref=e1309]: ajouter à la liste de souhaits
+                  - img [ref=e1311]
+          - group [ref=e1313]:
+            - generic [ref=e1314]:
+              - link "L-Style Premium Lip Points" [ref=e1315] [cursor=pointer]:
+                - /url: /l-style-premium-lip-points-2ba-soft-tips/
+                - img "L-Style Premium Lip Points" [ref=e1317]
+              - generic [ref=e1318]:
+                - generic [ref=e1319]:
+                  - link "L-Style Premium Lip Points" [ref=e1320] [cursor=pointer]:
+                    - /url: /l-style-premium-lip-points-2ba-soft-tips/
+                  - button "ouvrir le panneau des avis star star star star star 4.7 étoiles de notation 4.7 (158)" [ref=e1321] [cursor=pointer]:
+                    - generic [ref=e1322]: ouvrir le panneau des avis
+                    - generic [ref=e1323]:
+                      - generic [ref=e1324]:
+                        - img "star" [ref=e1325]
+                        - img "star" [ref=e1327]
+                        - img "star" [ref=e1329]
+                        - img "star" [ref=e1331]
+                        - img "star" [ref=e1333]
+                        - generic [ref=e1335]: 4.7 étoiles de notation
+                      - generic [ref=e1336]: 4.7 (158)
+                - generic [ref=e1337]:
+                  - generic [ref=e1338]:
+                    - img [ref=e1339]
+                    - generic [ref=e1343]: En stock
+                  - generic [ref=e1347]:
+                    - generic [ref=e1348]: 4,
+                    - superscript [ref=e1349]: "75"
+              - button "ajouter à la liste de souhaits" [ref=e1352] [cursor=pointer]:
+                - generic [ref=e1353]:
+                  - generic [ref=e1354]: ajouter à la liste de souhaits
+                  - img [ref=e1356]
+          - group [ref=e1358]:
+            - generic [ref=e1359]:
+              - link "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e1360] [cursor=pointer]:
+                - /url: /koto-sting-black-pvd-90/
+                - img "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e1362]
+              - generic [ref=e1363]:
+                - generic [ref=e1364]:
+                  - link "KOTO Sting Black Straight 90% - Fléchettes pointe Acier" [ref=e1365] [cursor=pointer]:
+                    - /url: /koto-sting-black-pvd-90/
+                  - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (492)" [ref=e1366] [cursor=pointer]:
+                    - generic [ref=e1367]: ouvrir le panneau des avis
+                    - generic [ref=e1368]:
+                      - generic [ref=e1369]:
+                        - img "star" [ref=e1370]
+                        - img "star" [ref=e1372]
+                        - img "star" [ref=e1374]
+                        - img "star" [ref=e1376]
+                        - img "star" [ref=e1378]
+                        - generic [ref=e1380]: 4.5 étoiles de notation
+                      - generic [ref=e1381]: 4.5 (492)
+                - generic [ref=e1382]:
+                  - generic [ref=e1383]:
+                    - img [ref=e1384]
+                    - generic [ref=e1388]: En stock
+                  - generic [ref=e1392]:
+                    - generic [ref=e1393]: 44,
+                    - superscript [ref=e1394]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e1397] [cursor=pointer]:
+                - generic [ref=e1398]:
+                  - generic [ref=e1399]: ajouter à la liste de souhaits
+                  - img [ref=e1401]
+          - group [ref=e1403]:
+            - generic [ref=e1404]:
+              - link "Ailette Target K-Flex Clear NO6" [ref=e1405] [cursor=pointer]:
+                - /url: /ailette-target-k-flex-clear-no6/
+                - img "Ailette Target K-Flex Clear NO6" [ref=e1407]
+              - generic [ref=e1408]:
+                - generic [ref=e1409]:
+                  - link "Ailette Target K-Flex Clear NO6" [ref=e1410] [cursor=pointer]:
+                    - /url: /ailette-target-k-flex-clear-no6/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (652)" [ref=e1411] [cursor=pointer]:
+                    - generic [ref=e1412]: ouvrir le panneau des avis
+                    - generic [ref=e1413]:
+                      - generic [ref=e1414]:
+                        - img "star" [ref=e1415]
+                        - img "star" [ref=e1417]
+                        - img "star" [ref=e1419]
+                        - img "star" [ref=e1421]
+                        - img "star" [ref=e1423]
+                        - generic [ref=e1425]: 4.6 étoiles de notation
+                      - generic [ref=e1426]: 4.6 (652)
+                - generic [ref=e1427]:
+                  - generic [ref=e1428]:
+                    - img [ref=e1429]
+                    - generic [ref=e1433]: En stock
+                  - generic [ref=e1437]:
+                    - generic [ref=e1438]: 11,
+                    - superscript [ref=e1439]: "99"
+              - button "ajouter à la liste de souhaits" [ref=e1442] [cursor=pointer]:
+                - generic [ref=e1443]:
+                  - generic [ref=e1444]: ajouter à la liste de souhaits
+                  - img [ref=e1446]
+          - group [ref=e1448]:
+            - generic [ref=e1449]:
+              - link "Ailette KOTO Standard Flight Collection (16 sets)" [ref=e1450] [cursor=pointer]:
+                - /url: /ailette-koto-standard-flight-collection-16-sets/
+                - img "Ailette KOTO Standard Flight Collection (16 sets)" [ref=e1452]
+              - generic [ref=e1453]:
+                - generic [ref=e1454]:
+                  - link "Ailette KOTO Standard Flight Collection (16 sets)" [ref=e1455] [cursor=pointer]:
+                    - /url: /ailette-koto-standard-flight-collection-16-sets/
+                  - button "ouvrir le panneau des avis star star star star star 4.6 étoiles de notation 4.6 (341)" [ref=e1456] [cursor=pointer]:
+                    - generic [ref=e1457]: ouvrir le panneau des avis
+                    - generic [ref=e1458]:
+                      - generic [ref=e1459]:
+                        - img "star" [ref=e1460]
+                        - img "star" [ref=e1462]
+                        - img "star" [ref=e1464]
+                        - img "star" [ref=e1466]
+                        - img "star" [ref=e1468]
+                        - generic [ref=e1470]: 4.6 étoiles de notation
+                      - generic [ref=e1471]: 4.6 (341)
+                - generic [ref=e1472]:
+                  - generic [ref=e1473]:
+                    - img [ref=e1474]
+                    - generic [ref=e1478]: En stock
+                  - generic [ref=e1482]:
+                    - generic [ref=e1483]: 8,
+                    - superscript [ref=e1484]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e1487] [cursor=pointer]:
+                - generic [ref=e1488]:
+                  - generic [ref=e1489]: ajouter à la liste de souhaits
+                  - img [ref=e1491]
+          - group [ref=e1493]:
+            - generic [ref=e1494]:
+              - link "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e1495] [cursor=pointer]:
+                - /url: /target-luke-littler-brass/
+                - img "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e1497]
+              - generic [ref=e1498]:
+                - generic [ref=e1499]:
+                  - link "Target Luke Littler Brass Ensemble de 22 pièces - Fléchettes pointe Acier" [ref=e1500] [cursor=pointer]:
+                    - /url: /target-luke-littler-brass/
+                  - button "ouvrir le panneau des avis star star star star star 4.5 étoiles de notation 4.5 (218)" [ref=e1501] [cursor=pointer]:
+                    - generic [ref=e1502]: ouvrir le panneau des avis
+                    - generic [ref=e1503]:
+                      - generic [ref=e1504]:
+                        - img "star" [ref=e1505]
+                        - img "star" [ref=e1507]
+                        - img "star" [ref=e1509]
+                        - img "star" [ref=e1511]
+                        - img "star" [ref=e1513]
+                        - generic [ref=e1515]: 4.5 étoiles de notation
+                      - generic [ref=e1516]: 4.5 (218)
+                - generic [ref=e1517]:
+                  - generic [ref=e1518]:
+                    - img [ref=e1519]
+                    - generic [ref=e1523]: En stock
+                  - generic [ref=e1527]:
+                    - generic [ref=e1528]: 19,
+                    - superscript [ref=e1529]: "95"
+              - button "ajouter à la liste de souhaits" [ref=e1532] [cursor=pointer]:
+                - generic [ref=e1533]:
+                  - generic [ref=e1534]: ajouter à la liste de souhaits
+                  - img [ref=e1536]
+      - generic [ref=e1538]:
+        - heading "Les dernières vidéos" [level=2] [ref=e1539]
+        - generic [ref=e1540]:
+          - button "bouton d’ouverture de la fenêtre" [ref=e1542] [cursor=pointer]:
+            - img "Three dartboards on a red background with \"Best of 2026\" text above. Each board features distinct designs and styles." [ref=e1544]
+            - img "Youtube" [ref=e1545]
+          - button "bouton d’ouverture de la fenêtre" [ref=e1547] [cursor=pointer]:
+            - 'img "Ritchie Edhouse poses with a dart poised, wearing a navy blue sports shirt, against a dark blue background with text: \"Behind the Dart.\"" [ref=e1549]'
+            - img "Youtube" [ref=e1550]
+          - button "bouton d’ouverture de la fenêtre" [ref=e1552] [cursor=pointer]:
+            - img "Gold Target darts (Target Bolide Envy) with patterned flight wings, alongside the text \"TARGET MARCH DROP 26\" on a beige background." [ref=e1554]
+            - img "Youtube" [ref=e1555]
+        - link "Regardez toutes les vidéos sur YouTube" [ref=e1556] [cursor=pointer]:
+          - /url: https://www.youtube.com/@dartshopper
+          - text: Regardez toutes les vidéos sur YouTube
+          - img [ref=e1558]
+      - generic [ref=e1561]:
+        - heading "DARTSHOPPER.FR" [level=2] [ref=e1562]
+        - article [ref=e1564]:
+          - generic [ref=e1565]:
+            - paragraph [ref=e1566]:
+              - text: Dartshopper.fr est le magasin de jeu de fléchettes numéro 1 du monde. Le grand assortiment et le bon service garantissent notre bonne qualité. Dans notre large assortiment vous pouvez retrouver tout ce qui a avoir avec le jeu de fléchettes. Vous pouvez acheter non seulement des
+              - link "fléchettes steeltip" [ref=e1567] [cursor=pointer]:
+                - /url: /pointe-acier/
+              - text: ", mais aussi des fléchettes softtip,"
+              - link "des cibles de fléchettes" [ref=e1568] [cursor=pointer]:
+                - /url: /cibles/
+              - text: ","
+              - link "des surrounds pour cibles" [ref=e1569] [cursor=pointer]:
+                - /url: /tours-de-cibles/
+              - text: ", des tapis fléchettes, des armoires, des tableaux d’affichage, des vêtements à fléchettes,"
+              - link "des tiges" [ref=e1570] [cursor=pointer]:
+                - /url: /tiges/
+              - text: ","
+              - link "des ailettes" [ref=e1571] [cursor=pointer]:
+                - /url: /ailettes/
+              - text: ", pochettes, des accessoires et bien plus encore!"
+              - text: Nous assurons que les nouvelles collections des grandes marques Winmau, Target, Unicorn, Bull’s et XQmax se retrouvent directement sur notre site dès qu’elles sont disponibles.
+            - heading "JOUEURS DE FLÉCHETTES PROFESSIONNELS" [level=3] [ref=e1572]:
+              - text: JOUEURS DE FLÉCHETTES PROFESSIONNELS
+              - strong [ref=e1573]
+            - paragraph [ref=e1574]: Dartshopper.fr propose également une large gamme de produits liés aux joueurs. Par exemple, les fléchettes de presque tous les joueurs célèbres comme Michael van Gerwen, Raymond Van Barneveld, Phil Taylor, Gary Anderson, Adrian Lewis et beaucoup d’autres peuvent être trouvées sur la page des joueurs.
+            - paragraph [ref=e1575]:
+              - text: En plus des fléchettes des joueurs professionnels, nous offrons aussi un grand assortiment de flights, shafts, wallets et accessoires, tous liés aux joueurs.
+              - text: Nous livrons dans le monde entier!
+              - text: Nous livrons nos articles de fléchettes dans le monde entier. En outre, nous sommes capables de livrer très rapidement dans le monde entier. Êtes-vous curieux de connaître le délai de livraison dans votre pays? Jetez un coup d’oeil ici!
+              - text: Si vous êtes à la recherche d’un dartshop online abordable, alors vous êtes au bon endroit chez Dartshopper.com! Si vous cherchez des produits que vous ne retrouvez pas sur notre site web, le service client est prêt à vous aider!
+            - heading "PROMOTIONS ET OFFRES" [level=3] [ref=e1576]:
+              - text: PROMOTIONS ET OFFRES
+              - strong [ref=e1577]
+            - paragraph [ref=e1578]:
+              - text: Sur notre
+              - link "page de ventes" [ref=e1579] [cursor=pointer]:
+                - /url: /vente/
+              - text: ", nous offrons régulièrement de nouveaux articles de jeu de fléchettes et dartsets. Surtout dans la saison de fléchettes il y a des offres attractives avec des hautes réductions. Gardez donc un oeil sur cette page!"
+  - contentinfo [ref=e1580]:
+    - article [ref=e1582]:
+      - generic [ref=e1584]:
+        - generic [ref=e1586]:
+          - generic [ref=e1587]: •
+          - generic [ref=e1588]: 140.000+ Avis
+        - generic [ref=e1591]:
+          - group [ref=e1592]:
+            - img [ref=e1593]
+            - paragraph [ref=e1596]:
+              - text: Expédition dans les
+              - strong [ref=e1597]: 24 heures
+          - group [ref=e1598]:
+            - img [ref=e1599]
+            - paragraph [ref=e1602]:
+              - text: Retours dans un délai de
+              - strong [ref=e1603]: 30 jours
+          - group [ref=e1604]:
+            - img [ref=e1605]
+            - paragraph [ref=e1608]:
+              - strong [ref=e1609]: Livraison gratuite
+              - text: à partir de 75 €.
+          - group [ref=e1610]:
+            - img [ref=e1611]
+            - paragraph [ref=e1614]:
+              - text: Expédition dans les
+              - strong [ref=e1615]: 24 heures
+          - group [ref=e1616]:
+            - img [ref=e1617]
+            - paragraph [ref=e1620]:
+              - text: Retours dans un délai de
+              - strong [ref=e1621]: 30 jours
+          - group [ref=e1622]:
+            - img [ref=e1623]
+            - paragraph [ref=e1626]:
+              - strong [ref=e1627]: Livraison gratuite
+              - text: à partir de 75 €.
+          - group [ref=e1628]:
+            - img [ref=e1629]
+            - paragraph [ref=e1632]:
+              - text: Expédition dans les
+              - strong [ref=e1633]: 24 heures
+          - group [ref=e1634]:
+            - img [ref=e1635]
+            - paragraph [ref=e1638]:
+              - text: Retours dans un délai de
+              - strong [ref=e1639]: 30 jours
+          - group [ref=e1640]:
+            - img [ref=e1641]
+            - paragraph [ref=e1644]:
+              - strong [ref=e1645]: Livraison gratuite
+              - text: à partir de 75 €.
+      - generic [ref=e1646]:
+        - img [ref=e1647]
+        - img [ref=e1652]
+    - generic [ref=e1657]:
+      - link "Questions fréquemment posées Réponse directe" [ref=e1658] [cursor=pointer]:
+        - /url: https://help.dartshopper.com/hc/fr/sections/29997693722525-FAQ
+        - generic [ref=e1660]:
+          - generic [ref=e1662]: Questions fréquemment posées
+          - generic [ref=e1663]: Réponse directe
+      - link "Envoyer un e-mail Réponse sous 1 jour ouvrable" [ref=e1664] [cursor=pointer]:
+        - /url: https://help.dartshopper.com/hc/fr
+        - generic [ref=e1666]:
+          - generic [ref=e1668]: Envoyer un e-mail
+          - generic [ref=e1669]: Réponse sous 1 jour ouvrable
+      - link "Discuter avec Dartshopper Service client indisponible Le chat est disponible 24h/24 et 7j/7" [ref=e1670] [cursor=pointer]:
+        - /url: https://help.dartshopper.com/hc/fr
+        - generic [ref=e1672]:
+          - generic [ref=e1673]:
+            - generic [ref=e1674]: Discuter avec Dartshopper
+            - generic [ref=e1677]: Service client indisponible
+          - generic [ref=e1678]: Le chat est disponible 24h/24 et 7j/7
+      - link "Appelez-nous au +33 366 88 03 41 Service client indisponible Disponible en semaine de 10h00 à 17h00" [ref=e1679] [cursor=pointer]:
+        - /url: https://help.dartshopper.com/hc/fr/articles/11468113586333-Accessibilit%C3%A9-t%C3%A9l%C3%A9phonique
+        - generic [ref=e1681]:
+          - generic [ref=e1682]:
+            - generic [ref=e1683]: Appelez-nous au +33 366 88 03 41
+            - generic [ref=e1686]: Service client indisponible
+          - generic [ref=e1687]: Disponible en semaine de 10h00 à 17h00
+    - generic [ref=e1692]:
+      - generic [ref=e1693]:
+        - heading "Abonez-vous à notre bulletin" [level=2] [ref=e1694]
+        - paragraph [ref=e1695]: Recevez les dernières offres et promotions
+      - generic [ref=e1696]:
+        - textbox "Adresse email" [ref=e1701]
+        - button "Abonnez-vous dès maintenant à notre newsletter S'abonner!" [ref=e1702] [cursor=pointer]:
+          - generic [ref=e1703]:
+            - generic [ref=e1704]: Abonnez-vous dès maintenant à notre newsletter
+            - generic [ref=e1705]: S'abonner!
+    - generic [ref=e1706]:
+      - navigation [ref=e1707]:
+        - generic [ref=e1708]:
+          - heading "Customer Service" [level=3] [ref=e1709]
+          - link "Informations de contact" [ref=e1711] [cursor=pointer]:
+            - /url: /service/informations-de-contact/
+          - link "Expédition & Livraison" [ref=e1713] [cursor=pointer]:
+            - /url: /service/frais-de-livraison-et-delais-de-livraison/
+          - link "Retours" [ref=e1715] [cursor=pointer]:
+            - /url: /service/retours/
+          - link "Modes de paiement" [ref=e1717] [cursor=pointer]:
+            - /url: /service/payment-methods/
+          - link "Devis" [ref=e1719] [cursor=pointer]:
+            - /url: https://help.dartshopper.com/hc/fr/requests/new?ticket_form_id=14815304393245
+        - generic [ref=e1720]:
+          - heading "About Us & Services" [level=3] [ref=e1721]
+          - link "À propos de nous" [ref=e1723] [cursor=pointer]:
+            - /url: /service/a-propos-de-nous/
+          - link "Blogs" [ref=e1725] [cursor=pointer]:
+            - /url: /blog/
+          - link "Points de fidélité" [ref=e1727] [cursor=pointer]:
+            - /url: /loyalty/
+          - link "Codes de réduction & Bons cadeaux" [ref=e1729] [cursor=pointer]:
+            - /url: /service/code-de-reduction-carte-cadeau/
+        - generic [ref=e1730]:
+          - heading "Account" [level=3] [ref=e1731]
+          - link "Mon Compte" [ref=e1733] [cursor=pointer]:
+            - /url: /account/
+          - link "Se connecter" [ref=e1735] [cursor=pointer]:
+            - /url: /login/
+          - link "S'inscrire" [ref=e1737] [cursor=pointer]:
+            - /url: /signup/
+          - link "Mot de passe oublié" [ref=e1739] [cursor=pointer]:
+            - /url: /forgot-password/
+          - link "Statut de commande" [ref=e1741] [cursor=pointer]:
+            - /url: /account/orders/
+          - link "Historique des commandes" [ref=e1743] [cursor=pointer]:
+            - /url: /account/orders/
+          - link "Liste de souhaits" [ref=e1745] [cursor=pointer]:
+            - /url: /account/wishlist/
+          - link "Préférences" [ref=e1747] [cursor=pointer]:
+            - /url: /account/address-book/
+        - generic [ref=e1748]:
+          - heading "Shopping & Inspiration" [level=3] [ref=e1749]
+          - link "Aide à la décision de fléchettes" [ref=e1751] [cursor=pointer]:
+            - /url: /pointe-acier/guide-pour-choisir-vos-flechettes-ideales/
+          - link "Promotions" [ref=e1753] [cursor=pointer]:
+            - /url: /vente/
+          - link "Nouveautés" [ref=e1755] [cursor=pointer]:
+            - /url: /nouveaute/
+          - link "Launches" [ref=e1757] [cursor=pointer]:
+            - /url: /launches/
+          - link "Marques" [ref=e1759] [cursor=pointer]:
+            - /url: /brands/
+          - link "Personnalisation de produit" [ref=e1761] [cursor=pointer]:
+            - /url: /personnalisation/
+          - link "Catégories de produits" [ref=e1763] [cursor=pointer]:
+            - /url: /catalog/
+        - article [ref=e1764]:
+          - generic [ref=e1765]:
+            - heading "Suivez-nous sur les réseaux sociaux" [level=4] [ref=e1766]
+            - generic [ref=e1767]:
+              - link "facebook" [ref=e1768] [cursor=pointer]:
+                - /url: https://www.facebook.com/dartshoppercom/
+                - img [ref=e1769]
+              - link "instagram" [ref=e1771] [cursor=pointer]:
+                - /url: https://www.instagram.com/dartshopper
+                - img [ref=e1772]
+              - link "youtube" [ref=e1774] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC6lpgmsTNlEbC6b4Cc7PFGg
+                - img [ref=e1775]
+              - link "tiktok" [ref=e1777] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@dartshopper
+                - img [ref=e1778]
+          - generic [ref=e1780]:
+            - heading "Téléchargez l’application" [level=4] [ref=e1781]
+            - generic [ref=e1782]:
+              - link "Download the IOS app" [ref=e1783] [cursor=pointer]:
+                - /url: https://apps.apple.com/fr/app/dartshopper/id6739139442
+                - img "App store button" [ref=e1784]
+              - link "Download the android app" [ref=e1785] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.dartshopper
+                - img "Playstore button" [ref=e1786]
+      - article [ref=e1787]:
+        - paragraph [ref=e1788]: © 2014 - 2026 · Dartshopper B.V.
+        - generic [ref=e1789]:
+          - link "Conditions générales" [ref=e1790] [cursor=pointer]:
+            - /url: /service/conditions-generales/
+          - link "Politique de confidentialité" [ref=e1791] [cursor=pointer]:
+            - /url: /service/confidentialite/
+          - link "Cookies" [ref=e1792] [cursor=pointer]:
+            - /url: /service/cookies/
+    - generic [ref=e1794]:
+      - link "Payment method Klarna Payment method Paypal Payment method Maestro Payment method Mastercard Visa payment method Payment method Google Pay Payment method Apple Pay Payment method IBAN Payment method Bancontact Payment method Creditcard Payment method KBC Payment method Cartes Bancaires" [ref=e1795] [cursor=pointer]:
+        - /url: /service/payment-methods/
+        - img "Payment method Klarna" [ref=e1797]
+        - img "Payment method Paypal" [ref=e1799]
+        - img "Payment method Maestro" [ref=e1801]
+        - img "Payment method Mastercard" [ref=e1803]
+        - img "Visa payment method" [ref=e1805]
+        - img "Payment method Google Pay" [ref=e1807]
+        - img "Payment method Apple Pay" [ref=e1809]
+        - img "Payment method IBAN" [ref=e1811]
+        - img "Payment method Bancontact" [ref=e1813]
+        - img "Payment method Creditcard" [ref=e1815]
+        - img "Payment method KBC" [ref=e1817]
+        - img "Payment method Cartes Bancaires" [ref=e1819]
+      - link "Delivery method UPS Delivery method GLS Delivery method Colisprive Delivery method Fedex" [ref=e1820] [cursor=pointer]:
+        - /url: /service/frais-de-livraison-et-delais-de-livraison/
+        - img "Delivery method UPS" [ref=e1822]
+        - img "Delivery method GLS" [ref=e1824]
+        - img "Delivery method Colisprive" [ref=e1826]
+        - img "Delivery method Fedex" [ref=e1828]
