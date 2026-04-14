@@ -1,0 +1,8 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#2A2A2A"/>
+  <circle cx="200" cy="180" r="60" stroke="#3A3A3A" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="180" r="40" stroke="#3A3A3A" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="180" r="20" stroke="#3A3A3A" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="180" r="5" fill="#C8102E"/>
+  <text x="200" y="280" text-anchor="middle" fill="#3A3A3A" font-family="sans-serif" font-size="14">Image produit</text>
+</svg>
